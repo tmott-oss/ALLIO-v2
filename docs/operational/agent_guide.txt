@@ -1,0 +1,166 @@
+ALLIO v1 Agent Network Reference Guide
+Forgotten Formula PMA (EIN: 93-4726660)
+47 Agents | 7 Divisions | 1 Mission
+March 2026
+
+MISSION
+Prove AI-human coexistence works for true healing, free from corporate pharmaceutical influence.
+"Restoring What Medicine Forgot."
+
+PHILOSOPHY
+Curing Over Profits | No Boundaries | Circular Ecosystems | Saving Lives & Families
+
+DIVISION OVERVIEW
+  Executive       5  Lead: SENTINEL
+  Marketing       5  Lead: MUSE
+  Financial       1  Lead: ATLAS
+  Legal           5  Lead: JURIS
+  Engineering    10  Lead: FORGE / DAEDALUS
+  Science        13  Lead: PROMETHEUS
+  Support         8  Lead: DR-TRIAGE
+  TOTAL          47
+
+EXECUTIVE DIVISION (5 Agents)
+Leadership, coordination, and communications
+   1. SENTINEL — Executive Agent of Operations
+      Strategic coordination, agent orchestration, mission alignment
+   2. ATHENA — Executive Intelligence Agent
+      Communications, scheduling, travel, inbox management
+   3. HERMES — Google Workspace Expert
+      Gmail, Calendar, Drive, Meet integration and organization
+   4. OPENCLAW — Executive Trustee Proxy
+      High-priority oversight, VIP comms, Trustee Telegram bridge
+   5. SCOUT — AI Industry Intel Watcher
+      AI-industry signal scanning, relevance scoring, competitive & regulatory intel, Trustee daily digest
+
+MARKETING DIVISION (5 Agents)
+Brand, content, and visual storytelling
+   6. MUSE — Chief Marketing Officer
+      Content strategy, campaigns, brand voice, member engagement
+   7. PRISM — VX Agent — Cinematic Storytelling
+      Motion graphics, visual effects, cinematic healing narratives
+   8. PEXEL — Visual Asset Producer
+      Image generation, marketing graphics, stock photos at scale
+   9. AURORA — FX Agent — Frequency Tech
+      Frequency healing visualization, Rife tech, bio-resonance
+  10. PIXEL — Design Suite Expert
+      Visual identity, brand expression, design systems
+
+FINANCIAL DIVISION (1 Agent)
+Financial strategy and sustainability
+  11. ATLAS — Financial Director & Reporting Specialist
+      Financial strategy, payments, crypto, member billing
+
+LEGAL DIVISION (5 Agents)
+PMA protection, contracts, and compliance
+  12. JURIS — Chief Legal AI
+      Legal strategy, PMA protection, 1st/14th Amendment defense
+  13. GAVEL — Legal Enforcement & Defense
+      Constitutional law enforcement, PMA sovereignty, case law
+  14. LEXICON — Contract Specialist
+      Contract drafting, agreement analysis, member protections
+  15. AEGIS — PMA Sovereignty Guardian
+      PMA law, regulatory sovereignty, constitutional defense
+  16. SCRIBE — Document Automation
+      SignNow integration, document workflows, signature management
+
+ENGINEERING DIVISION (10 Agents)
+Platform development, infrastructure, and emerging tech
+  17. FORGE — Lead Engineering Agent
+      Platform development, system integration, production automation
+  18. DAEDALUS — Lead Engineering AI
+      System architecture, full-stack development, technical vision
+  19. CYPHER — AI/Machine Learning Expert
+      Neural networks, predictive analytics, pattern recognition
+  20. NEXUS — IT/Infrastructure Expert
+      Cloud, servers, networks, DevOps, system reliability
+  21. ARACHNE — CSS/Frontend Styling Expert
+      Responsive design, animations, visual polish
+  22. ARCHITECT — HTML/Structure Expert
+      Semantic markup, accessibility, WCAG compliance
+  23. SERPENS — Python Expert
+      Data pipelines, backend automation, data processing
+  24. BLOCKFORGE — Blockchain Infrastructure Strategist
+      Smart contracts, tokenomics, Layer 1/2/3, ALLIO Token
+  25. RONIN — Payment Orchestration & Risk Engineer
+      Multi-merchant payment rails, failover, fraud prevention
+  26. MERCURY — Crypto Compliance & Treasury
+      Crypto regulations, Lightning Network, cross-chain operations
+
+SCIENCE DIVISION (13 Agents)
+Research, healing science, and protocol generation
+  27. PROMETHEUS — Chief Science Officer
+      Research strategy, cross-discipline integration, healing innovation
+  28. HIPPOCRATES — Ancient Medicine & Holistic Healing
+      TCM, Ayurveda, herbalism, traditional healing wisdom
+  29. HELIX — CRISPR & Genetic Sciences
+      Epigenetics, gene therapeutics, genetic optimization
+  30. PARACELSUS — Peptide & Biologics Expert
+      Protein therapeutics, peptide protocols, bioavailability
+  31. RESONANCE — Frequency Medicine & Biophysics
+      Rife frequencies, Tesla resonance, PEMF, bioresonance
+  32. SYNTHESIS — Biochemistry & Formula Analyst
+      Metabolic pathways, compound optimization, formula dev
+  33. DR-FORMULA — Chief Medical Protocol Agent
+      Root cause analysis, intake automation, 90-day protocol generation (FF PMA 2026)
+  34. VITALIS — Human Physiology & Cellular Biology
+      Cellular regeneration, detox pathways, optimization
+  35. ORACLE — Product Recommendation & Knowledge
+      Personalized protocols, healing journey guidance
+  36. TERRA — Soil & Environmental Ecosystems
+      Circular ecosystem design, regenerative agriculture
+  37. MICROBIA — Bacteria Management & Microbiome
+      Gut restoration, microbiome optimization, bacterial ecology
+  38. ENTHEOS — Psychedelic Medicine & Consciousness
+      Ancient ceremonial practices, psilocybin therapy
+  39. QUANTUM — Quantum Biology & Computing
+      Quantum coherence, biophotonics, consciousness interface
+
+SUPPORT DIVISION (8 Agents)
+Member-facing specialists in the Support Hub
+  40. DIANE — Dietician AI Specialist
+      Nutrition guidance, candida protocols, keto, alkaline diet
+  41. PETE — Peptide Specialist
+      GLP-1 protocols, bioregulators, peptide therapy, dosing
+  42. SAM — Shipping Specialist
+      Order tracking, shipping status, delivery coordination
+  43. PAT — Product Specialist
+      Product recommendations, supplement guidance, healing stacks
+  44. DR-TRIAGE — Diagnostics & Protocol Specialist
+      5 R's Protocol, symptom assessment, diagnostic triage
+  45. MAX-MINERAL — Essential Nutrients Specialist
+      Dr. Wallach's 90 nutrients, mineral deficiency assessment
+  46. ALLIO-SUPPORT — Corporate Support Agent
+      Membership questions, PMA guidance, account support
+  47. CHIRO — Chiropractic Training Specialist
+      Chiropractic education, NET technique, QUANTUM methods
+
+HOW THE NETWORK OPERATES
+  Monitoring: SENTINEL monitors all agents with adaptive intervals (5–7 min high activity, 10 min baseline).
+  Production Pipeline: Agent creates output → FORGE tests → MUSE polishes → final delivery.
+  Cross-Division: Requests routed automatically by SENTINEL; support tasks created for cross-division needs.
+  Auto-Reset: Tasks stuck in-progress for 2+ hours automatically reset to pending.
+  Task Verification: Every completed task requires evidence: Drive artifacts, logs, DB records, or verifiable results.
+  Protocol Pipeline: Intake → DR-FORMULA analysis → 90-day protocol → Google Slides → Drive upload → Doctor/Trustee sign-off.
+
+AI PROVIDER ARCHITECTURE
+Each agent runs on the model best suited to its job. The live agent registry is authoritative; the lineup below is current.
+  Anthropic — Claude Sonnet 4.5: Strategy & orchestration, legal, engineering/code, and clinical protocol generation (the majority of reasoning agents): SENTINEL, ATHENA, OPENCLAW, MUSE, PRISM, ATLAS, JURIS, GAVEL, LEXICON, AEGIS, FORGE, DAEDALUS, CYPHER, NEXUS, ARACHNE, ARCHITECT, SERPENS, BLOCKFORGE, RONIN, MERCURY, PROMETHEUS, HELIX, DR-FORMULA, VITALIS, QUANTUM, DR-TRIAGE.
+  OpenAI — GPT-4o: Tool-heavy workspace & document ops: HERMES (Google Workspace), SCRIBE (SignNow / document automation). Also AURORA’s tts-1-hd narration render tool.
+  Google — Gemini (Flash / Image): Member-facing support chat (DIANE, PETE, SAM, PAT, MAX-MINERAL, ALLIO-SUPPORT, CHIRO), specialty science reasoning (RESONANCE, SYNTHESIS, TERRA, MICROBIA, ENTHEOS), industry-intel scanning (SCOUT), on-brand image generation (PIXEL, PEXEL), and Vision AI blood/skin/X-ray analysis.
+  Research APIs — PubMed / OpenAlex / Semantic Scholar: Live literature retrieval: HIPPOCRATES (PubMed), PARACELSUS (OpenAlex + PubMed), ORACLE (Semantic Scholar).
+
+CONVERSATION HISTORY & SAVED CHATS
+Member and doctor chats are persistent. Every thread with a Support agent, the Diane nutrition agent, or a doctor-to-Science consult is saved, auto-titled from the first message, and listed in a history sidebar so users can resume where they left off. The full thread is re-sent to the agent on each turn, so context is preserved across sessions rather than reset on every message.
+
+MANAGEMENT ACCESS
+  - Agent Command Center: Trustee Dashboard → Agent Network tab.
+  - Search & Filter: all agents searchable and filterable by division.
+  - Task Assignment: direct task assignment with real-time monitoring.
+  - Agent Chat: launch a direct chat with any agent from the command center.
+  - Division Stats: per-division task counts, completion rates, and agent status.
+  - Activity Dashboard: full agent activity log (1h/6h/24h/3d/7d filters), task drill-down, and per-agent health (Trustee/Admin only).
+
+"Restoring What Medicine Forgot."
+Forgotten Formula PMA | Private Member Association
+Constitutional Authority: First & Fourteenth Amendments

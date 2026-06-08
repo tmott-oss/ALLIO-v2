@@ -1,0 +1,23 @@
+<SESSION>
+  <NAME>CS Generation 2019</NAME>
+  <CREATION_DATE>2019-10-22 02:58:07</CREATION_DATE>
+  <MODIFY_DATE>2019-10-22 02:58:07</MODIFY_DATE>
+  <DESCRIPTION>Colloidal Silver Generation
+Connect the CS Accessory to your PFG device (PFG1/PFG2*) or P3pro (thus that have a contact output) and run this session. When it is done, you can continue with imprinting other frequencies (like Support frequencies) as you would normally run it in the contact method.</DESCRIPTION>
+  <ITEM>
+    <PLAY_INDEX>1</PLAY_INDEX>
+    <FUNCTION>square95</FUNCTION>
+    <FREQUENCY>1000</FREQUENCY>
+    <OFFSET>0</OFFSET>
+    <AMPLITUDE>10</AMPLITUDE>
+    <PLAY_DURATION>1800</PLAY_DURATION>
+  </ITEM>
+  <ITEM>
+    <PLAY_INDEX>2</PLAY_INDEX>
+    <FUNCTION>square95</FUNCTION>
+    <FREQUENCY>10000</FREQUENCY>
+    <OFFSET>0</OFFSET>
+    <AMPLITUDE>10</AMPLITUDE>
+    <PLAY_DURATION>1800</PLAY_DURATION>
+  </ITEM>
+</SESSION>

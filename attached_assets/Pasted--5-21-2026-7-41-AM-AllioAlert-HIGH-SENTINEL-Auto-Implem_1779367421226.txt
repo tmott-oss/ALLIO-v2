@@ -1,0 +1,32 @@
+[5/21/2026 7:41 AM] AllioAlert: 🚨 [HIGH] SENTINEL
+Auto-Implementer Pipeline Run Summary
+Duration: 833s
+Health Check: PASSED
+Health Issues: 21
+Files Scanned: 170
+Duplicates Trashed: 0
+Files Deployed: 3
+Files Pending Review: 2
+Files Failed: 18
+Files Ignored: 47
+Cross-Agent Routed: 0
+Tasks Auto-Completed: 0
+Tasks Marked Failed: 0
+[5/21/2026 7:41 AM] AllioAlert: 🚨 [HIGH] SENTINEL
+Safety Rule Applied: ATLAS generated a financial output (Daily_Treasury___Sustainability_Check__2026_03_25__1774419408958) requiring manual review.
+[5/21/2026 7:41 AM] AllioAlert: 🚨 [URGENT] SENTINEL
+Deployment FAILED for support_for_MUSE_CANVA_Link_1776865023699 from PIXEL: Only files with binary content can be downloaded. Use Export with Docs Editors files.
+[5/21/2026 7:41 AM] AllioAlert: 🚨 [URGENT] SENTINEL
+Deployment FAILED for support_for_MUSE_CANVA_Link_1778048919809 from PIXEL: Only files with binary content can be downloaded. Use Export with Docs Editors files.
+[5/21/2026 7:41 AM] AllioAlert: 🚨 [URGENT] SENTINEL
+Deployment FAILED for support_for_FORGE_CANVA_Link_1778049178762 from PIXEL: Only files with binary content can be downloaded. Use Export with Docs Editors files.
+[5/21/2026 7:41 AM] AllioAlert: 🚨 [URGENT] SENTINEL
+Deployment FAILED for support_for_ANTIGRAVITY_CANVA_Link_1778070854511 from PIXEL: Only files with binary content can be downloaded. Use Export with Docs Editors files.
+[5/21/2026 7:41 AM] AllioAlert: 🚨 [URGENT] SENTINEL
+Deployment FAILED for support_for_MUSE_CANVA_Link_1778070931052 from PIXEL: Only files with binary content can be downloaded. Use Export with Docs Editors files.
+[5/21/2026 7:41 AM] AllioAlert: 🚨 [URGENT] SENTINEL
+Deployment FAILED for support_for_MUSE_CANVA_Link_1778138281148 from PIXEL: Only files with binary content can be downloaded. Use Export with Docs Editors files.
+[5/21/2026 7:41 AM] AllioAlert: 🚨 [URGENT] SENTINEL
+Deployment FAILED for support_for_MUSE_CANVA_Link_1778138603891 from PIXEL: Only files with binary content can be downloaded. Use Export with Docs Editors files.
+[5/21/2026 7:41 AM] AllioAlert: 🚨 [URGENT] SENTINEL
+Deployment FAILED for support_for_FORGE_CANVA_Link_1778138969504 from PIXEL: Only files with binary content can be downloaded. Use Export with Docs Editors files.

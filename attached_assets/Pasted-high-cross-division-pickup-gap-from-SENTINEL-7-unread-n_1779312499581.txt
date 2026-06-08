@@ -1,0 +1,91 @@
+high
+cross_division_pickup_gap
+from SENTINEL
+7 unread
+no channel
+Pickup gap: DR-FORMULA (5 completed, 0 written)
+
+Agent DR-FORMULA (science) marked 5 tasks 'completed' in the last 24h but produced ZERO files in the auto-implementer's scan path. This is the cross-division silent-drop bug the audit flagged. Either the agent isn't writing to 02_DIVISIONS/<div>/DR-FORMULA/output/ or it's not writing at all.
+
+8m ago
+7 recipients
+high
+agent_offline
+from SENTINEL
+7 unread
+whatsapp (fallback)
+Agent OFFLINE: CHIRO
+
+Health watcher detected CHIRO (gemini/gemini-3.1-flash-lite) flipped live -> offline. Reason: agent self-test offline: gemini failing: gemini probe exceeded 20000ms This is the first transition page. If the outage persists for 30 minutes, an urgent escalation will follow on Telegram + WhatsApp.
+
+12m ago
+7 recipients
+high
+agent_offline
+from SENTINEL
+7 unread
+whatsapp (fallback)
+Agent OFFLINE: ALLIO-SUPPORT
+
+Health watcher detected ALLIO-SUPPORT (gemini/gemini-3.1-flash-lite) flipped live -> offline. Reason: agent self-test offline: gemini failing: gemini probe exceeded 20000ms This is the first transition page. If the outage persists for 30 minutes, an urgent escalation will follow on Telegram + WhatsApp.
+
+12m ago
+7 recipients
+high
+agent_offline
+from SENTINEL
+7 unread
+whatsapp (fallback)
+Agent OFFLINE: MAX-MINERAL
+
+Health watcher detected MAX-MINERAL (gemini/gemini-3.1-flash-lite) flipped live -> offline. Reason: agent self-test offline: gemini failing: gemini probe exceeded 20000ms This is the first transition page. If the outage persists for 30 minutes, an urgent escalation will follow on Telegram + WhatsApp.
+
+12m ago
+7 recipients
+high
+agent_offline
+from SENTINEL
+7 unread
+whatsapp (fallback)
+Agent OFFLINE: DR-TRIAGE
+
+Health watcher detected DR-TRIAGE (claude/claude-sonnet-4-5-20250929) flipped live -> offline. Reason: agent self-test offline: claude failing: native: throw: claude probe exceeded 20000ms This is the first transition page. If the outage persists for 30 minutes, an urgent escalation will follow on Telegram + WhatsApp.
+
+12m ago
+7 recipients
+high
+agent_offline
+from SENTINEL
+7 unread
+whatsapp (fallback)
+Agent OFFLINE: PAT
+
+Health watcher detected PAT (gemini/gemini-3.1-flash-lite) flipped live -> offline. Reason: agent self-test offline: gemini failing: gemini probe exceeded 20000ms This is the first transition page. If the outage persists for 30 minutes, an urgent escalation will follow on Telegram + WhatsApp.
+
+12m ago
+7 recipients
+high
+agent_offline
+from SENTINEL
+7 unread
+whatsapp (fallback)
+Agent OFFLINE: SAM
+
+Health watcher detected SAM (gemini/gemini-3.1-flash-lite) flipped live -> offline. Reason: agent self-test offline: gemini failing: gemini probe exceeded 20000ms This is the first transition page. If the outage persists for 30 minutes, an urgent escalation will follow on Telegram + WhatsApp.
+
+12m ago
+7 recipients
+high
+agent_offline
+from SENTINEL
+1 unread
+whatsapp (fallback)
+Agent OFFLINE: PETE
+
+Health watcher detected PETE (gemini/gemini-3.1-flash-lite) flipped live -> offline. Reason: agent self-test offline: gemini failing: gemini probe exceeded 20000ms This is the first transition page. If the outage persists for 30 minutes, an urgent escalation will follow on Telegram + WhatsApp.
+
+12m ago
+1 recipient
+Telegram Outbox
+Primary
+50 failed

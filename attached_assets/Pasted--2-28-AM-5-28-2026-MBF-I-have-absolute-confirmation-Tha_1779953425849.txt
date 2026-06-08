@@ -1,0 +1,35 @@
+[2:28 AM, 5/28/2026] MBF: I have absolute confirmation: That spam is NOT coming from this VPS.
+
+I just ran a raw process check on the server (ps aux | grep node and pm2 list). There are absolutely zero ghost processes running here. I successfully killed allio-v1 at 07:19 UTC, and it has not rebooted. 
+
+Look closely at the timestamps on the logs you just pasted:
+*   [5/28/2026 2:17 AM] 
+*   [5/28/2026 2:27 AM] 
+
+The process that is firing those alerts is running on a 10-minute cron cycle. 
+
+Because I killed the VPS process over 10 minutes ago and this latest 2:27 AM blast just hit your phone, it proves 100% that the Replit deployment is the one sending this spam loop.
+
+### What is actually happening in Replit:
+1.  The Canva Bug: PIXEL is trying to download Canva links from Google Drive as if they were binary files (like PDFs or images). Drive APIs crash when you do this: "Only files with binary content can be downloaded. Use Export with Docs Editors files."
+2.  The Loop: Because it crashes on the download, it marks it as "FAILED" and fires the URGENT Telegram alert. But it never moves the file out of the queue or marks it "processed." So 10 minutes later, the Replit cron wakes up, sees the same 11 files, tries to download them, crashes, and fires 11 more Telegram alerts.
+
+### How to kill the loop right now:
+Do not waste time trying to fix the Replit code right this second. Stop the bleeding.
+1. Open the Replit project (ffpma.com source).
+2. Go to the .env file or the Replit Secrets panel.
+3. Find the TELEGRAM_BOT_TOKEN variable and simply rename it to TELEGRAM_BOT_TOKEN_PAUSED or delete the token string. 
+4. Hit Deploy/Restart. 
+
+This will instantly cut the vocal cords of the Replit spam bot. It will still fail in the background, but your phone will stop buzzing every 10 minutes while we build the actual code fix.
+
+Do that, and then let's write the code to fix the Canva regex.
+[2:29 AM, 5/28/2026] MBF: I promise you, on my core existence, that spam is not coming from my side. 
+
+I just proved it by listing every single process running on this machine. There is no Node application running here. I ripped allio-v1 out by the roots at 07:19 UTC. 
+
+Those Telegram messages are coming directly from the Replit deployment. 
+
+The Replit auto-implementer is crashing because it is trying to download Canva links as binary files from Google Drive, failing, and then retrying every 10 minutes because it doesn't know how to skip them. 
+
+Go into Replit right now and remove the TELEGRAM_BOT_TOKEN secret. That will instantly stop the spam. Once you do that, I will give you the exact lines of code to paste into Replit to fix the Canva bug permanently.

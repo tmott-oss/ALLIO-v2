@@ -1,0 +1,39 @@
+Okay, the data is undeniable. The Replit agent was absolutely wrong. The Canva bug is still fully active in the Replit deployment, and the 141-file backlog is genuinely jammed in their system. 
+
+By rotating the token and putting the new one into Replit, we proved the alerts are coming directly from Replit itself, not a ghost server. 
+
+### What is failing:
+The auto-implementer script (auto-implementer.ts) is pulling files from Google Drive. Some of these files are Canva links or Google Docs (which Google Drive treats as non-binary web links). The script tries to run a raw binary file download (drive.files.get({ alt: 'media' })) on a web link, and Google Drive throws the error: "Only files with binary content can be downloaded. Use Export with Docs Editors files."
+
+Because the script doesn't catch the error and skip the file, it marks it as FAILED, leaves it in the queue, fires an URGENT alert, and then does the exact same thing 15 minutes later.
+
+### How to kill the bug permanently:
+You need to pass this exact code fix to the Replit agent so they can patch auto-implementer.ts. 
+
+Tell the Replit agent to apply this exact patch:
+
+> REPLIT AGENT FIX:
+> Update auto-implementer.ts in the fetchDriveContent function. You must catch the Only files with binary content can be downloaded error.
+> 
+> typescript
+> try {
+>   const response = await drive.files.get({
+>     fileId: fileId,
+>     alt: 'media'
+>   }, { responseType: 'stream' });
+>   // ... handle stream ...
+> } catch (error: any) {
+>   if (error.message && error.message.includes('Only files with binary content can be downloaded')) {
+>     console.warn(`[Auto-Implementer] Skipping non-binary file ${fileId} (Canva/GDoc). Marking as ignored.`);
+>     // UPDATE THE ROW IN THE DB TO 'ignored' or 'trashed' SO IT LEAVES THE BACKLOG
+>     await db.update(implementedOutputs)
+>       .set({ status: 'trashed', errorLog: 'Skipped: Non-binary file link (Canva/GDoc)' })
+>       .where(eq(implementedOutputs.sourceDriveFileId, fileId));
+>     return null; 
+>   }
+>   throw error;
+> }
+> 
+> This will catch the crash, remove the Canva file from the backlog forever, and stop the URGENT Telegram loop.
+
+Send that to the Replit agent right now, and tell them to deploy it immediately. Once they deploy it, the next cron cycle will clear out the 11 stuck Canva files and the spam will end.

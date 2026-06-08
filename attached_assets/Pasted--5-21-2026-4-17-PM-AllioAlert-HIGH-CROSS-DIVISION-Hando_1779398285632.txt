@@ -1,0 +1,20 @@
+[5/21/2026 4:17 PM] AllioAlert: 🚨 [HIGH] CROSS-DIVISION
+⚠️ Handoff overdue: ANTIGRAVITY → [ANTIGRAVITY, JURIS, SENTINEL] (10m past SLA)
+[5/21/2026 4:17 PM] AllioAlert: 🚨 [HIGH] CROSS-DIVISION
+⚠️ Handoff overdue: ANTIGRAVITY → [ANTIGRAVITY, JURIS, SENTINEL] (10m past SLA)
+[5/21/2026 4:17 PM] AllioAlert: 🚨 [URGENT] SENTINEL
+Deployment FAILED for support_for_MUSE_CANVA_Link_1778070931052 from PIXEL: Only files with binary content can be downloaded. Use Export with Docs Editors files.
+[5/21/2026 4:17 PM] AllioAlert: 🚨 [URGENT] SENTINEL
+Deployment FAILED for support_for_FORGE_CANVA_Link_1778549754062 from PIXEL: Only files with binary content can be downloaded. Use Export with Docs Editors files.
+[5/21/2026 4:17 PM] AllioAlert: 🚨 [URGENT] SENTINEL
+Deployment FAILED for support_for_MUSE_CANVA_Link_1778070931052 from PIXEL: Only files with binary content can be downloaded. Use Export with Docs Editors files.
+[5/21/2026 4:17 PM] AllioAlert: 🚨 [URGENT] SENTINEL
+Deployment FAILED for support_for_FORGE_CANVA_Link_1778550923068 from PIXEL: Only files with binary content can be downloaded. Use Export with Docs Editors files.
+[5/21/2026 4:17 PM] AllioAlert: 🚨 [URGENT] SENTINEL
+Deployment FAILED for support_for_FORGE_CANVA_Link_1778550952820 from PIXEL: Only files with binary content can be downloaded. Use Export with Docs Editors files.
+[5/21/2026 4:17 PM] AllioAlert: 🚨 [URGENT] SENTINEL
+Deployment FAILED for support_for_FORGE_CANVA_Link_1778550952820 from PIXEL: Only files with binary content can be downloaded. Use Export with Docs Editors files.
+[5/21/2026 4:17 PM] AllioAlert: 🚨 [URGENT] SENTINEL
+Code deployed and verified from FORGE: Technical_Review__Cross_Division_Support__Video_production_support_needed_1774420437247. Run: npm run build && pm2 restart allio-v1 --update-env
+[5/21/2026 4:17 PM] AllioAlert: 🚨 [URGENT] SENTINEL
+Code deployed and verified from FORGE: Technical_Review__Cross_Division_Support__Video_production_support_needed_1774420437247. Run: npm run build && pm2 restart allio-v1 --update-env

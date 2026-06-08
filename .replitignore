@@ -1,0 +1,73 @@
+# The format of this file is identical to `.dockerignore`.
+# Used to keep the deployed image under the Cloud Run 8 GiB limit.
+
+# Replit-internal scratch
+.local
+.cache
+.git
+
+# Local dev artifacts
+screenshots
+.local/state
+.local/tasks
+
+# Source files for already-built frontends (only their dist is served at runtime).
+# api-server (the runtime entrypoint) only serves dist/public from doctor-pitch-deck
+# and ffpma — keep those, drop everyone else's source + dist.
+artifacts/mockup-sandbox
+artifacts/handbook-pitch-deck/src
+artifacts/handbook-pitch-deck/dist
+artifacts/handbook-pitch-deck/node_modules
+artifacts/protocol-presentation/src
+artifacts/protocol-presentation/dist
+artifacts/protocol-presentation/node_modules
+artifacts/doctor-pitch-deck/src
+artifacts/doctor-pitch-deck/node_modules
+artifacts/ffpma/src
+artifacts/ffpma/node_modules
+artifacts/pma-filing-manager/src
+artifacts/pma-filing-manager/node_modules
+
+# api-server source — only dist/index.cjs runs in production.
+# DO NOT exclude artifacts/api-server/node_modules: the bundled dist/index.cjs
+# leaves runtime deps (dotenv, express, openai, etc.) as external requires that
+# resolve via this directory's pnpm symlinks into the root node_modules/.pnpm.
+artifacts/api-server/src
+artifacts/api-server/build.ts
+
+# Heavy upload bucket — only generated_images is read at runtime via /generated.
+attached_assets/*.zip
+attached_assets/*.pdf
+attached_assets/*.pptx
+attached_assets/*.mp4
+attached_assets/*.mov
+attached_assets/*.psd
+attached_assets/Pasted-*
+attached_assets/Screenshot*
+
+# DB tooling not needed at runtime (db:push runs in dev).
+migrations
+drizzle
+**/drizzle.config.ts
+
+# Test/dev tooling
+**/__tests__
+**/*.test.ts
+**/*.test.tsx
+**/*.spec.ts
+.playwright
+playwright-report
+test-results
+
+# Logs / tmp
+*.log
+tmp
+.replit_*.log
+
+# Lockfile changes already pruned
+.pnpm-store
+
+# Stale release archives — never needed at runtime, ~500MB each
+*.tar.gz
+*.tgz
+ffpma-replit-ready.*

@@ -1,0 +1,31 @@
+kind = "web"
+previewPath = "/pma/"
+title = "Allio — PMA Filing Manager"
+version = "1.0.0"
+id = "artifacts/pma-filing-manager"
+router = "path"
+
+[[integratedSkills]]
+name = "react-vite"
+version = "1.0.0"
+
+[[services]]
+localPort = 22610
+name = "web"
+paths = ["/pma/"]
+
+[services.development]
+run = "pnpm --filter @workspace/pma-filing-manager run dev"
+
+[services.env]
+PORT = "22610"
+BASE_PATH = "/pma/"
+
+[services.production]
+build = ["pnpm", "--filter", "@workspace/pma-filing-manager", "run", "build"]
+publicDir = "artifacts/pma-filing-manager/dist/public"
+serve = "static"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"

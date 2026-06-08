@@ -1,0 +1,369 @@
+2026-05-06T20:48:03Z info: Deployment: 8235c3af-0466-4972-afac-742849eff7c6
+2026-05-06T20:48:03Z info: Build: 6154d3eb-384c-4691-9029-09c9d4d26acb
+2026-05-06T20:48:05Z info: Running Security Scan
+2026-05-06T20:51:23Z info: Security Scan Complete
+2026-05-06T20:51:28Z info: Installing packages
+--> pnpm install
+
+Scope: all 13 workspace projects
+
+Lockfile is up to date, resolution step is skipped
+
+Already up to date
+
+
+   ╭──────────────────────────────────────────╮
+   │                                          │
+   │   Update available! 10.26.1 → 10.33.4.   │
+   │   Changelog: https://pnpm.io/v/10.33.4   │
+   │     To update, run: pnpm add -g pnpm     │
+   │                                          │
+   ╰──────────────────────────────────────────╯
+
+
+. preinstall$ sh -c 'rm -f package-lock.json yarn.lock; case "$npm_config_user_agent" in pnpm/*) ;; *) echo "Use pnpm instead" >&2; exit 1 ;; esac'
+
+. preinstall: Done
+
+Done in 5.4s using pnpm v10.26.1
+
+2026-05-06T20:51:35Z info: Starting Build
+
+> workspace@0.0.0 build /home/runner/workspace
+> pnpm run typecheck && pnpm --filter @workspace/ffpma --filter @workspace/doctor-pitch-deck --filter @workspace/api-server run build
+
+
+
+> workspace@0.0.0 typecheck /home/runner/workspace
+> pnpm run typecheck:libs && pnpm -r --filter "./artifacts/**" --if-present run typecheck
+
+
+
+> workspace@0.0.0 typecheck:libs /home/runner/workspace
+> tsc --build
+
+
+Scope: 7 of 13 workspace projects
+
+artifacts/api-server typecheck$ tsc -p tsconfig.json --noEmit
+
+artifacts/doctor-pitch-deck typecheck$ tsc -p tsconfig.json --noEmit
+
+artifacts/ffpma typecheck$ tsc -p tsconfig.json --noEmit
+
+artifacts/handbook-pitch-deck typecheck$ tsc -p tsconfig.json --noEmit
+
+artifacts/doctor-pitch-deck typecheck: Done
+
+artifacts/mockup-sandbox typecheck$ tsc -p tsconfig.json --noEmit
+
+artifacts/handbook-pitch-deck typecheck: Done
+
+artifacts/pma-filing-manager typecheck$ tsc -p tsconfig.json --noEmit
+
+artifacts/mockup-sandbox typecheck: Done
+
+artifacts/protocol-presentation typecheck$ tsc -p tsconfig.json --noEmit
+
+artifacts/protocol-presentation typecheck: Done
+
+artifacts/pma-filing-manager typecheck: Done
+
+artifacts/api-server typecheck: Done
+
+artifacts/ffpma typecheck: Done
+
+Scope: 3 of 13 workspace projects
+
+artifacts/ffpma build$ vite build --config vite.config.ts
+
+artifacts/doctor-pitch-deck build$ vite build --config vite.config.ts
+
+artifacts/api-server build$ tsx ./build.ts
+
+artifacts/api-server build: building server...
+
+artifacts/api-server build: ▲ [WARNING] "import.meta" is not available with the "cjs" output format and will be empty [empty-import-meta]
+
+artifacts/api-server build:     src/services/protocol-assembly.ts:150:41:
+
+artifacts/api-server build:       150 │ ...Fn = createRequire(typeof import.meta?.url === "string" && imp...
+
+artifacts/api-server build:           ╵                              ~~~~~~~~~~~
+artifacts/api-server build:   You need to set the output format to "esm" for "import.meta" to work correctly.
+artifacts/api-server build: ▲ [WARNING] "import.meta" is not available with the "cjs" output format and will be empty [empty-import-meta]
+artifacts/api-server build:     src/services/protocol-assembly.ts:150:74:
+
+artifacts/api-server build:       150 │ ...meta?.url === "string" && import.meta.url !== "" ? import.meta...
+artifacts/api-server build:           ╵                              ~~~~~~~~~~~
+
+artifacts/api-server build:   You need to set the output format to "esm" for "import.meta" to work correctly.
+
+artifacts/api-server build: ▲ [WARNING] "import.meta" is not available with the "cjs" output format and will be empty [empty-import-meta]
+artifacts/api-server build:     src/services/protocol-assembly.ts:150:99:
+artifacts/api-server build:       150 │ ... import.meta.url !== "" ? import.meta.url : __filename ?? "fil...
+
+artifacts/api-server build:           ╵                              ~~~~~~~~~~~
+
+artifacts/api-server build:   You need to set the output format to "esm" for "import.meta" to work correctly.
+
+artifacts/doctor-pitch-deck build: vite v7.3.1 building client environment for production...
+
+artifacts/ffpma build: vite v7.3.1 building client environment for production...
+
+artifacts/doctor-pitch-deck build: transforming...
+
+artifacts/ffpma build: transforming...
+
+artifacts/api-server build: 3 warnings
+artifacts/api-server build:   dist/index.cjs  4.1mb ⚠️
+artifacts/api-server build: ⚡ Done in 703ms
+
+artifacts/api-server build: Done
+
+artifacts/ffpma build: src/components/ui/sidebar.tsx (2:0): Error when using sourcemap for reporting an error: Can't resolve original location of error.
+
+artifacts/ffpma build: src/components/ui/tooltip.tsx (2:0): Error when using sourcemap for reporting an error: Can't resolve original location of error.
+
+artifacts/doctor-pitch-deck build: ✓ 315 modules transformed.
+
+artifacts/ffpma build: src/components/ui/avatar.tsx (2:0): Error when using sourcemap for reporting an error: Can't resolve original location of error.
+
+artifacts/ffpma build: src/components/ui/dropdown-menu.tsx (2:0): Error when using sourcemap for reporting an error: Can't resolve original location of error.
+
+artifacts/ffpma build: src/components/ui/progress.tsx (2:0): Error when using sourcemap for reporting an error: Can't resolve original location of error.
+
+artifacts/ffpma build: src/components/ui/label.tsx (2:0): Error when using sourcemap for reporting an error: Can't resolve original location of error.
+
+artifacts/ffpma build: src/components/ui/select.tsx (2:0): Error when using sourcemap for reporting an error: Can't resolve original location of error.
+
+artifacts/ffpma build: src/components/ui/sheet.tsx (2:0): Error when using sourcemap for reporting an error: Can't resolve original location of error.
+
+artifacts/doctor-pitch-deck build: rendering chunks...
+
+artifacts/ffpma build: src/components/ui/calendar.tsx (2:0): Error when using sourcemap for reporting an error: Can't resolve original location of error.
+
+artifacts/doctor-pitch-deck build: computing gzip size...
+
+artifacts/doctor-pitch-deck build: dist/public/index.html                            1.77 kB │ gzip:   0.69 kB
+
+artifacts/doctor-pitch-deck build: dist/public/assets/index-BlprBGcV.css            22.49 kB │ gzip:   4.73 kB
+
+artifacts/doctor-pitch-deck build: dist/public/assets/purify.es-CovBOfck.js         22.58 kB │ gzip:   8.63 kB
+
+artifacts/doctor-pitch-deck build: dist/public/assets/index.es-CYMUok5x.js         158.78 kB │ gzip:  52.88 kB
+artifacts/doctor-pitch-deck build: dist/public/assets/html2canvas.esm-DXEQVQnt.js  201.04 kB │ gzip:  47.07 kB
+
+artifacts/doctor-pitch-deck build: dist/public/assets/index-Dk_aGm-A.js            936.48 kB │ gzip: 274.99 kB
+artifacts/doctor-pitch-deck build: ✓ built in 3.62s
+
+artifacts/doctor-pitch-deck build: (!) Some chunks are larger than 500 kB after minification. Consider:
+artifacts/doctor-pitch-deck build: - Using dynamic import() to code-split the application
+artifacts/doctor-pitch-deck build: - Use build.rollupOptions.output.manualChunks to improve chunking: https://rollupjs.org/configuration-options/#output-manualchunks
+artifacts/doctor-pitch-deck build: - Adjust chunk size limit for this warning via build.chunkSizeWarningLimit.
+
+artifacts/doctor-pitch-deck build: Done
+
+artifacts/ffpma build: ✓ 4303 modules transformed.
+
+artifacts/ffpma build: rendering chunks...
+
+artifacts/ffpma build: computing gzip size...
+
+artifacts/ffpma build: dist/public/index.html                                        3.91 kB │ gzip:   1.19 kB
+
+artifacts/ffpma build: dist/public/assets/allio_logo_reveal_1080p-B7mTdcZE.mp4  15,706.02 kB
+
+artifacts/ffpma build: dist/public/assets/index-D83g5-tY.css                       391.10 kB │ gzip:  43.23 kB
+
+artifacts/ffpma build: dist/public/assets/index-DWQoTYtW.js                      3,328.74 kB │ gzip: 860.35 kB
+
+artifacts/ffpma build: ✓ built in 9.55s
+
+artifacts/ffpma build: (!) Some chunks are larger than 500 kB after minification. Consider:
+
+artifacts/ffpma build: - Using dynamic import() to code-split the application
+
+artifacts/ffpma build: - Use build.rollupOptions.output.manualChunks to improve chunking: https://rollupjs.org/configuration-options/#output-manualchunks
+
+artifacts/ffpma build: - Adjust chunk size limit for this warning via build.chunkSizeWarningLimit.
+
+artifacts/ffpma build: Done
+
+
+> @workspace/api-server@0.0.0 build /home/runner/workspace/artifacts/api-server
+> tsx ./build.ts
+
+
+building server...
+
+▲ [WARNING] "import.meta" is not available with the "cjs" output format and will be empty [empty-import-meta]
+
+    src/services/protocol-assembly.ts:150:41:
+      150 │ ...Fn = createRequire(typeof import.meta?.url === "string" && imp...
+          ╵                              ~~~~~~~~~~~
+
+  You need to set the output format to "esm" for "import.meta" to work correctly.
+
+▲ [WARNING] "import.meta" is not available with the "cjs" output format and will be empty [empty-import-meta]
+
+    src/services/protocol-assembly.ts:150:74:
+      150 │ ...meta?.url === "string" && import.meta.url !== "" ? import.meta...
+          ╵                              ~~~~~~~~~~~
+
+  You need to set the output format to "esm" for "import.meta" to work correctly.
+
+▲ [WARNING] "import.meta" is not available with the "cjs" output format and will be empty [empty-import-meta]
+
+    src/services/protocol-assembly.ts:150:99:
+      150 │ ... import.meta.url !== "" ? import.meta.url : __filename ?? "fil...
+          ╵                              ~~~~~~~~~~~
+
+  You need to set the output format to "esm" for "import.meta" to work correctly.
+
+
+3 warnings
+
+
+  dist/index.cjs  4.1mb ⚠️
+
+⚡ Done in 288ms
+
+
+> @workspace/doctor-pitch-deck@0.0.0 build /home/runner/workspace/artifacts/doctor-pitch-deck
+> vite build --config vite.config.ts
+
+
+vite v7.3.1 building client environment for production...
+
+transforming...
+
+✓ 315 modules transformed.
+
+rendering chunks...
+
+computing gzip size...
+
+dist/public/index.html                            1.77 kB │ gzip:   0.69 kB
+dist/public/assets/index-BlprBGcV.css            22.49 kB │ gzip:   4.73 kB
+
+dist/public/assets/purify.es-CovBOfck.js         22.58 kB │ gzip:   8.63 kB
+dist/public/assets/index.es-CYMUok5x.js         158.78 kB │ gzip:  52.88 kB
+dist/public/assets/html2canvas.esm-DXEQVQnt.js  201.04 kB │ gzip:  47.07 kB
+dist/public/assets/index-Dk_aGm-A.js            936.48 kB │ gzip: 274.99 kB
+
+
+(!) Some chunks are larger than 500 kB after minification. Consider:
+- Using dynamic import() to code-split the application
+- Use build.rollupOptions.output.manualChunks to improve chunking: https://rollupjs.org/configuration-options/#output-manualchunks
+- Adjust chunk size limit for this warning via build.chunkSizeWarningLimit.
+
+✓ built in 3.20s
+
+
+> @workspace/ffpma@0.0.0 build /home/runner/workspace/artifacts/ffpma
+> vite build --config vite.config.ts
+
+
+vite v7.3.1 building client environment for production...
+
+transforming...
+
+src/components/ui/sidebar.tsx (2:0): Error when using sourcemap for reporting an error: Can't resolve original location of error.
+
+src/components/ui/tooltip.tsx (2:0): Error when using sourcemap for reporting an error: Can't resolve original location of error.
+
+src/components/ui/dropdown-menu.tsx (2:0): Error when using sourcemap for reporting an error: Can't resolve original location of error.
+
+src/components/ui/label.tsx (2:0): Error when using sourcemap for reporting an error: Can't resolve original location of error.
+
+src/components/ui/progress.tsx (2:0): Error when using sourcemap for reporting an error: Can't resolve original location of error.
+
+src/components/ui/avatar.tsx (2:0): Error when using sourcemap for reporting an error: Can't resolve original location of error.
+
+src/components/ui/sheet.tsx (2:0): Error when using sourcemap for reporting an error: Can't resolve original location of error.
+
+src/components/ui/select.tsx (2:0): Error when using sourcemap for reporting an error: Can't resolve original location of error.
+
+src/components/ui/calendar.tsx (2:0): Error when using sourcemap for reporting an error: Can't resolve original location of error.
+
+✓ 4303 modules transformed.
+
+rendering chunks...
+
+computing gzip size...
+
+dist/public/index.html                                        3.91 kB │ gzip:   1.19 kB
+dist/public/assets/allio_logo_reveal_1080p-B7mTdcZE.mp4  15,706.02 kB
+dist/public/assets/index-D83g5-tY.css                       391.10 kB │ gzip:  43.23 kB
+dist/public/assets/index-DWQoTYtW.js                      3,328.74 kB │ gzip: 860.35 kB
+
+✓ built in 8.28s
+
+
+(!) Some chunks are larger than 500 kB after minification. Consider:
+- Using dynamic import() to code-split the application
+- Use build.rollupOptions.output.manualChunks to improve chunking: https://rollupjs.org/configuration-options/#output-manualchunks
+- Adjust chunk size limit for this warning via build.chunkSizeWarningLimit.
+
+
+> @workspace/handbook-pitch-deck@0.0.0 build /home/runner/workspace/artifacts/handbook-pitch-deck
+> vite build --config vite.config.ts
+
+
+vite v7.3.1 building client environment for production...
+
+transforming...
+
+✓ 320 modules transformed.
+
+rendering chunks...
+
+computing gzip size...
+
+dist/public/index.html                            1.78 kB │ gzip:   0.68 kB
+
+dist/public/assets/index-BKCXvFpT.css            31.56 kB │ gzip:   5.22 kB
+dist/public/assets/purify.es-CovBOfck.js         22.58 kB │ gzip:   8.63 kB
+dist/public/assets/index.es-DWa5qnxb.js         158.78 kB │ gzip:  52.88 kB
+dist/public/assets/html2canvas.esm-DXEQVQnt.js  201.04 kB │ gzip:  47.07 kB
+dist/public/assets/index-B8IT4ygr.js            966.91 kB │ gzip: 279.38 kB
+
+
+(!) Some chunks are larger than 500 kB after minification. Consider:
+- Using dynamic import() to code-split the application
+- Use build.rollupOptions.output.manualChunks to improve chunking: https://rollupjs.org/configuration-options/#output-manualchunks
+- Adjust chunk size limit for this warning via build.chunkSizeWarningLimit.
+
+✓ built in 3.09s
+
+
+> @workspace/pma-filing-manager@0.0.0 build /home/runner/workspace/artifacts/pma-filing-manager
+> vite build --config vite.config.ts
+
+
+vite v7.3.1 building client environment for production...
+
+transforming...
+
+✓ 5 modules transformed.
+
+✗ Build failed in 113ms
+error during build:
+[@tailwindcss/vite:generate:build] Cannot apply unknown utility class `border-border`
+file: /home/runner/workspace/artifacts/pma-filing-manager/src/index.css
+    at onInvalidCandidate (file:///home/runner/workspace/node_modules/.pnpm/tailwindcss@4.2.1/node_modules/tailwindcss/dist/chunk-L5IEUH3R.mjs:21:1511)
+    at $e (file:///home/runner/workspace/node_modules/.pnpm/tailwindcss@4.2.1/node_modules/tailwindcss/dist/chunk-L5IEUH3R.mjs:16:37066)
+    at file:///home/runner/workspace/node_modules/.pnpm/tailwindcss@4.2.1/node_modules/tailwindcss/dist/chunk-L5IEUH3R.mjs:21:355
+    at Ar (file:///home/runner/workspace/node_modules/.pnpm/tailwindcss@4.2.1/node_modules/tailwindcss/dist/chunk-L5IEUH3R.mjs:3:1733)
+    at I (file:///home/runner/workspace/node_modules/.pnpm/tailwindcss@4.2.1/node_modules/tailwindcss/dist/chunk-L5IEUH3R.mjs:3:1377)
+    at Ce (file:///home/runner/workspace/node_modules/.pnpm/tailwindcss@4.2.1/node_modules/tailwindcss/dist/chunk-L5IEUH3R.mjs:21:172)
+    at Gi (file:///home/runner/workspace/node_modules/.pnpm/tailwindcss@4.2.1/node_modules/tailwindcss/dist/chunk-L5IEUH3R.mjs:38:294)
+    at async ao (file:///home/runner/workspace/node_modules/.pnpm/tailwindcss@4.2.1/node_modules/tailwindcss/dist/chunk-L5IEUH3R.mjs:38:631)
+    at async vf (file:///home/runner/workspace/node_modules/.pnpm/tailwindcss@4.2.1/node_modules/tailwindcss/dist/chunk-L5IEUH3R.mjs:38:1406)
+    at async uu (file:///home/runner/workspace/node_modules/.pnpm/@tailwindcss+node@4.2.1/node_modules/@tailwindcss/node/dist/index.mjs:10:3458)
+
+/home/runner/workspace/artifacts/pma-filing-manager:
+ ERR_PNPM_RECURSIVE_RUN_FIRST_FAIL  @workspace/pma-filing-manager@0.0.0 build: `vite build --config vite.config.ts`
+Exit status 1
+

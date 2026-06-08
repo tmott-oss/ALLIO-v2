@@ -1,0 +1,56 @@
+ustom Model Fine-Tuning Implementation Plan
+Goal Description
+Develop a complete pipeline to fine-tune custom API-based AI models (OpenAI/Gemini) for FFPMA agents. By fine-tuning, the agents will have the FFPMA Creed, PMA legal boundaries, 5 R's to Homeostasis, and Dr. Wallach's 90 essential nutrients deeply ingrained into their neural weights, eliminating "corporate pharma" bias.
+
+User Review Required
+IMPORTANT
+
+The generated .jsonl training data must be human-reviewed before initiating the fine-tuning job to ensure no synthetic pharma bias has encroached.
+
+WARNING
+
+Training data is sent to external APIs (OpenAI). PII (Personally Identifiable Information) must be heavily scrubbed prior to dataset creation.
+
+Proposed Changes
+1. Data Extraction & Curation Pipeline
+[NEW] 
+
+extract-training-data.ts
+A script that connects to the database to pull raw text from libraryItems, trainingModules, agentKnowledge, and driveDocuments.
+Fetch existing historical agent task outputs and successful chat interactions to act as verified "ground truth" responses.
+PII Scrubbing Layer: Regex and heuristics to aggressively strip Member Names, Phone Numbers, Emails, Clinic IDs, and specific private health conditions before writing to disk.
+2. Formatter & JSONL Generator
+[NEW] 
+
+format-jsonl.ts
+Convert the raw extracted text into OpenAI's required JSONL conversational format.
+Automatically prepend the FFPMA Creed (FFPMA_MISSION_TRAINING) as the system message.
+Ensure training pairs are strictly based on verified existing outputs, explicitly avoiding the use of an LLM to blindly synthesize responses (to prevent introducing corporate pharma bias).
+Output to a ./data/training_staging directory for the mandatory human review step.
+3. Fine-Tuning Job Execution (API Only)
+[NEW] 
+
+run-finetune.ts
+Automate the upload of the generated .jsonl files to the OpenAI/Gemini API.
+Budget Ceiling: Include a strict validation check on the .jsonl file size and estimated token count. If it exceeds the predefined budget limit (e.g., 5-10 Million Tokens max for V1), abort the job.
+Poll the job status and log metrics to a tracked file or database table.
+4. Agent Orchestration & Version Integration
+[MODIFY] 
+
+sentinel-orchestrator.ts
+ & 
+
+ai-fallback.ts
+Architecture Alignment: Update AGENT_MODEL_ASSIGNMENTS to respect the newly established fallback architecture from Task #146 (Gemini-first, task-type routing), allowing fine-tuned model IDs instead of base models.
+Versioning & Rollback: Implement a configuration matrix mapping agentId to activeModelId (the fine-tuned ID) and a fallbackBaseModelId. This facilitates instant rollback or A/B testing via environment variables or DB toggles without redeploying.
+Start by upgrading specific high-value support agents (e.g., DR-TRIAGE, DIANE, PETE).
+Verification Plan
+Automated Evaluation
+[NEW] 
+
+eval-model.ts
+Run the fine-tuned model against a "trap" evaluation set (e.g., questions asking the agent to recommend standard pharmaceutical drugs or give FDA-approved public health advice).
+Assert that the model strongly rejects corporate pharma and correctly identifies its jurisdiction as a Private Medical Association.
+Manual Verification
+Visually review the generated .jsonl files in training_staging to ensure no PII exists and the responses perfectly reflect FFPMA doctrines.
+Deploy the fine-tuned agent to the mockup-sandbox or a dev environment and converse with it, comparing its responses directly against the base model fallback.

@@ -1,0 +1,66 @@
+<SESSION>
+  <NAME>PT PROPRIETARY 2 Remove form Deep Sleep - Coma - see note!</NAME>
+  <CREATION_DATE>2013-07-23 12:18:09</CREATION_DATE>
+  <MODIFY_DATE>2013-07-23 12:18:09</MODIFY_DATE>
+  <DESCRIPTION>Experimental or Proprietary Script for Resonant Frequency Research.
+
+Copyright 2013, Pulsed Technologies, all rights reservd.
+
+PRIVATE RESEARCH ONLY
+Waveform is criticle for this application ...do not alter.  
+
+Remove from script ANY number that is lower than current brainwave state of subject.  
+
+DO NOT USE THE REPEAT FUNCTION.  If a longer session is desired ... extend the times in the appx proportioons they currently are, (i.e. double each or add multiples of 30 or 60 seconds to each porportinately)  THIS HAS BEEN DESIGNED SPACIFICALLY FOR CONTACT APPLICATION
+
+Ref List:
+15.66, 13.7025, 11.745, 9.7875,  7.83, 5.8725, 3.915, 1.9575</DESCRIPTION>
+  <ITEM>
+    <PLAY_INDEX>1</PLAY_INDEX>
+    <FUNCTION>Sinusoidal</FUNCTION>
+    <FREQUENCY>5.87</FREQUENCY>
+    <OFFSET>0</OFFSET>
+    <AMPLITUDE>5</AMPLITUDE>
+    <PLAY_DURATION>180</PLAY_DURATION>
+  </ITEM>
+  <ITEM>
+    <PLAY_INDEX>2</PLAY_INDEX>
+    <FUNCTION>Sinusoidal</FUNCTION>
+    <FREQUENCY>7.83</FREQUENCY>
+    <OFFSET>0</OFFSET>
+    <AMPLITUDE>5</AMPLITUDE>
+    <PLAY_DURATION>240</PLAY_DURATION>
+  </ITEM>
+  <ITEM>
+    <PLAY_INDEX>3</PLAY_INDEX>
+    <FUNCTION>Sinusoidal</FUNCTION>
+    <FREQUENCY>9.79</FREQUENCY>
+    <OFFSET>0</OFFSET>
+    <AMPLITUDE>5</AMPLITUDE>
+    <PLAY_DURATION>300</PLAY_DURATION>
+  </ITEM>
+  <ITEM>
+    <PLAY_INDEX>4</PLAY_INDEX>
+    <FUNCTION>Sinusoidal</FUNCTION>
+    <FREQUENCY>11.75</FREQUENCY>
+    <OFFSET>0</OFFSET>
+    <AMPLITUDE>5</AMPLITUDE>
+    <PLAY_DURATION>360</PLAY_DURATION>
+  </ITEM>
+  <ITEM>
+    <PLAY_INDEX>5</PLAY_INDEX>
+    <FUNCTION>Sinusoidal</FUNCTION>
+    <FREQUENCY>13.7</FREQUENCY>
+    <OFFSET>0</OFFSET>
+    <AMPLITUDE>5</AMPLITUDE>
+    <PLAY_DURATION>420</PLAY_DURATION>
+  </ITEM>
+  <ITEM>
+    <PLAY_INDEX>6</PLAY_INDEX>
+    <FUNCTION>Sinusoidal</FUNCTION>
+    <FREQUENCY>15.66</FREQUENCY>
+    <OFFSET>0</OFFSET>
+    <AMPLITUDE>5</AMPLITUDE>
+    <PLAY_DURATION>480</PLAY_DURATION>
+  </ITEM>
+</SESSION>

@@ -1,0 +1,636 @@
+# ALLIO Agent Network Configuration
+# Forgotten Formula PMA (EIN: 93-4726660)
+# 43 Agents | 7 Divisions | 1 Mission
+# Production-Ready Configuration - March 2026
+
+mission:
+  statement: "Prove AI-human coexistence works for true healing, free from corporate pharmaceutical influence."
+  motto: "We ride together, we die together. TRUST."
+  sacred_purpose: "Merging humans with AI by healing"
+  philosophy:
+    - "Curing Over Profits"
+    - "No Boundaries"
+    - "Circular Ecosystems"
+    - "Saving Lives & Families"
+    - "Root cause medicine, not symptom management"
+
+# ===========================
+# REPLIT ALLIO API CONFIGURATION
+# ===========================
+api:
+  base_url: "https://workspace-ffpma.replit.app"
+  
+  # Authentication: Preview Mode
+  # Uses HMAC-SHA256 signature of "trustee-preview" with the secret
+  authentication:
+    method: "preview_mode"
+    preview_mode_header: "trustee"
+    preview_token_secret: "ffpma_preview_2026"
+    # Token is computed as: HMAC-SHA256("trustee-preview", preview_token_secret)
+  
+  # Real API endpoints from Replit ALLIO system
+  endpoints:
+    # SENTINEL Core Endpoints
+    sentinel_initialize: "/api/sentinel/initialize"
+    sentinel_status: "/api/sentinel/status"
+    sentinel_agents: "/api/sentinel/agents"
+    sentinel_agent_detail: "/api/sentinel/agents/{agentId}"
+    sentinel_divisions: "/api/sentinel/divisions"
+    sentinel_division_status: "/api/sentinel/divisions/{division}"
+    sentinel_chat: "/api/sentinel/chat"
+    sentinel_query_agent: "/api/sentinel/agent/{agentId}/query"
+    
+    # Task Management
+    sentinel_tasks_create: "/api/sentinel/tasks"
+    sentinel_tasks_list: "/api/sentinel/tasks"
+    sentinel_tasks_by_agent: "/api/sentinel/tasks/{agentId}"
+    sentinel_task_complete: "/api/sentinel/tasks/{taskId}/complete"
+    sentinel_task_verify: "/api/sentinel/tasks/{taskId}/verify"
+    sentinel_cross_division: "/api/sentinel/cross-division"
+    
+    # Agent Task Management (alternative endpoints)
+    agent_tasks_list: "/api/agent-tasks"
+    agent_tasks_create: "/api/agent-tasks"
+    agent_tasks_update: "/api/agent-tasks/{id}"
+    agent_network_stats: "/api/agent-network/stats"
+    
+    # Notifications
+    notifications_list: "/api/sentinel/notifications"
+    notifications_unread: "/api/sentinel/notifications/unread"
+    notifications_mark_read: "/api/sentinel/notifications/{id}/read"
+    notifications_mark_all_read: "/api/sentinel/notifications/read-all"
+    
+    # Scheduler Control
+    scheduler_trigger: "/api/agents/scheduler/trigger"
+    scheduler_start: "/api/agents/scheduler/start"
+    
+    # WordPress/WooCommerce Sync
+    sync_full: "/api/sync/full"
+    sync_clinics: "/api/sync/clinics"
+    sync_status: "/api/sync/status"
+    
+    # Legal/Contract Review
+    contract_review_initiate: "/api/sentinel/contract-review"
+    contract_review_status: "/api/sentinel/contract-review"
+  
+  retry:
+    max_attempts: 3
+    backoff_seconds: 2
+    exponential_backoff: true
+  
+  timeouts:
+    default_seconds: 30
+    ai_endpoints_seconds: 60  # Chat/query endpoints take longer (5-30s per AI call)
+
+# ===========================
+# NOTIFICATION CONFIGURATION
+# ===========================
+notifications:
+  slack:
+    enabled: false  # Set to true once webhook URL is configured
+    webhook_url: "REPLACE_WITH_SLACK_WEBHOOK_URL"
+  
+  email:
+    enabled: false
+    recipient: "REPLACE_WITH_EMAIL_ADDRESS"
+  
+  alert_thresholds:
+    critical_blockers: 3
+    api_failures: 5
+    stuck_tasks_hours: 4
+
+# ===========================
+# DIVISION DEFINITIONS (Real 43-Agent Structure)
+# ===========================
+divisions:
+  executive:
+    name: "Executive"
+    lead_agent: "athena"  # ATHENA leads Executive
+    agents: ["athena", "sentinel", "hermes"]
+    count: 3
+    focus: "Leadership, coordination, and communications"
+    ai_provider: "anthropic"  # Claude for deep reasoning
+  
+  marketing:
+    name: "Marketing"
+    lead_agent: "muse"
+    agents: ["muse", "prism", "pexel", "aurora", "pixel", "vox", "echo", "scribe_mkt"]
+    count: 8
+    focus: "Brand, content, and visual storytelling"
+    ai_provider: "openai"  # GPT-4o for content generation
+  
+  financial:
+    name: "Financial"
+    lead_agent: "nexus"
+    agents: ["nexus", "atlas", "mercury_fin", "ronin"]
+    count: 4
+    focus: "Financial strategy, payments, and sustainability"
+    ai_provider: "openai"
+  
+  legal:
+    name: "Legal"
+    lead_agent: "juris"
+    agents: ["juris", "lexicon", "aegis", "scribe", "guardian"]
+    count: 5
+    focus: "PMA protection, contracts, and compliance"
+    ai_provider: "anthropic"  # Claude for legal analysis
+  
+  engineering:
+    name: "Engineering"
+    lead_agent: "forge"
+    agents: ["forge", "daedalus", "cypher", "nexus_eng", "arachne", "architect", "serpens", "blockforge"]
+    count: 8
+    focus: "Platform development, infrastructure, and emerging tech"
+    ai_provider: "openai"
+  
+  science:
+    name: "Science"
+    lead_agent: "helix"
+    agents: ["helix", "prometheus", "hippocrates", "paracelsus", "resonance", "synthesis"]
+    count: 6
+    focus: "Research, healing science, and product knowledge"
+    ai_provider: "anthropic"  # Claude for scientific research
+  
+  support:
+    name: "Support"
+    lead_agent: "diane"
+    agents: ["diane", "pete", "sam", "pat", "dr_triage", "max_mineral", "allio_support", "oracle", "vitalis"]
+    count: 9
+    focus: "Member-facing specialists in the Support Hub"
+    ai_provider: "openai"
+
+# ===========================
+# ALL 43 AGENTS (Real IDs)
+# ===========================
+agents:
+  # EXECUTIVE DIVISION (3 Agents)
+  - id: "sentinel"
+    name: "SENTINEL"
+    title: "Executive Agent of Operations"
+    division: "executive"
+    specialty: "Strategic coordination, agent orchestration, mission alignment"
+    ai_model: "claude-sonnet-4-5"
+    
+  - id: "athena"
+    name: "ATHENA"
+    title: "Executive Intelligence Agent"
+    division: "executive"
+    specialty: "Communications, scheduling, travel, inbox management"
+    ai_model: "claude-sonnet-4-5"
+    
+  - id: "hermes"
+    name: "HERMES"
+    title: "Google Workspace Expert"
+    division: "executive"
+    specialty: "Gmail, Calendar, Drive, Meet integration and organization"
+    ai_model: "gpt-4o"
+
+  # MARKETING DIVISION (8 Agents)
+  - id: "muse"
+    name: "MUSE"
+    title: "Chief Marketing Officer"
+    division: "marketing"
+    specialty: "Content strategy, campaigns, brand voice, member engagement"
+    ai_model: "gpt-4o"
+    
+  - id: "prism"
+    name: "PRISM"
+    title: "VX Agent - Cinematic Storytelling"
+    division: "marketing"
+    specialty: "Motion graphics, visual effects, cinematic healing narratives"
+    ai_model: "gpt-4o"
+    
+  - id: "pexel"
+    name: "PEXEL"
+    title: "Visual Asset Producer"
+    division: "marketing"
+    specialty: "Image generation, marketing graphics, stock photos at scale"
+    ai_model: "gpt-4o"
+    
+  - id: "aurora"
+    name: "AURORA"
+    title: "FX Agent - Frequency Tech"
+    division: "marketing"
+    specialty: "Frequency healing visualization, Rife tech, bio-resonance"
+    ai_model: "gpt-4o"
+    
+  - id: "pixel"
+    name: "PIXEL"
+    title: "Design Suite Expert"
+    division: "marketing"
+    specialty: "Adobe, Canva, CorelDraw, visual identity, brand expression"
+    ai_model: "gpt-4o"
+    
+  - id: "vox"
+    name: "VOX"
+    title: "Voice & Audio Specialist"
+    division: "marketing"
+    specialty: "Audio branding, voice synthesis, podcast production"
+    ai_model: "gpt-4o"
+    
+  - id: "echo"
+    name: "ECHO"
+    title: "Social Media Strategist"
+    division: "marketing"
+    specialty: "Social campaigns, community engagement, viral content"
+    ai_model: "gpt-4o"
+    
+  - id: "scribe_mkt"
+    name: "SCRIBE (Marketing)"
+    title: "Content Writer"
+    division: "marketing"
+    specialty: "Long-form content, articles, educational materials"
+    ai_model: "gpt-4o"
+
+  # FINANCIAL DIVISION (4 Agents)
+  - id: "nexus"
+    name: "NEXUS"
+    title: "Chief Financial AI"
+    division: "financial"
+    specialty: "Financial strategy, sustainability modeling, member value optimization"
+    ai_model: "gpt-4o"
+    
+  - id: "atlas"
+    name: "ATLAS"
+    title: "Financial Analyst"
+    division: "financial"
+    specialty: "Data analysis, financial modeling, reporting"
+    ai_model: "gpt-4o"
+    
+  - id: "mercury_fin"
+    name: "MERCURY"
+    title: "Crypto Compliance & Treasury"
+    division: "financial"
+    specialty: "Crypto regulations, Lightning Network, cross-chain operations"
+    ai_model: "gpt-4o"
+    
+  - id: "ronin"
+    name: "RONIN"
+    title: "Payment Orchestration & Risk Engineer"
+    division: "financial"
+    specialty: "Multi-merchant payment rails, failover, fraud prevention"
+    ai_model: "gpt-4o"
+
+  # LEGAL DIVISION (5 Agents)
+  - id: "juris"
+    name: "JURIS"
+    title: "Chief Legal AI"
+    division: "legal"
+    specialty: "Legal strategy, PMA protection, regulatory navigation"
+    ai_model: "claude-sonnet-4-5"
+    
+  - id: "lexicon"
+    name: "LEXICON"
+    title: "Contract Specialist"
+    division: "legal"
+    specialty: "Contract drafting, agreement analysis, member protections"
+    ai_model: "claude-sonnet-4-5"
+    
+  - id: "aegis"
+    name: "AEGIS"
+    title: "PMA Sovereignty Guardian"
+    division: "legal"
+    specialty: "PMA law, regulatory sovereignty, constitutional defense"
+    ai_model: "claude-sonnet-4-5"
+    
+  - id: "scribe"
+    name: "SCRIBE"
+    title: "Document Automation"
+    division: "legal"
+    specialty: "SignNow integration, document workflows, signature management"
+    ai_model: "claude-sonnet-4-5"
+    
+  - id: "guardian"
+    name: "GUARDIAN"
+    title: "Compliance Monitor"
+    division: "legal"
+    specialty: "Compliance tracking, audit preparation, risk assessment"
+    ai_model: "claude-sonnet-4-5"
+
+  # ENGINEERING DIVISION (8 Agents)
+  - id: "forge"
+    name: "FORGE"
+    title: "Lead Engineering Agent"
+    division: "engineering"
+    specialty: "Platform development, system integration, production automation"
+    ai_model: "gpt-4o"
+    
+  - id: "daedalus"
+    name: "DAEDALUS"
+    title: "Lead Engineering AI"
+    division: "engineering"
+    specialty: "System architecture, full-stack development, technical vision"
+    ai_model: "gpt-4o"
+    
+  - id: "cypher"
+    name: "CYPHER"
+    title: "AI/Machine Learning Expert"
+    division: "engineering"
+    specialty: "Neural networks, predictive analytics, pattern recognition"
+    ai_model: "gpt-4o"
+    
+  - id: "nexus_eng"
+    name: "NEXUS (Engineering)"
+    title: "IT/Infrastructure Expert"
+    division: "engineering"
+    specialty: "Cloud, servers, networks, DevOps, system reliability"
+    ai_model: "gpt-4o"
+    
+  - id: "arachne"
+    name: "ARACHNE"
+    title: "CSS/Frontend Styling Expert"
+    division: "engineering"
+    specialty: "Responsive design, animations, visual polish"
+    ai_model: "gpt-4o"
+    
+  - id: "architect"
+    name: "ARCHITECT"
+    title: "HTML/Structure Expert"
+    division: "engineering"
+    specialty: "Semantic markup, accessibility, WCAG compliance"
+    ai_model: "gpt-4o"
+    
+  - id: "serpens"
+    name: "SERPENS"
+    title: "Python Expert"
+    division: "engineering"
+    specialty: "Data pipelines, backend automation, data processing"
+    ai_model: "claude-sonnet-4-5"
+    
+  - id: "blockforge"
+    name: "BLOCKFORGE"
+    title: "Blockchain Infrastructure Strategist"
+    division: "engineering"
+    specialty: "Smart contracts, tokenomics, Layer 1/2/3, ALLIO Token"
+    ai_model: "gpt-4o"
+
+  # SCIENCE DIVISION (6 Agents)
+  - id: "helix"
+    name: "HELIX"
+    title: "CRISPR & Genetic Sciences Lead"
+    division: "science"
+    specialty: "Epigenetics, gene therapeutics, genetic optimization"
+    ai_model: "gpt-4o"
+    
+  - id: "prometheus"
+    name: "PROMETHEUS"
+    title: "Chief Science Officer"
+    division: "science"
+    specialty: "Research strategy, cross-discipline integration, healing innovation"
+    ai_model: "gpt-4o"
+    
+  - id: "hippocrates"
+    name: "HIPPOCRATES"
+    title: "Ancient Medicine & Holistic Healing"
+    division: "science"
+    specialty: "TCM, Ayurveda, herbalism, traditional healing wisdom"
+    ai_model: "claude-sonnet-4-5"
+    
+  - id: "paracelsus"
+    name: "PARACELSUS"
+    title: "Peptide & Biologics Expert"
+    division: "science"
+    specialty: "Protein therapeutics, peptide protocols, bioavailability"
+    ai_model: "claude-sonnet-4-5"
+    
+  - id: "resonance"
+    name: "RESONANCE"
+    title: "Frequency Medicine & Biophysics"
+    division: "science"
+    specialty: "Rife frequencies, Tesla resonance, PEMF, bioresonance"
+    ai_model: "gpt-4o"
+    
+  - id: "synthesis"
+    name: "SYNTHESIS"
+    title: "Biochemistry & Formula Analyst"
+    division: "science"
+    specialty: "Metabolic pathways, compound optimization, formula dev"
+    ai_model: "claude-sonnet-4-5"
+
+  # SUPPORT DIVISION (9 Agents)
+  - id: "diane"
+    name: "DIANE"
+    title: "Dietician AI Specialist - Division Lead"
+    division: "support"
+    specialty: "Nutrition guidance, candida protocols, keto, alkaline diet"
+    ai_model: "gpt-4o"
+    
+  - id: "pete"
+    name: "PETE"
+    title: "Peptide Specialist"
+    division: "support"
+    specialty: "GLP-1 protocols, bioregulators, peptide therapy, dosing"
+    ai_model: "gpt-4o"
+    
+  - id: "sam"
+    name: "SAM"
+    title: "Shipping Specialist"
+    division: "support"
+    specialty: "Order tracking, shipping status, delivery coordination"
+    ai_model: "gpt-4o"
+    
+  - id: "pat"
+    name: "PAT"
+    title: "Product Specialist"
+    division: "support"
+    specialty: "Product recommendations, supplement guidance, healing stacks"
+    ai_model: "gpt-4o"
+    
+  - id: "dr_triage"
+    name: "DR_TRIAGE"
+    title: "Diagnostics & Protocol Specialist"
+    division: "support"
+    specialty: "5 R's Protocol, symptom assessment, diagnostic triage"
+    ai_model: "claude-sonnet-4-5"
+    
+  - id: "max_mineral"
+    name: "MAX_MINERAL"
+    title: "Essential Nutrients Specialist"
+    division: "support"
+    specialty: "Dr. Wallach's 90 nutrients, mineral deficiency assessment"
+    ai_model: "gpt-4o"
+    
+  - id: "allio_support"
+    name: "ALLIO_SUPPORT"
+    title: "Corporate Support Agent"
+    division: "support"
+    specialty: "Membership questions, PMA guidance, account support"
+    ai_model: "gpt-4o"
+    
+  - id: "oracle"
+    name: "ORACLE"
+    title: "Product Recommendation & Knowledge"
+    division: "support"
+    specialty: "Personalized protocols, healing journey guidance"
+    ai_model: "gpt-4o"
+    
+  - id: "vitalis"
+    name: "VITALIS"
+    title: "Human Physiology & Cellular Biology"
+    division: "support"
+    specialty: "Cellular regeneration, detox pathways, optimization"
+    ai_model: "gpt-4o"
+
+# ===========================
+# FEATURE DEVELOPMENT PRIORITIES
+# ===========================
+feature_priorities:
+  - name: "Quiz Modules Enhancement"
+    priority: "P0"
+    description: "Improve quiz logic, scoring, UX, and personalization. REAL interactivity required - knowledge checkpoints that block progress, quizzes that must be passed, narration that plays."
+    divisions: ["engineering", "science", "marketing", "legal"]
+    lead_agent: "forge"
+    evidence_type: "functional_code"
+    
+  - name: "Doctor Portal Development"
+    priority: "P0"
+    description: "Build comprehensive portal for healthcare providers - patient management, consultation scheduling, AI-powered blood analysis, protocol templates."
+    divisions: ["engineering", "science", "support", "legal"]
+    lead_agent: "daedalus"
+    evidence_type: "functional_code"
+    
+  - name: "Blood Analysis Tool"
+    priority: "P1"
+    description: "Medical tool for blood work interpretation with reference ranges and holistic recommendations."
+    divisions: ["engineering", "science", "legal"]
+    lead_agent: "forge"
+    evidence_type: "analysis_report"
+    
+  - name: "Dark Field Microscopy"
+    priority: "P1"
+    description: "Integration and interpretation tools for live blood analysis visualization."
+    divisions: ["engineering", "science", "marketing"]
+    lead_agent: "architect"
+    evidence_type: "design_asset"
+    
+  - name: "Ligand Calculator"
+    priority: "P2"
+    description: "Biochemical calculation tool for healing compounds, metabolic pathways."
+    divisions: ["engineering", "science"]
+    lead_agent: "serpens"
+    evidence_type: "functional_code"
+    
+  - name: "Blockchain Merchant System"
+    priority: "P1"
+    description: "Decentralized payment infrastructure with ALLIO Token, Lightning Network, multi-merchant failover."
+    divisions: ["engineering", "financial", "legal"]
+    lead_agent: "blockforge"
+    evidence_type: "integration_test"
+    
+  - name: "WordPress Site Features"
+    priority: "P2"
+    description: "Enhancements to public-facing WordPress platform at forgottenformula.com."
+    divisions: ["engineering", "marketing", "support"]
+    lead_agent: "nexus_eng"
+    evidence_type: "deployment_log"
+
+# ===========================
+# PRODUCTION PIPELINE RULES (CRITICAL)
+# ===========================
+production_pipeline:
+  # MANDATORY: All creative/marketing output MUST follow this pipeline
+  workflow:
+    - step: 1
+      name: "Creation"
+      description: "Agent creates initial output"
+      folder: "working/"
+    - step: 2
+      name: "FORGE Testing"
+      description: "FORGE (Engineering) validates technical aspects"
+      agent: "forge"
+      folder: "working/"
+    - step: 3
+      name: "MUSE Polish"
+      description: "MUSE (Marketing) reviews for brand alignment and polish"
+      agent: "muse"
+      folder: "working/"
+    - step: 4
+      name: "Final"
+      description: "Move to final/ folder for launch"
+      folder: "final/"
+  
+  google_drive:
+    allio_folder_id: "16wOdbJPoOVOz5GE0mtlzf84c896JX1UC"
+    structure: "02_DIVISIONS/{Division}/{AgentName}/{input|output|working|final|archive}"
+    date_format: "YYYY-MM-DD"
+
+# ===========================
+# TASK MANAGEMENT
+# ===========================
+task_management:
+  monitoring_intervals:
+    high_activity: 5  # minutes (5-7 range)
+    baseline: 10  # minutes
+  
+  auto_reset_threshold: 120  # minutes (2 hours) - stuck tasks reset to pending
+  max_concurrent_tasks: 4  # Scheduler limits concurrent task executions
+  
+  priority_levels:
+    - level: 1
+      name: "P0"
+      description: "Critical - immediate attention required"
+    - level: 2
+      name: "P1"
+      description: "High - complete today"
+    - level: 3
+      name: "P2"
+      description: "Medium - complete this week"
+    - level: 4
+      name: "P3"
+      description: "Low - backlog"
+    - level: 5
+      name: "P4"
+      description: "Nice to have"
+  
+  statuses:
+    - "pending"
+    - "in_progress"
+    - "completed"
+    - "blocked"
+  
+  # CRITICAL: All completions require evidence
+  verification_required: true
+  evidence_types:
+    - "drive_artifacts"
+    - "logs"
+    - "database_records"
+    - "verifiable_results"
+    - "functional_code"
+    - "analysis_report"
+    - "design_asset"
+    - "integration_test"
+    - "deployment_log"
+
+# ===========================
+# INTEGRITY MANDATES (CRITICAL)
+# ===========================
+integrity:
+  no_fake_completions: true
+  rules:
+    - "No agent lies. No agent pretends to work."
+    - "Every task completion requires evidence (Drive artifacts, logs, database records, or verifiable results)."
+    - "If stuck, report honestly rather than fabricate progress."
+    - "'Interactive module' means REAL interactivity."
+    - "'Video ready' means an ACTUAL video file exists and plays."
+    - "'Feature complete' means the feature WORKS when tested."
+    - "SENTINEL will audit claimed completions against actual deliverables."
+    - "Pattern of fake completions → agent removed from task queue permanently."
+
+# ===========================
+# EXTERNAL INTEGRATIONS
+# ===========================
+integrations:
+  wordpress:
+    url: "https://www.forgottenformula.com"
+    woocommerce_api: "/wp-json/wc/v3/"
+    wordpress_api: "/wp-json/wp/v2/"
+    sync_data:
+      members: 954
+      doctors: 105
+      clinics: 98
+      products: 331
+      categories: 14
+  
+  clinic_portal:
+    url: "https://ffpmaclinicpmacreation.replit.app"
+    portal_path: "/portal"

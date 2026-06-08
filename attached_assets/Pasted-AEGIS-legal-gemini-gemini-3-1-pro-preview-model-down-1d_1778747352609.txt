@@ -1,0 +1,76 @@
+AEGIS	legal	
+gemini
+gemini-3.1-pro-preview
+model_down	1d ago	model gemini-3.1-pro-preview returned empty text
+ALLIO-SUPPORT	support	
+gemini
+gemini-3.1-flash-lite
+model_down	1d ago	probe threw: gemini:gemini-3.1-flash-lite probe exceeded 8000ms
+ATLAS	financial	
+gemini
+gemini-3.1-pro-preview
+model_down	1d ago	model gemini-3.1-pro-preview returned empty text
+AURORA	marketing	
+huggingface
+audio-generation
+model_down	1d ago	huggingface failing: 401: {"error":"User Access Token \"Allio Models\" is expired"}
+BLOCKFORGE	engineering	
+gemini
+gemini-3.1-pro-preview
+model_down	1d ago	model gemini-3.1-pro-preview returned empty text
+CHIRO	support	
+gemini
+gemini-3.1-flash-lite
+model_down	1d ago	probe threw: gemini:gemini-3.1-flash-lite probe exceeded 8000ms
+CYPHER	engineering	
+gemini
+gemini-3.1-pro-preview
+model_down	1d ago	model gemini-3.1-pro-preview returned empty text
+DR-TRIAGE	support	
+gemini
+gemini-3.1-pro-preview
+model_down	1d ago	probe threw: gemini:gemini-3.1-pro-preview probe exceeded 8000ms
+HELIX	science	
+gemini
+gemini-3.1-pro-preview
+model_down	1d ago	model gemini-3.1-pro-preview returned empty text
+MAX-MINERAL	support	
+gemini
+gemini-3.1-flash-lite
+model_down	1d ago	probe threw: gemini:gemini-3.1-flash-lite probe exceeded 8000ms
+MICROBIA	science	
+gemini
+gemini-3.1-flash-lite
+model_down	1d ago	probe threw: gemini:gemini-3.1-flash-lite probe exceeded 8000ms
+PEXEL	marketing	
+huggingface
+image-generation
+model_down	1d ago	huggingface failing: 401: {"error":"User Access Token \"Allio Models\" is expired"}
+PIXEL	marketing	
+gemini
+gemini-3.1-flash-image-preview
+model_down	1d ago	probe threw: gemini-image:gemini-3.1-flash-image-preview probe exceeded 25000ms
+PRISM	marketing	
+huggingface
+video-generation
+model_down	1d ago	huggingface failing: 401: {"error":"User Access Token \"Allio Models\" is expired"}
+PROMETHEUS	science	
+gemini
+gemini-3.1-pro-preview
+model_down	1d ago	model gemini-3.1-pro-preview returned empty text
+QUANTUM	science	
+gemini
+gemini-3.1-pro-preview
+model_down	1d ago	model gemini-3.1-pro-preview returned empty text
+SYNTHESIS	science	
+gemini
+gemini-3.1-flash-lite
+model_down	1d ago	probe threw: gemini:gemini-3.1-flash-lite probe exceeded 8000ms
+TERRA	science	
+gemini
+gemini-3.1-flash-lite
+model_down	1d ago	probe threw: gemini:gemini-3.1-flash-lite probe exceeded 8000ms
+VITALIS	science	
+gemini
+gemini-3.1-pro-preview
+model_down	1d ago	model gemini-3.1-pro-preview returned empty text

@@ -1,0 +1,21 @@
+[5/28/2026 2:05 AM] AllioAlert: 🚨 [URGENT] SENTINEL
+Code deployed and verified from FORGE: Technical_Review__Cross_Division_Support__Video_production_support_needed_1774420437247. Run: npm run build && pm2 restart allio-v1 --update-env
+[5/28/2026 2:05 AM] AllioAlert: 🚨 [URGENT] SENTINEL
+Auto-implementing code from FORGE: Technical_Review__Cross_Division_Support__Video_production_support_needed_1774420437247.
+Targeting direct deployment.
+[5/28/2026 2:05 AM] AllioAlert: 🚨 [URGENT] SENTINEL
+Deployment FAILED for support_for_ANTIGRAVITY_CANVA_Link_1778070854511 from PIXEL: Only files with binary content can be downloaded. Use Export with Docs Editors files.
+[5/28/2026 2:05 AM] AllioAlert: 🚨 [URGENT] SENTINEL
+Deployment FAILED for support_for_MUSE_CANVA_Link_1778070931052 from PIXEL: Only files with binary content can be downloaded. Use Export with Docs Editors files.
+[5/28/2026 2:05 AM] AllioAlert: 🚨 [URGENT] SENTINEL
+Deployment FAILED for support_for_MUSE_CANVA_Link_1778138281148 from PIXEL: Only files with binary content can be downloaded. Use Export with Docs Editors files.
+[5/28/2026 2:06 AM] AllioAlert: 🚨 [URGENT] SENTINEL
+Deployment FAILED for support_for_MUSE_CANVA_Link_1778138603891 from PIXEL: Only files with binary content can be downloaded. Use Export with Docs Editors files.
+[5/28/2026 2:06 AM] AllioAlert: 🚨 [URGENT] SENTINEL
+Deployment FAILED for support_for_FORGE_CANVA_Link_1778138969504 from PIXEL: Only files with binary content can be downloaded. Use Export with Docs Editors files.
+[5/28/2026 2:06 AM] AllioAlert: 🚨 [URGENT] SENTINEL
+Deployment FAILED for support_for_MUSE_CANVA_Link_1778139262805 from PIXEL: Only files with binary content can be downloaded. Use Export with Docs Editors files.
+[5/28/2026 2:06 AM] AllioAlert: 🚨 [URGENT] SENTINEL
+Deployment FAILED for support_for_FORGE_CANVA_Link_1778139634942 from PIXEL: Only files with binary content can be downloaded. Use Export with Docs Editors files.
+[5/28/2026 2:06 AM] AllioAlert: 🚨 [URGENT] SENTINEL
+Deployment FAILED for support_for_FORGE_CANVA_Link_1778139639004 from PIXEL: Only files with binary content can be downloaded. Use Export with Docs Editors files.

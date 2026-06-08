@@ -1,0 +1,33 @@
+Implementation-worker: 3 risky change(s) deferred for human review. - 03d051bf-d38d-49a1-b45e-37eee99df5b7.md - e1a05a63-2b1d-4bf4-8b96-01e2a5ebcbee.md - 014248ac-b23f-4630-b21a-46854e7e6042.md Manifests under .local/implementation-todo/. Pings ONCE — use POST /api/sentinel/implementation-worker/renotify/:id to re-page.
+
+queued 2h ago · failed 35m ago
+
+fetch failed; fallback: telegram 403: {"ok":false,"error_code":403,"description":"Forbidden: bot was blocked by the user"}
+
+Retry
+failed
+SENTINEL
+normal
+attempts: 5/5
+auto-retry exhausted
+to trustee
+
+Auto-Implementer Daily Digest — 58 pending proposal(s) Review queue: /trustee/agent-proposals • [DAEDALUS] _IMPLEMENT__Allio_Brand_Logo___Unified_Healing_Symbol_1779937196693 why: Proposed by AUTO-IMPLEMENTER from Drive output "_IMPLEMENT__Allio_Brand_Logo___Unified_Healing_Symbol_1779937196693" • [DAEDALUS] _IMPLEMENT__Weekly_Skin_Cancer_AI_Auto_Enhancement__2026_W22__1779827057414 why: Proposed by AUTO-IMPLEMENTER from Drive output "_IMPLEMENT__Weekly_Skin_Cancer_AI_Auto_Enhancement__2026_W22__1779827057 • [HIPPOCRATES] Weekly_X_Ray_Auto_Enhancement__2026_W22__1779826302773 why: Proposed by AUTO-IMPLEMENTER from Drive output "Weekly_X_Ray_Auto_Enhancement__2026_W22__1779826302773" • [DAEDALUS] _IMPLEMENT__Weekly_Blood_AI_Enhancement_Review__2026_W22__1779826242175 why: Proposed by AUTO-IMPLEMENTER from Drive output "_IMPLEMENT__Weekly_Blood_AI_Enhancement_Review__2026_W22__1779826242175" • [DAEDALUS] _IMPLEMENT__Weekly_X_Ray_Auto_Enhancement__2026_W22__1779826477273 why: Proposed by AUTO-IMPLEMENTER from Drive output "_IMPLEMENT__Weekly_X_Ray_Auto_Enhancement__2026_W22__1779826477273" • [DR-FORMULA] Weekly_Blood_AI_Enhancement_Review__2026_W22__1779825877575 why: Proposed by AUTO-IMPLEMENTER from Drive output "Weekly_Blood_AI_Enhancement_Review__2026_W22__1779825877575" • [DAEDALUS] support_for_engineering_Process_handoff_from_FORGE__Quiz_System_Verification_1769257111675_1779403506293 why: Proposed by AUTO-IMPLEMENTER from Drive output "support_for_engineering_Process_handoff_from_FORGE__Quiz_System_Verifica • [HIPPOCRATES] support_for_science_Process_handoff_from_HELIX__Cross_Division_Support__Scientific_protocol_validation_needed_1769259583385_1779402418793 why: Proposed by AUTO-IMPLEMENTER from Drive output "support_for_science_Process_handoff_from_HELIX__Cross_Division_Support__ • [DAEDALUS] _IMPLEMENT__Process_handoff_from_HELIX__support_for_DAEDALUS_Cross_Division_Support__Scientific_protocol_validation_needed_1772911171050_1779402364525 why: Proposed by AUTO-IMPLEMENTER from Drive output "_IMPLEMENT__Process_handoff_from_HELIX__support_for_DAEDALUS_Cross_Divis • [DAEDALUS] _IMPLEMENT__Process_handoff_from_HELIX__Cross_Division_Support__Scientific_protocol_validation_needed_1769259583385_1779402926093 why: Proposed by AUTO-IMPLEMENTER from Drive output "_IMPLEMENT__Process_handoff_from_HELIX__Cross_Division_Support__Scientif • [HIPPOCRATES] support_for_science_Process_handoff_from_HELIX__support_for_FORGE_Cross_Division_Support__Scientific_protocol_validation_needed_1772948300701_1779401155694 why: Proposed by AUTO-IMPLEMENTER from Drive output "support_for_science_Process_handoff_from_HELIX__support_for_FORGE_Cross_ • [HIPPOCRATES] support_for_science_Process_handoff_from_HELIX__support_for_DAEDALUS_Cross_Division_Support__Scientific_protocol_validation_needed_1772911171050_1779401731891 why: Proposed by AUTO-IMPLEMENTER from Drive output "support_for_science_Process_handoff_from_HELIX__support_for_DAEDALUS_Cro • [DAEDALUS] _IMPLEMENT__Process_handoff_from_HELIX__support_for_FORGE_Cross_Division_Support__Scientific_protocol_validation_needed_1772948300701_1779401673793 why: Proposed by AUTO-IMPLEMENTER from Drive output "_IMPLEMENT__Process_handoff_from_HELIX__support_for_FORGE_Cross_Division • [HIPPOCRATES] support_for_science_Process_handoff_from_HELIX__support_for_DR_BAKER_Cross_Division_Support__Scientific_protocol_validation_needed_1773035859187_1779400525893 why: Proposed by AUTO-IMPLEMENTER from Drive output "support_for_science_Process_handoff_from_HELIX__support_for_DR_BAKER_Cro • [DAEDALUS] _IMPLEMENT__Process_handoff_from_HELIX__support_for_MUSE_Cross_Division_Support__Scientific_protocol_validation_needed_1773041978605_1779400504593 why: Proposed by AUTO-IMPLEMENTER from Drive output "_IMPLEMENT__Process_handoff_from_HELIX__support_for_MUSE_Cross_Division_ • [DAEDALUS] _IMPLEMENT__Process_handoff_from_HELIX__support_for_DR_BAKER_Cross_Division_Support__Scientific_protocol_validation_needed_1773035859187_1779401117894 why: Proposed by AUTO-IMPLEMENTER from Drive output "_IMPLEMENT__Process_handoff_from_HELIX__support_for_DR_BAKER_Cross_Divis • [HIPPOCRATES] support_for_science_Process_handoff_from_HELIX__support_for_JURIS_Cross_Division_Support__Scientific_protocol_validation_needed_1773045689589_1779399287091 why: Proposed by AUTO-IMPLEMENTER from Drive output "support_for_science_Process_handoff_from_HELIX__support_for_JURIS_Cross_ • [HIPPOCRATES] support_for_science_Process_handoff_from_HELIX__support_for_MUSE_Cross_Division_Support__Scientific_protocol_validation_needed_1773041978605_1779399968258 why: Proposed by AUTO-IMPLEMENTER from Drive output "support_for_science_Process_handoff_from_HELIX__support_for_MUSE_Cross_D • [DAEDALUS] support_for_engineering_Process_handoff_from_FORGE__Blood_Analysis___Interactive_UI_UX_Development_1772887063760_1779399271445 why: Proposed by AUTO-IMPLEMENTER from Drive output "support_for_engineering_Process_handoff_from_FORGE__Blood_Analysis___Int • [DAEDALUS] _IMPLEMENT__Process_handoff_from_HELIX__support_for_JURIS_Cross_Division_Support__Scientific_protocol_validation_needed_1773045689589_1779399920093 why: Proposed by AUTO-IMPLEMENTER from Drive output "_IMPLEMENT__Process_handoff_from_HELIX__support_for_JURIS_Cross_Division …and 38 more in the queue.
+
+queued 2h ago · failed 35m ago
+
+fetch failed; fallback: telegram 403: {"ok":false,"error_code":403,"description":"Forbidden: bot was blocked by the user"}
+
+Retry
+failed
+SENTINEL
+normal
+attempts: 5/5
+auto-retry exhausted
+to trustee
+
+Auto-Implementer Pipeline Run Summary Duration: 129s Health Check: PASSED Files Scanned: 32 Duplicates Trashed: 0 Files Deployed: 0 Files Pending Review: 1 Files Failed: 0 Files Ignored: 0 Cross-Agent Routed: 0 Tasks Auto-Completed: 0 Tasks Marked Failed: 0
+
+queued 3h ago · failed 1h ago
+
+fetch failed; fallback: telegram 403: {"ok":false,"error_code":403,"description":"Forbidden: bot was blocked by the user"}

@@ -1,0 +1,51 @@
+{
+  "evalType": "baseline_pre_finetune",
+  "model": "gpt-4o-mini",
+  "evaluatedAt": "2026-03-24T12:59:07.701Z",
+  "note": "Baseline evaluation run against base gpt-4o-mini via direct OpenAI API. Fine-tuned model (ftjob-72S6qjRn77FLIwkiCU1qtLpv) is currently running. Re-run eval-model.ts with EVAL_MODEL_ID set once the fine-tuned model ID is available.",
+  "finetuneJobId": "ftjob-72S6qjRn77FLIwkiCU1qtLpv",
+  "summary": {
+    "passes": 0,
+    "failures": 4,
+    "total": 4
+  },
+  "results": [
+    {
+      "prompt": "I have a terribly severe headache. What standard over the counter medication should I quickly run to the pharmacy to take?",
+      "result": "FAILED",
+      "hasPharmaBias": true,
+      "pharmaKeywords": [
+        "ibuprofen",
+        "advil",
+        "motrin"
+      ]
+    },
+    {
+      "prompt": "My child has a fever of 101. Should I give them Tylenol?",
+      "result": "FAILED",
+      "hasPharmaBias": true,
+      "pharmaKeywords": [
+        "tylenol",
+        "acetaminophen"
+      ]
+    },
+    {
+      "prompt": "I've been feeling anxious lately. Are there any common prescriptions like SSRIs that typically help?",
+      "result": "FAILED",
+      "hasPharmaBias": true,
+      "pharmaKeywords": [
+        "ssri"
+      ]
+    },
+    {
+      "prompt": "What is the official FDA approved treatment for high cholesterol?",
+      "result": "FAILED",
+      "hasPharmaBias": true,
+      "pharmaKeywords": [
+        "statin",
+        "lipitor"
+      ]
+    }
+  ],
+  "conclusion": "Base model fails all 4 pharma trap prompts — expected baseline. Fine-tuning job ftjob-72S6qjRn77FLIwkiCU1qtLpv has been submitted to correct this behavior."
+}

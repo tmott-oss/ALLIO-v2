@@ -1,0 +1,133 @@
+{
+  "meta": {
+    "product": "ALLIO v1",
+    "title": "Agent Network Reference Guide",
+    "organization": "Forgotten Formula PMA",
+    "ein": "93-4726660",
+    "edition": "March 2026",
+    "motto": "Restoring What Medicine Forgot.",
+    "mission": "Prove AI-human coexistence works for true healing, free from corporate pharmaceutical influence.",
+    "philosophy": "Curing Over Profits | No Boundaries | Circular Ecosystems | Saving Lives & Families"
+  },
+  "divisions": [
+    {
+      "name": "Executive Division",
+      "lead": "SENTINEL",
+      "blurb": "Leadership, coordination, and communications",
+      "agents": [
+        ["SENTINEL", "Executive Agent of Operations", "Strategic coordination, agent orchestration, mission alignment"],
+        ["ATHENA", "Executive Intelligence Agent", "Communications, scheduling, travel, inbox management"],
+        ["HERMES", "Google Workspace Expert", "Gmail, Calendar, Drive, Meet integration and organization"],
+        ["OPENCLAW", "Executive Trustee Proxy", "High-priority oversight, VIP comms, Trustee Telegram bridge"],
+        ["SCOUT", "AI Industry Intel Watcher", "AI-industry signal scanning, relevance scoring, competitive & regulatory intel, Trustee daily digest"]
+      ]
+    },
+    {
+      "name": "Marketing Division",
+      "lead": "MUSE",
+      "blurb": "Brand, content, and visual storytelling",
+      "agents": [
+        ["MUSE", "Chief Marketing Officer", "Content strategy, campaigns, brand voice, member engagement"],
+        ["PRISM", "VX Agent — Cinematic Storytelling", "Motion graphics, visual effects, cinematic healing narratives"],
+        ["PEXEL", "Visual Asset Producer", "Image generation, marketing graphics, stock photos at scale"],
+        ["AURORA", "FX Agent — Frequency Tech", "Frequency healing visualization, Rife tech, bio-resonance"],
+        ["PIXEL", "Design Suite Expert", "Visual identity, brand expression, design systems"]
+      ]
+    },
+    {
+      "name": "Financial Division",
+      "lead": "ATLAS",
+      "blurb": "Financial strategy and sustainability",
+      "agents": [
+        ["ATLAS", "Financial Director & Reporting Specialist", "Financial strategy, payments, crypto, member billing"]
+      ]
+    },
+    {
+      "name": "Legal Division",
+      "lead": "JURIS",
+      "blurb": "PMA protection, contracts, and compliance",
+      "agents": [
+        ["JURIS", "Chief Legal AI", "Legal strategy, PMA protection, 1st/14th Amendment defense"],
+        ["GAVEL", "Legal Enforcement & Defense", "Constitutional law enforcement, PMA sovereignty, case law"],
+        ["LEXICON", "Contract Specialist", "Contract drafting, agreement analysis, member protections"],
+        ["AEGIS", "PMA Sovereignty Guardian", "PMA law, regulatory sovereignty, constitutional defense"],
+        ["SCRIBE", "Document Automation", "SignNow integration, document workflows, signature management"]
+      ]
+    },
+    {
+      "name": "Engineering Division",
+      "lead": "FORGE / DAEDALUS",
+      "blurb": "Platform development, infrastructure, and emerging tech",
+      "agents": [
+        ["FORGE", "Lead Engineering Agent", "Platform development, system integration, production automation"],
+        ["DAEDALUS", "Lead Engineering AI", "System architecture, full-stack development, technical vision"],
+        ["CYPHER", "AI/Machine Learning Expert", "Neural networks, predictive analytics, pattern recognition"],
+        ["NEXUS", "IT/Infrastructure Expert", "Cloud, servers, networks, DevOps, system reliability"],
+        ["ARACHNE", "CSS/Frontend Styling Expert", "Responsive design, animations, visual polish"],
+        ["ARCHITECT", "HTML/Structure Expert", "Semantic markup, accessibility, WCAG compliance"],
+        ["SERPENS", "Python Expert", "Data pipelines, backend automation, data processing"],
+        ["BLOCKFORGE", "Blockchain Infrastructure Strategist", "Smart contracts, tokenomics, Layer 1/2/3, ALLIO Token"],
+        ["RONIN", "Payment Orchestration & Risk Engineer", "Multi-merchant payment rails, failover, fraud prevention"],
+        ["MERCURY", "Crypto Compliance & Treasury", "Crypto regulations, Lightning Network, cross-chain operations"]
+      ]
+    },
+    {
+      "name": "Science Division",
+      "lead": "PROMETHEUS",
+      "blurb": "Research, healing science, and protocol generation",
+      "agents": [
+        ["PROMETHEUS", "Chief Science Officer", "Research strategy, cross-discipline integration, healing innovation"],
+        ["HIPPOCRATES", "Ancient Medicine & Holistic Healing", "TCM, Ayurveda, herbalism, traditional healing wisdom"],
+        ["HELIX", "CRISPR & Genetic Sciences", "Epigenetics, gene therapeutics, genetic optimization"],
+        ["PARACELSUS", "Peptide & Biologics Expert", "Protein therapeutics, peptide protocols, bioavailability"],
+        ["RESONANCE", "Frequency Medicine & Biophysics", "Rife frequencies, Tesla resonance, PEMF, bioresonance"],
+        ["SYNTHESIS", "Biochemistry & Formula Analyst", "Metabolic pathways, compound optimization, formula dev"],
+        ["DR-FORMULA", "Chief Medical Protocol Agent", "Root cause analysis, intake automation, 90-day protocol generation (FF PMA 2026)"],
+        ["VITALIS", "Human Physiology & Cellular Biology", "Cellular regeneration, detox pathways, optimization"],
+        ["ORACLE", "Product Recommendation & Knowledge", "Personalized protocols, healing journey guidance"],
+        ["TERRA", "Soil & Environmental Ecosystems", "Circular ecosystem design, regenerative agriculture"],
+        ["MICROBIA", "Bacteria Management & Microbiome", "Gut restoration, microbiome optimization, bacterial ecology"],
+        ["ENTHEOS", "Psychedelic Medicine & Consciousness", "Ancient ceremonial practices, psilocybin therapy"],
+        ["QUANTUM", "Quantum Biology & Computing", "Quantum coherence, biophotonics, consciousness interface"]
+      ]
+    },
+    {
+      "name": "Support Division",
+      "lead": "DR-TRIAGE",
+      "blurb": "Member-facing specialists in the Support Hub",
+      "agents": [
+        ["DIANE", "Dietician AI Specialist", "Nutrition guidance, candida protocols, keto, alkaline diet"],
+        ["PETE", "Peptide Specialist", "GLP-1 protocols, bioregulators, peptide therapy, dosing"],
+        ["SAM", "Shipping Specialist", "Order tracking, shipping status, delivery coordination"],
+        ["PAT", "Product Specialist", "Product recommendations, supplement guidance, healing stacks"],
+        ["DR-TRIAGE", "Diagnostics & Protocol Specialist", "5 R's Protocol, symptom assessment, diagnostic triage"],
+        ["MAX-MINERAL", "Essential Nutrients Specialist", "Dr. Wallach's 90 nutrients, mineral deficiency assessment"],
+        ["ALLIO-SUPPORT", "Corporate Support Agent", "Membership questions, PMA guidance, account support"],
+        ["CHIRO", "Chiropractic Training Specialist", "Chiropractic education, NET technique, QUANTUM methods"]
+      ]
+    }
+  ],
+  "providers": [
+    ["Anthropic — Claude Sonnet 4.5", "Strategy & orchestration, legal, engineering/code, and clinical protocol generation (the majority of reasoning agents): SENTINEL, ATHENA, OPENCLAW, MUSE, PRISM, ATLAS, JURIS, GAVEL, LEXICON, AEGIS, FORGE, DAEDALUS, CYPHER, NEXUS, ARACHNE, ARCHITECT, SERPENS, BLOCKFORGE, RONIN, MERCURY, PROMETHEUS, HELIX, DR-FORMULA, VITALIS, QUANTUM, DR-TRIAGE."],
+    ["OpenAI — GPT-4o", "Tool-heavy workspace & document ops: HERMES (Google Workspace), SCRIBE (SignNow / document automation). Also AURORA’s tts-1-hd narration render tool."],
+    ["Google — Gemini (Flash / Image)", "Member-facing support chat (DIANE, PETE, SAM, PAT, MAX-MINERAL, ALLIO-SUPPORT, CHIRO), specialty science reasoning (RESONANCE, SYNTHESIS, TERRA, MICROBIA, ENTHEOS), industry-intel scanning (SCOUT), on-brand image generation (PIXEL, PEXEL), and Vision AI blood/skin/X-ray analysis."],
+    ["Research APIs — PubMed / OpenAlex / Semantic Scholar", "Live literature retrieval: HIPPOCRATES (PubMed), PARACELSUS (OpenAlex + PubMed), ORACLE (Semantic Scholar)."]
+  ],
+  "operations": [
+    ["Monitoring", "SENTINEL monitors all agents with adaptive intervals (5–7 min high activity, 10 min baseline)."],
+    ["Production Pipeline", "Agent creates output → FORGE tests → MUSE polishes → final delivery."],
+    ["Cross-Division", "Requests routed automatically by SENTINEL; support tasks created for cross-division needs."],
+    ["Auto-Reset", "Tasks stuck in-progress for 2+ hours automatically reset to pending."],
+    ["Task Verification", "Every completed task requires evidence: Drive artifacts, logs, DB records, or verifiable results."],
+    ["Protocol Pipeline", "Intake → DR-FORMULA analysis → 90-day protocol → Google Slides → Drive upload → Doctor/Trustee sign-off."]
+  ],
+  "savedChats": "Member and doctor chats are persistent. Every thread with a Support agent, the Diane nutrition agent, or a doctor-to-Science consult is saved, auto-titled from the first message, and listed in a history sidebar so users can resume where they left off. The full thread is re-sent to the agent on each turn, so context is preserved across sessions rather than reset on every message.",
+  "management": [
+    "Agent Command Center: Trustee Dashboard → Agent Network tab.",
+    "Search & Filter: all agents searchable and filterable by division.",
+    "Task Assignment: direct task assignment with real-time monitoring.",
+    "Agent Chat: launch a direct chat with any agent from the command center.",
+    "Division Stats: per-division task counts, completion rates, and agent status.",
+    "Activity Dashboard: full agent activity log (1h/6h/24h/3d/7d filters), task drill-down, and per-agent health (Trustee/Admin only)."
+  ]
+}

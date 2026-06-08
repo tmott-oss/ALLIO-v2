@@ -1,0 +1,31 @@
+kind = "video"
+previewPath = "/allio-doctor-explainer/"
+title = "Allio Doctor Explainer Video"
+version = "1.0.0"
+id = "artifacts/allio-doctor-explainer"
+router = "path"
+
+[[integratedSkills]]
+name = "video-js"
+version = "1.0.0"
+
+[[services]]
+name = "web"
+paths = [ "/allio-doctor-explainer/" ]
+localPort = 23228
+
+[services.development]
+run = "pnpm --filter @workspace/allio-doctor-explainer run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/allio-doctor-explainer", "run", "build" ]
+publicDir = "artifacts/allio-doctor-explainer/dist/public"
+serve = "static"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "23228"
+BASE_PATH = "/allio-doctor-explainer/"

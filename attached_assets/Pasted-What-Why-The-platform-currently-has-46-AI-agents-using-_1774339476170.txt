@@ -1,0 +1,28 @@
+What & Why
+The platform currently has 46 AI agents using a provider chain (Abacus → OpenAI → Claude → Gemini → OpenRouter) that works for development but is not optimized for production scale. At launch with 50+ clinics and growing membership, the system will face 1,200-4,000+ daily AI API calls. Current configuration will result in $9,000-30,000/month in API costs with no cost visibility, suboptimal provider routing, and no caching of AI responses. This task re-architects the AI infrastructure for cost efficiency, throughput, quality, and launch readiness.
+
+Done looks like
+Provider chain reordered: Gemini Pro as primary workhorse, Claude reserved for legal-only, GPT-4o for vision-only, OpenRouter for high-volume support agents
+Per-agent and per-provider cost tracking dashboard visible in the admin backoffice showing daily/weekly/monthly token usage and estimated costs
+AI response caching layer active — identical or near-identical prompts return cached results instead of making new API calls
+Request queuing system for protocol generation preventing burst overload (50 clinics submitting protocols simultaneously)
+Per-provider rate limits matching actual API quotas (Gemini RPM, OpenAI TPM, Claude RPM)
+Provider health dashboard showing real-time success rates, latencies, and fallback frequency per provider
+Quality validation thresholds tuned per task type (stricter for protocols/legal, relaxed for support/content)
+Estimated monthly cost reduction of 40-60% vs current routing configuration
+Out of scope
+Ollama/local model integration (future phase after launch stabilizes and DGX Spark hardware is running)
+Fine-tuning or training custom models
+Changing the agent count or agent responsibilities
+Database schema changes to the agent tasks tables
+Tasks
+Reorder provider chain in ai-fallback.ts: Gemini as primary, then Abacus for specialized deployments, then cloud fallbacks (Claude/OpenAI), then OpenRouter. Create task-type-aware routing so legal tasks always get Claude, vision tasks get GPT-4o, and high-volume support gets OpenRouter/Gemini Flash.
+Build token cost tracker: Add a ai_usage_logs table (provider, model, agent, tokens_in, tokens_out, estimated_cost_usd, latency_ms, quality_score, cached, timestamp). Log every AI call. Create rollup queries for daily/weekly/monthly views per agent and per provider.
+Implement AI response cache in cache.ts: Hash prompt+model as cache key, store responses with configurable TTL per task type (e.g., 24h for training content, 1h for research, no-cache for protocols). Add cache-hit tracking to the cost dashboard.
+Add request queue for protocol generation: Implement a simple in-memory queue (or DB-backed) that limits concurrent protocol generation to 4-6 simultaneous requests, queuing the rest with position feedback. Prevents 50 clinics from hammering the AI APIs simultaneously.
+Configure per-provider rate limits in rate-limiter.ts: Add dedicated rate limiters for each AI provider matching their actual quotas — Gemini (60 RPM free, 1000 RPM paid), OpenAI (based on tier), Claude (based on tier), OpenRouter (varies by model).
+Update sentinel-orchestrator.ts model assignments: Reassign agents to optimal providers — move support agents (DIANE, PETE, SAM, PAT) to Gemini 2.5 Flash, keep JURIS/LEXICON/AEGIS on Claude, keep bloodwork on GPT-4o Vision, move content agents to Gemini Flash or OpenRouter cheapest.
+Build AI infrastructure admin panel: New section in admin backoffice showing provider health (success rate, avg latency, fallback frequency), per-agent cost breakdown, daily API call volume, cache hit rate, and queue depth. Include cost projections based on current usage patterns.
+Tune quality thresholds per task type: Differentiate quality scoring — protocols need 80+ score, legal needs 85+, support/content can accept 60+, training content 70+. This prevents unnecessary fallback escalation on tasks that don't need premium quality.
+Relevant files
+artifacts/api-server/src/services/ai-fallback.ts artifacts/api-server/src/services/sentinel-orchestrator.ts artifacts/api-server/src/services/agent-executor.ts artifacts/api-server/src/services/claude-provider.ts artifacts/api-server/src/services/gemini-provider.ts artifacts/api-server/src/services/protocol-assembly.ts artifacts/api-server/src/services/notebooklm-provider.ts artifacts/api-server/src/lib/rate-limiter.ts artifacts/api-server/src/lib/circuit-breaker.ts artifacts/api-server/src/lib/cache.ts artifacts/api-server/src/middleware/rate-limiter.ts lib/shared/src/schema.ts

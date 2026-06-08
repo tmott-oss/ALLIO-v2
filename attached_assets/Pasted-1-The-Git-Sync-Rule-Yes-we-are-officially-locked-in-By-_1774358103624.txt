@@ -1,0 +1,60 @@
+1. The Git Sync Rule
+Yes, we are officially locked in. By running the 
+
+sync_git.ps1
+ script, I physically wiped the previous disconnected .git tracking directory from this Windows environment and ran git remote add origin https://github.com/bfiveash22/ALLIO-ON-REPLIT.git.
+
+Because Git tracks its upstream globally inside that directory, any future command I run (e.g., git push origin main) natively targets the exact same GitHub branch the Replit agent is pulling from. I have also internalized this context rule: "All future commits from Antigravity must be pushed directly to ALLIO-ON-REPLIT on the main branch." You won't have to worry about unrelated histories or disjointed environments again.
+
+2. Identifying the Gaps in the Codebase
+Having audited the codebase during our fine-tuning setup and reviewing the commit logs (git log_20.txt), here are the most critical architectural gaps and vulnerabilities I currently see that threaten production scale and stability:
+
+Gap A: Infinite Task Loops & Deduplication Band-Aids
+I see multiple scripts like 
+
+clean-juris-duplicates.ts
+, 
+
+cleanup-dupes.ts
+, and 
+
+tmp_get_tasks.ts
+ lingering in the repository. This tells me the network is suffering from event-driven task amplification.
+
+The True Issue: If agents are receiving duplicate assignments or getting trapped in infinite loops, relying on periodic CRON cleanup scripts is a band-aid.
+The Fix: We need to enforce database-level idempotency on the agentTasks schema itself by adding a unique hash constraint (e.g., UNIQUE(agentId, title, parentTaskId)), and modifying 
+
+sentinel-orchestrator.ts
+ to use Drizzle's .onConflictDoNothing(). If we kill duplicates at the INSERT layer, the infinite loops structurally cannot happen.
+Gap B: The schema.ts Instability
+There are multiple mutation scripts present (
+
+fix_schema.cjs
+, 
+
+fix_schema2.cjs
+, 
+
+fix_schema.js
+). This signals that there has been an intense, potentially messy series of migrations or schema drift recently.
+
+The True Issue: When I wrote the data extraction script, I completely crashed because TypeScript types vs actual database relations (like moduleContent.content vs moduleContent.contentId) did not align. The schema definitions might be drifting out of alignment with the actual PostgreSQL physical structure, which will cause catastrophic runtime errors for the Replit agents.
+The Fix: A full structural audit of 
+
+shared/schema.ts
+ against the live Neon/Postgres database using drizzle-kit introspect to freeze the source of truth once and for all.
+Gap C: Dependency on External Vector Sync (init-vector.js)
+I see 
+
+server/scripts/init-vector.ts
+, init-vector.cjs, and 
+
+server/services/rag-ingestion.ts
+. We have an amazing custom model fine-tuning pipeline now, but fine-tuning only updates the agent's behavior and tone. It does not update their encyclopedic knowledge.
+
+The True Issue: If new protocols are added to libraryItems, DIANE or DR-TRIAGE will hallucinate unless the RAG (Retrieval-Augmented Generation) pipeline is firing on every insert.
+The Fix: We need to verify that 
+
+rag-ingestion.ts
+ is fully hooked into the POST and PUT request handlers for Library Items so that new documents are automatically vectorized into embeddings (pgvector) in real-time, eliminating the need to manually run init-vector.ts.
+If you'd like to crush one of these gaps, targeting Gap A: Task Idempotency (Loop Prevention) is arguably the most critical for guaranteeing the agents don't hallucinate a $1,000 API bill by spinning out of control in production. Where should we aim?

@@ -1,0 +1,27 @@
+{
+  "extends": "../tsconfig.base.json",
+  "compilerOptions": {
+    "types": ["node"],
+    "module": "ESNext",
+    "moduleResolution": "bundler",
+    "esModuleInterop": true,
+    "allowImportingTsExtensions": true,
+    "noEmit": true,
+    "skipLibCheck": true,
+    "strict": false,
+    "noImplicitAny": false,
+    "noImplicitThis": false,
+    "strictNullChecks": false,
+    "strictBindCallApply": false,
+    "strictPropertyInitialization": false,
+    "useUnknownInCatchVariables": false,
+    "noImplicitReturns": false,
+    "baseUrl": ".",
+    "paths": {
+      "@shared/*": ["../lib/shared/src/*"],
+      "@server/*": ["../artifacts/api-server/src/*"],
+      "@db": ["../artifacts/api-server/src/db.ts"]
+    }
+  },
+  "include": ["src", "operational"]
+}

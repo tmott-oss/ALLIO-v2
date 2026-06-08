@@ -1,0 +1,97 @@
+uploads = []
+
+[[generated]]
+id = "5Skw0oDknxLgb5nttG3Jl"
+uri = "file://artifacts/pma-filing-manager/src/assets/irs-step1-legal-structure.png"
+type = "image"
+title = "generated_image"
+
+[[generated]]
+id = "O5rwwRC6pc2KO76Tcu0a9"
+uri = "file://artifacts/pma-filing-manager/src/assets/irs-step2-additional-types.png"
+type = "image"
+title = "generated_image"
+
+[[generated]]
+id = "hokQApQCuNYlSKnbRsWeA"
+uri = "file://artifacts/pma-filing-manager/src/assets/irs-step3-banking-purposes.png"
+type = "image"
+title = "generated_image"
+
+[[outputs]]
+id = "0wuGxl7et0ioqd0PJ5AmO"
+uri = "file://attached_assets/FFPMA_Allio_Ecosystem_Handbook.pdf"
+type = "pdf"
+title = "FFPMA Allio Ecosystem Handbook (Branded Edition)"
+
+[[outputs]]
+id = "0IJDrJJNwfJNc4O90uJcx"
+uri = "file://public/protocols/Kathryn_Smith_Full_Protocol.pdf"
+type = "pdf"
+title = "Kathryn Smith — Full Healing Protocol"
+
+[[outputs]]
+id = "4avdn2YwrcQC0_aS2KPUq"
+uri = "file://public/protocols/Kathryn_Smith_Daily_Schedule.pdf"
+type = "pdf"
+title = "Kathryn Smith — Daily Protocol Schedule"
+
+[[outputs]]
+id = "NHxdBWLwF_Rz3wfRI15ik"
+uri = "file://public/protocols/Kathryn_Smith_Peptide_Schedule.pdf"
+type = "pdf"
+title = "Kathryn Smith — Peptide & Injection Protocol"
+
+[[outputs]]
+id = "Wgmh0JWXq8QbxrNyHlOPU"
+uri = "file://artifacts/allio-doctor-explainer/public/audio/bg_music.mp3"
+type = "audio"
+title = "background music"
+
+[[outputs]]
+id = "s64dk7EIHJW09bmz-tO1G"
+uri = "file://artifacts/allio-doctor-explainer/public/audio/vo_mission.mp3"
+type = "audio"
+title = "mission voiceover"
+
+[[outputs]]
+id = "YsseLQ1tmoZUaa8rtqN-8"
+uri = "file://artifacts/allio-doctor-explainer/public/audio/vo_problem.mp3"
+type = "audio"
+title = "problem voiceover"
+
+[[outputs]]
+id = "h8n9Sip87snaIds3lstLS"
+uri = "file://artifacts/allio-doctor-explainer/public/audio/vo_meetAllio.mp3"
+type = "audio"
+title = "meetAllio voiceover"
+
+[[outputs]]
+id = "sueA_GuxapW0PjLu53ehl"
+uri = "file://artifacts/allio-doctor-explainer/public/audio/vo_cta.mp3"
+type = "audio"
+title = "cta voiceover"
+
+[[outputs]]
+id = "criZzbr_bvenI1agz5x6e"
+uri = "file://artifacts/allio-doctor-explainer/public/audio/vo_whyAllio.mp3"
+type = "audio"
+title = "whyAllio voiceover"
+
+[[outputs]]
+id = "ttOxtZlOqD59WhvKMVYgh"
+uri = "file://artifacts/allio-doctor-explainer/public/audio/vo_workflow.mp3"
+type = "audio"
+title = "workflow voiceover"
+
+[[outputs]]
+id = "AbO3mfgqb2PkZzJJZM1Sk"
+uri = "file://artifacts/allio-doctor-explainer/dist/allio-doctor-explainer.mp4"
+type = "video"
+title = "Allio Doctor Explainer — 1920×1080 MP4 with narration"
+
+[[outputs]]
+id = "vQxQBhw0h6zs_KHJ-gaDx"
+uri = "file://docs/openclaw-vps-spec.md"
+type = "text"
+title = "OpenClaw VPS Connection Guide + Spec"

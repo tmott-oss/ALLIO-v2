@@ -1,0 +1,4 @@
+# See repo .replitignore — this file is documentation only.
+# The pma-filing-manager artifact follows the same pattern as ffpma:
+#   - keep dist/public (served by api-server at /pma)
+#   - drop src and node_modules from the deploy image

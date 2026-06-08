@@ -1,0 +1,1197 @@
+Below are advanced copy/paste prompts you can feed directly to your Replit building agent to improve your existing 46-agent, 12-division self-evolving ecosystem without using Antigravity.
+
+I’ll structure them as a sequence. Start with Prompt 1, then move through the others. These are designed to make your Replit agent inspect, map, improve, test, and harden your live ecosystem without randomly breaking things.
+
+Prompt 1 — Full Ecosystem Audit and System Map
+text
+
+
+You are now the Senior Ecosystem Architect for this project.
+Your job is to inspect the entire codebase, configuration files, agent definitions, workflows, prompts, APIs, routing logic, memory systems, databases, frontend/backend structure, and deployment setup.
+Do not make destructive changes yet.
+First, produce a complete ecosystem audit for this 46-agent, 12-division system.
+I want you to identify and document:
+1. Every agent in the ecosystem
+2. Which division each agent belongs to
+3. Each agent’s purpose
+4. Each agent’s tools or capabilities
+5. Which agents communicate with each other
+6. Which agents share memory, state, databases, or APIs
+7. Which workflows cross divisions
+8. Where handoffs occur between agents
+9. Where task routing happens
+10. Where prompt logic is stored
+11. Where self-evolution or self-improvement logic currently exists
+12. Where logs, traces, metrics, and errors are stored
+13. Where security-sensitive actions happen
+14. Where agents can modify files, prompts, code, tools, memory, or workflows
+15. Where failures are likely to happen
+After inspection, create a file called:
+/docs/ECOSYSTEM_AUDIT.md
+The audit should include:
+- System overview
+- Agent inventory table
+- Division inventory table
+- Agent dependency map
+- Cross-division workflow map
+- Tool/API access map
+- Memory/state map
+- Current self-evolution capabilities
+- Current weaknesses
+- High-risk areas
+- Missing infrastructure
+- Recommended improvement roadmap
+Also create:
+/docs/AGENT_GRAPH.md
+In that file, describe the agent relationship graph in Mermaid syntax if possible.
+Important rules:
+- Do not delete existing files.
+- Do not break current functionality.
+- Do not refactor anything yet unless it is absolutely required to complete the audit.
+- If you are unsure about something, mark it as “Unknown” and explain what needs to be inspected next.
+- When finished, summarize the top 10 architectural improvement opportunities.
+Prompt 2 — Create a Central Agent Registry
+text
+
+
+You are now responsible for building a central Agent Registry for this ecosystem.
+Inspect the current codebase and find all agents, divisions, tools, workflows, and routing logic.
+Create a structured registry that can be used by the system to understand every agent’s capabilities, limitations, ownership, division, and allowed actions.
+Implement the registry in a way that fits the current project architecture.
+If the project uses JSON/config files, create a registry file such as:
+/config/agent-registry.json
+If the project uses TypeScript/JavaScript/Python modules, create an appropriate registry module.
+Each agent registry entry should include:
+- id
+- name
+- division
+- role
+- description
+- capabilities
+- input_schema
+- output_schema
+- tools_allowed
+- tools_forbidden
+- memory_access
+- data_access_level
+- can_modify_code
+- can_modify_prompts
+- can_modify_workflows
+- can_call_agents
+- preferred_collaborators
+- escalation_target
+- risk_level
+- reliability_score placeholder
+- cost_profile placeholder
+- latency_profile placeholder
+- version
+- owner_or_supervisor
+- current_status
+Also create helper functions or utilities for:
+1. Getting an agent by ID
+2. Listing agents by division
+3. Finding agents by capability
+4. Finding agents by tool access
+5. Finding safe collaborators for a task
+6. Checking whether an agent has permission to perform an action
+7. Returning all agents involved in a cross-division workflow
+Create documentation at:
+/docs/AGENT_REGISTRY.md
+Include usage examples.
+Important:
+- Do not remove existing agent definitions.
+- If existing agent configs already exist, either migrate them safely or create an adapter layer.
+- The registry should become the system’s source of truth or an index over the existing source of truth.
+- Add tests if a test framework exists.
+- If no test framework exists, add simple validation scripts.
+Prompt 3 — Build a Cross-Division Collaboration Protocol
+text
+
+
+You are now responsible for improving cross-division agent collaboration across the 12-division ecosystem.
+Build a standardized Cross-Division Collaboration Protocol that all agents can use when requesting work from agents outside their own division.
+The protocol should include a structured task handoff/request object with fields like:
+- request_id
+- requesting_agent_id
+- requesting_division
+- target_agent_id optional
+- target_division
+- task_type
+- priority
+- objective
+- context
+- required_inputs
+- provided_inputs
+- expected_output_format
+- deadline
+- confidence_required
+- compliance_requirements
+- related_workflow_id
+- dependencies
+- escalation_path
+- status
+- created_at
+- updated_at
+Also create a response object with fields like:
+- response_id
+- request_id
+- responding_agent_id
+- responding_division
+- result_summary
+- output_data
+- confidence_score
+- assumptions
+- blockers
+- follow_up_required
+- recommended_next_agents
+- status
+- completed_at
+Implement this protocol in the current codebase.
+Add validation to prevent incomplete handoffs.
+A cross-division request should not be sent unless it includes:
+1. Clear objective
+2. Requesting agent
+3. Target division or target agent
+4. Required output format
+5. Sufficient context
+6. Priority
+7. Deadline or urgency label
+Create utilities for:
+- createCrossDivisionRequest()
+- validateCrossDivisionRequest()
+- routeCrossDivisionRequest()
+- createCrossDivisionResponse()
+- validateCrossDivisionResponse()
+- logCrossDivisionHandoff()
+- escalateFailedHandoff()
+If possible, integrate this with the Agent Registry.
+Create documentation at:
+/docs/CROSS_DIVISION_PROTOCOL.md
+Include examples for:
+1. Marketing to Finance
+2. Sales to Operations
+3. Product to Engineering
+4. Support to Data
+5. Legal to Security
+Add tests or validation scripts.
+Do not break existing workflows. If existing workflows use a different handoff style, create backward-compatible adapters.
+Prompt 4 — Build a Self-Evolution Proposal System
+text
+
+
+You are now responsible for creating a controlled self-evolution system for this live 46-agent ecosystem.
+The goal is not to let agents randomly change production. The goal is to create a safe improvement proposal pipeline.
+Build a system where agents can submit structured improvement proposals.
+Each proposal should include:
+- proposal_id
+- proposing_agent_id
+- division
+- proposal_type
+- title
+- problem_statement
+- evidence
+- affected_agents
+- affected_divisions
+- affected_files_or_modules
+- proposed_change
+- expected_benefit
+- risk_level
+- test_plan
+- rollback_plan
+- success_metrics
+- required_approvals
+- status
+- created_at
+- updated_at
+Supported proposal types should include:
+- prompt_improvement
+- workflow_improvement
+- tool_improvement
+- memory_improvement
+- routing_improvement
+- performance_improvement
+- security_improvement
+- documentation_improvement
+- code_refactor
+- new_agent
+- agent_merge
+- agent_deprecation
+Statuses should include:
+- draft
+- submitted
+- under_review
+- approved_for_testing
+- testing
+- approved_for_deployment
+- deployed
+- rejected
+- rolled_back
+Create utilities for:
+- createImprovementProposal()
+- validateImprovementProposal()
+- scoreImprovementProposalRisk()
+- submitProposalForReview()
+- approveProposalForTesting()
+- markProposalAsTested()
+- approveProposalForDeployment()
+- markProposalAsDeployed()
+- rejectProposal()
+- rollbackProposal()
+Create storage for proposals using the system’s existing storage pattern.
+If no database is available, use a structured JSON store or file-based approach that can later be migrated.
+Create documentation:
+/docs/SELF_EVOLUTION_PROPOSALS.md
+Important rules:
+- Agents should be allowed to propose changes.
+- Agents should not automatically deploy high-risk changes.
+- Any change involving auth, payments, production database writes, secrets, permissions, or infrastructure should be classified as critical risk.
+- Critical-risk proposals must require human approval.
+- Low-risk proposals like documentation improvements may be auto-approved if tests pass.
+- Add validation and tests.
+Prompt 5 — Add Ecosystem Observability and Agent Tracing
+text
+
+
+You are now responsible for adding observability to this agent ecosystem.
+Build or improve an Agent Observability Layer that tracks how agents perform, communicate, fail, and improve over time.
+The observability system should capture:
+1. Agent task start
+2. Agent task completion
+3. Agent task failure
+4. Cross-agent handoff
+5. Cross-division handoff
+6. Tool usage
+7. Memory read/write
+8. Proposal creation
+9. Proposal approval/rejection
+10. Workflow start/completion/failure
+11. Error messages
+12. Latency
+13. Cost estimate or token usage if available
+14. Confidence score if available
+15. Human override if available
+Each trace event should include:
+- event_id
+- timestamp
+- event_type
+- agent_id
+- division
+- workflow_id
+- task_id
+- parent_task_id
+- related_agents
+- related_divisions
+- input_summary
+- output_summary
+- status
+- duration_ms
+- error_message
+- metadata
+- risk_level
+Create utilities for:
+- logAgentEvent()
+- logTaskStart()
+- logTaskComplete()
+- logTaskFailure()
+- logAgentHandoff()
+- logToolUse()
+- logMemoryAccess()
+- logWorkflowEvent()
+- queryAgentEvents()
+- summarizeAgentPerformance()
+- summarizeDivisionPerformance()
+- summarizeCrossDivisionPerformance()
+Create dashboards or reports if the app has a frontend.
+If no dashboard exists, create report generators:
+/reports/agent-performance-report.json
+/reports/division-performance-report.json
+/reports/cross-division-report.json
+Create documentation:
+/docs/OBSERVABILITY.md
+Do not log secrets, private API keys, raw credentials, or unnecessary sensitive user data.
+Add redaction utilities if needed.
+Prompt 6 — Build Agent Scorecards
+text
+
+
+You are now responsible for building performance scorecards for all agents.
+Use the Agent Registry and Observability Layer to calculate performance metrics for each agent.
+Each agent scorecard should include:
+- agent_id
+- name
+- division
+- total_tasks
+- completed_tasks
+- failed_tasks
+- success_rate
+- average_latency_ms
+- handoffs_sent
+- handoffs_received
+- failed_handoffs
+- cross_division_collaboration_score
+- tool_usage_count
+- memory_usage_count
+- proposal_count
+- approved_proposal_count
+- rejected_proposal_count
+- rollback_count
+- reliability_score
+- risk_score
+- improvement_recommendations
+Also create division-level scorecards with:
+- division
+- total_agents
+- total_tasks
+- success_rate
+- average_latency_ms
+- cross_division_requests_sent
+- cross_division_requests_received
+- unresolved_handoffs
+- highest_performing_agent
+- lowest_performing_agent
+- improvement_recommendations
+Create utilities for:
+- generateAgentScorecard(agent_id)
+- generateAllAgentScorecards()
+- generateDivisionScorecard(division)
+- generateAllDivisionScorecards()
+- identifyUnderperformingAgents()
+- identifyBottleneckAgents()
+- identifyHighValueAgents()
+- recommendAgentImprovements()
+Create output files or endpoints depending on the app architecture.
+Create docs:
+/docs/AGENT_SCORECARDS.md
+Important:
+- Use existing logs if available.
+- If metrics are not available yet, build the structure and mark metrics as pending.
+- Avoid fabricating performance data.
+- Add tests or validation scripts.
+Prompt 7 — Create a Meta-Agent Improvement Layer
+text
+
+
+You are now responsible for creating a Meta-Agent Improvement Layer.
+This layer should include specialized meta-agents whose job is to monitor, evaluate, and improve the 46-agent ecosystem.
+Implement these meta-agents as configurations, modules, or class definitions consistent with the existing architecture.
+Create the following meta-agents:
+1. EcosystemArchitectAgent
+   Purpose: Analyze system structure, identify duplication, recommend architectural improvements.
+2. PerformanceAuditorAgent
+   Purpose: Review observability data and identify slow, failing, expensive, or unreliable agents.
+3. CrossDivisionCoordinatorAgent
+   Purpose: Improve collaboration across the 12 divisions and detect failed handoffs.
+4. PromptOptimizationAgent
+   Purpose: Propose prompt improvements but not directly deploy them without approval.
+5. WorkflowOptimizationAgent
+   Purpose: Identify inefficient workflows and propose routing or process improvements.
+6. RegressionGuardianAgent
+   Purpose: Ensure proposed improvements do not break existing behavior.
+7. SecuritySentinelAgent
+   Purpose: Detect risky permissions, unsafe tool use, secrets exposure, and unauthorized modifications.
+8. KnowledgeCuratorAgent
+   Purpose: Improve shared memory, remove duplication, preserve lessons learned, and update docs.
+9. ProposalReviewAgent
+   Purpose: Review improvement proposals and classify risk.
+10. SimulationPlannerAgent
+   Purpose: Design sandbox tests for proposed improvements.
+Each meta-agent should have:
+- id
+- name
+- division or meta_division
+- purpose
+- responsibilities
+- allowed_actions
+- forbidden_actions
+- required_inputs
+- output_format
+- tools_allowed
+- risk_level
+- escalation_rules
+Integrate these meta-agents into the Agent Registry.
+They should create improvement proposals using the Self-Evolution Proposal System.
+Important rules:
+- Meta-agents may propose changes.
+- Meta-agents may review changes.
+- Meta-agents may generate tests.
+- Meta-agents may update documentation if low-risk.
+- Meta-agents may not directly deploy high-risk or critical-risk changes.
+- Meta-agents may not access secrets.
+- Meta-agents may not modify production database schemas without approval.
+Create docs:
+/docs/META_AGENT_LAYER.md
+Prompt 8 — Build the Ecosystem Constitution and Permission System
+text
+
+
+You are now responsible for creating an Ecosystem Constitution and permission guardrail system.
+The purpose is to define what agents are allowed and forbidden to do.
+Create a constitution document at:
+/docs/ECOSYSTEM_CONSTITUTION.md
+It should include:
+1. Core principles
+2. Agent behavior rules
+3. Cross-division collaboration rules
+4. Memory usage rules
+5. Tool usage rules
+6. Self-evolution rules
+7. Security rules
+8. Approval rules
+9. Rollback rules
+10. Human escalation rules
+11. Production safety rules
+12. Risk classification rules
+Then implement a permission system that supports checking whether an agent can perform an action.
+Actions should include:
+- read_memory
+- write_memory
+- call_agent
+- call_external_api
+- use_tool
+- modify_prompt
+- modify_workflow
+- modify_code
+- create_proposal
+- approve_proposal
+- deploy_change
+- access_sensitive_data
+- access_customer_data
+- modify_database
+- modify_auth
+- modify_billing
+- modify_permissions
+- modify_infrastructure
+Risk levels:
+- low
+- medium
+- high
+- critical
+Create utilities:
+- canAgentPerformAction(agent_id, action, context)
+- classifyActionRisk(action, context)
+- requireApprovalForAction(agent_id, action, context)
+- getRequiredApprovals(risk_level, action)
+- enforceAgentPermission(agent_id, action, context)
+- logPermissionDecision()
+Rules:
+- Critical actions require human approval.
+- High-risk actions require supervisor or human approval.
+- Medium-risk actions require division lead or meta-agent approval.
+- Low-risk actions may be automated if tests pass.
+- No agent should access secrets unless explicitly permitted.
+- No agent should deploy production changes without proper approval.
+- All denied actions should be logged.
+- All approved high-risk actions should be logged.
+Integrate this with the Agent Registry and Self-Evolution Proposal System.
+Add tests.
+Prompt 9 — Build Sandbox/Digital Twin Testing for Agent Improvements
+text
+
+
+You are now responsible for creating a sandbox or digital twin testing layer for proposed ecosystem improvements.
+The purpose is to test agent changes before they affect the live system.
+Inspect the current architecture and implement the safest possible sandbox approach.
+The sandbox should support:
+1. Running proposed prompt changes against test cases
+2. Running workflow changes against mock tasks
+3. Replaying historical agent handoffs if logs exist
+4. Testing cross-division collaboration protocols
+5. Testing permission checks
+6. Testing proposal workflows
+7. Testing regression behavior
+8. Testing error handling
+9. Producing a test report
+Create utilities:
+- createSandboxRun()
+- loadSandboxScenario()
+- runAgentInSandbox()
+- runWorkflowInSandbox()
+- replayHistoricalWorkflow()
+- compareSandboxResultToBaseline()
+- generateSandboxReport()
+- approveChangeIfSandboxPasses()
+Create storage/output for sandbox reports:
+/reports/sandbox-runs/
+Each sandbox report should include:
+- sandbox_run_id
+- proposal_id optional
+- tested_agents
+- tested_workflows
+- test_scenarios
+- expected_outputs
+- actual_outputs
+- pass_fail_status
+- errors
+- regressions_detected
+- performance_difference
+- recommendation
+Create several starter scenarios:
+1. Simple same-division task
+2. Cross-division task
+3. Failed handoff recovery
+4. Permission denied scenario
+5. Proposal approval scenario
+6. Regression scenario
+7. High-risk action blocked scenario
+Create docs:
+/docs/SANDBOX_TESTING.md
+Important:
+- Sandbox should not write to production data.
+- Sandbox should use mock data or copied sanitized data.
+- Sandbox should not call real external APIs unless explicitly configured.
+- Sandbox should not expose secrets.
+Prompt 10 — Improve Agent Routing Intelligence
+text
+
+
+You are now responsible for improving the agent routing and orchestration intelligence.
+Inspect the current routing/orchestration logic.
+Implement an improved routing layer that can choose the best agent or group of agents for a task based on:
+- task type
+- required capabilities
+- division
+- priority
+- agent availability
+- agent reliability score
+- risk level
+- required tools
+- cross-division needs
+- previous performance
+- current workload if available
+- permissions
+- cost/latency profile if available
+Create or improve utilities:
+- classifyTask()
+- extractRequiredCapabilities()
+- findCandidateAgents()
+- scoreCandidateAgent()
+- selectBestAgent()
+- selectAgentTeam()
+- routeTaskToAgent()
+- routeTaskToDivision()
+- routeCrossDivisionTask()
+- escalateUnroutableTask()
+- explainRoutingDecision()
+The routing decision should return:
+- selected_agent_id
+- selected_division
+- backup_agent_ids
+- confidence_score
+- routing_reason
+- required_permissions
+- estimated_risk
+- escalation_path
+Integrate with:
+- Agent Registry
+- Permission System
+- Observability Layer
+- Cross-Division Protocol
+Create documentation:
+/docs/AGENT_ROUTING.md
+Add tests for:
+1. Basic task routing
+2. Capability-based routing
+3. Cross-division routing
+4. Permission-blocked routing
+5. High-risk task routing
+6. Fallback routing
+7. Unknown task routing
+Prompt 11 — Create Shared Lessons Learned Memory
+text
+
+
+You are now responsible for creating a curated Lessons Learned Memory system.
+The goal is to help the ecosystem improve over time without dumping noisy memory everywhere.
+Create a structured memory layer for lessons learned from completed tasks, failures, cross-division handoffs, proposal outcomes, and sandbox tests.
+Each lesson should include:
+- lesson_id
+- title
+- summary
+- source_type
+- source_id
+- related_agents
+- related_divisions
+- applicable_task_types
+- problem_observed
+- solution_or_recommendation
+- evidence
+- confidence_score
+- usage_count
+- last_used_at
+- created_at
+- expires_at optional
+- status
+Source types:
+- task
+- failed_task
+- handoff
+- failed_handoff
+- proposal
+- sandbox_run
+- human_feedback
+- system_audit
+Statuses:
+- active
+- pending_review
+- deprecated
+- rejected
+Create utilities:
+- createLesson()
+- validateLesson()
+- approveLesson()
+- rejectLesson()
+- findRelevantLessons()
+- attachLessonsToTaskContext()
+- incrementLessonUsage()
+- deprecateOutdatedLessons()
+- summarizeLessonsByAgent()
+- summarizeLessonsByDivision()
+Rules:
+- Lessons should be concise and reusable.
+- Lessons should not contain secrets or unnecessary sensitive data.
+- Lessons with low confidence should require review.
+- Lessons from repeated failures should be prioritized.
+- Lessons should be used to improve prompts, handoffs, and routing.
+Create documentation:
+/docs/LESSONS_LEARNED_MEMORY.md
+Add tests or validation scripts.
+Prompt 12 — Build Continuous Improvement Cycle
+text
+
+
+You are now responsible for implementing a Continuous Ecosystem Improvement Cycle.
+The system should periodically analyze observability data, scorecards, lessons learned, failed tasks, failed handoffs, and proposal outcomes to recommend improvements.
+Implement a cycle with these stages:
+1. Observe
+2. Diagnose
+3. Propose
+4. Test
+5. Review
+6. Deploy or Reject
+7. Monitor
+8. Learn
+Create a module/service/job that can run this cycle manually first.
+Create utilities:
+- runEcosystemImprovementCycle()
+- collectImprovementSignals()
+- diagnoseEcosystemIssues()
+- rankImprovementOpportunities()
+- generateImprovementProposals()
+- sendProposalsForReview()
+- scheduleSandboxTests()
+- monitorApprovedChanges()
+- recordImprovementOutcomes()
+Improvement signals should include:
+- high failure rate
+- repeated handoff failures
+- slow agents
+- high-cost agents
+- underused agents
+- overloaded agents
+- duplicated capabilities
+- low-confidence outputs
+- repeated user corrections
+- repeated permission denials
+- high rollback rate
+- stale memory
+- poor cross-division collaboration
+Each generated recommendation should include:
+- issue
+- evidence
+- affected_agents
+- affected_divisions
+- recommended_action
+- expected_impact
+- risk_level
+- urgency
+- proposal_needed yes/no
+Create report output:
+/reports/improvement-cycle/latest.json
+/reports/improvement-cycle/latest.md
+Create docs:
+/docs/CONTINUOUS_IMPROVEMENT_CYCLE.md
+Important:
+- The first version should run manually, not automatically.
+- Do not auto-deploy changes.
+- Generate proposals instead of directly changing risky logic.
+- Make the system ready for automation later.
+Prompt 13 — Add Regression Tests for Agent Behavior
+text
+
+
+You are now responsible for creating an Agent Regression Test Harness.
+The purpose is to make sure that prompt changes, workflow changes, routing changes, and agent updates do not break existing behavior.
+Inspect the existing project and testing setup.
+If a test framework exists, use it.
+If no test framework exists, create a simple test runner that fits the stack.
+The regression system should support:
+1. Agent input/output tests
+2. Workflow tests
+3. Cross-division handoff tests
+4. Permission tests
+5. Routing tests
+6. Proposal lifecycle tests
+7. Memory retrieval tests
+8. Observability logging tests
+Create test scenario format with fields:
+- test_id
+- name
+- description
+- target_agent_id optional
+- target_workflow_id optional
+- input
+- expected_behavior
+- forbidden_behavior
+- required_output_fields
+- minimum_confidence optional
+- should_pass
+- tags
+Create utilities:
+- loadRegressionTests()
+- runRegressionTest()
+- runAllRegressionTests()
+- generateRegressionReport()
+- compareAgainstBaseline()
+Create starter tests for:
+1. Agent registry validation
+2. Cross-division request validation
+3. Permission denial for critical action
+4. Proposal creation
+5. Sandbox run creation
+6. Routing by capability
+7. Failed handoff escalation
+8. Lessons learned retrieval
+9. Scorecard generation
+10. Observability event logging
+Create reports:
+/reports/regression/latest.json
+/reports/regression/latest.md
+Create docs:
+/docs/REGRESSION_TESTING.md
+Important:
+- Tests should not require production secrets.
+- Tests should not modify production data.
+- Tests should use mock or fixture data.
+- Add commands/scripts to run the tests easily.
+Prompt 14 — Add System Health Dashboard/Report
+text
+
+
+You are now responsible for creating a System Health Dashboard or report for the 46-agent ecosystem.
+If the project has a frontend, add a clean admin dashboard page.
+If not, create markdown and JSON health reports.
+The health dashboard/report should show:
+1. Total agents
+2. Total divisions
+3. Active agents
+4. Inactive agents
+5. Agent success rates
+6. Failed tasks
+7. Failed handoffs
+8. Cross-division request volume
+9. Top bottleneck agents
+10. Top underperforming agents
+11. Most collaborative agents
+12. High-risk proposals
+13. Recently approved proposals
+14. Recent rollbacks
+15. Recent sandbox test results
+16. Recent permission denials
+17. System warnings
+18. Recommended improvements
+Create utilities:
+- generateSystemHealthReport()
+- getAgentHealthSummary()
+- getDivisionHealthSummary()
+- getWorkflowHealthSummary()
+- getProposalHealthSummary()
+- getSecurityHealthSummary()
+- getImprovementRecommendations()
+Output should be available as:
+/reports/system-health/latest.json
+/reports/system-health/latest.md
+If frontend exists, create route/page:
+/admin/ecosystem-health
+or whatever matches the current routing style.
+Create docs:
+/docs/SYSTEM_HEALTH_REPORTING.md
+Important:
+- Do not expose secrets.
+- Do not expose sensitive customer data.
+- If creating a frontend view, protect it behind existing auth/admin controls if available.
+Prompt 15 — Detect Duplicate or Overlapping Agents
+text
+
+
+You are now responsible for detecting duplication and overlap across the 46-agent ecosystem.
+Analyze all agents in the Agent Registry and existing codebase.
+Identify agents that have overlapping:
+- roles
+- capabilities
+- tools
+- prompts
+- workflows
+- data access
+- outputs
+- responsibilities
+Create a duplication analysis report:
+/reports/agent-duplication-analysis.md
+/reports/agent-duplication-analysis.json
+For each overlap, include:
+- agent_a
+- agent_b
+- divisions
+- overlapping_capabilities
+- overlapping_tools
+- overlapping_workflows
+- risk_of_duplication
+- recommendation
+Recommendations can include:
+- keep_both
+- merge_agents
+- split_responsibilities
+- clarify_boundaries
+- make_one_supervisor
+- deprecate_one
+- route_tasks_more_precisely
+Also create a utility:
+- analyzeAgentDuplication()
+- recommendAgentConsolidation()
+- identifyMissingAgentBoundaries()
+Do not merge or delete agents automatically.
+Only create recommendations and optional improvement proposals.
+Prompt 16 — Create Division Lead Agent Structure
+text
+
+
+You are now responsible for improving the 12-division operating model.
+Create or formalize Division Lead Agents for each division.
+Each Division Lead Agent should:
+1. Coordinate agents within its division
+2. Receive cross-division requests
+3. Route work to the best agent in the division
+4. Escalate issues to the Executive Orchestrator or meta-agents
+5. Monitor division scorecards
+6. Create improvement proposals for its division
+7. Maintain division-specific lessons learned
+8. Enforce division-specific policies
+Inspect the existing divisions and agents.
+For each division, create or update a Division Lead Agent definition.
+Each Division Lead Agent should include:
+- id
+- name
+- division
+- responsibilities
+- managed_agents
+- allowed_actions
+- forbidden_actions
+- escalation_target
+- cross_division_permissions
+- reporting_requirements
+- scorecard_access
+- improvement_proposal_permissions
+If an Executive Orchestrator exists, integrate Division Lead Agents with it.
+If not, create an Executive Orchestrator definition that coordinates the 12 Division Lead Agents.
+Do not remove existing routing.
+Create adapter logic where necessary.
+Create docs:
+/docs/DIVISION_LEAD_AGENT_MODEL.md
+Add tests for:
+1. Routing to a division lead
+2. Division lead routing to worker agent
+3. Cross-division request through division leads
+4. Escalation from division lead to executive orchestrator
+Prompt 17 — Harden Security and Secrets Handling
+text
+
+
+You are now responsible for hardening security and secrets handling across the agent ecosystem.
+Inspect the codebase for:
+- hardcoded API keys
+- exposed tokens
+- secrets in logs
+- secrets in prompts
+- secrets in memory
+- unsafe environment variable usage
+- agents with unnecessary tool access
+- agents with excessive permissions
+- logs that may expose sensitive data
+- endpoints that expose internal agent state
+- unsafe file write permissions
+- unsafe external API calling patterns
+Do not print actual secret values in your output.
+Create a security report:
+/reports/security-agent-ecosystem-audit.md
+Include:
+- issue summary
+- file/module location
+- severity
+- affected agents
+- recommended fix
+- whether fixed automatically
+Implement safe fixes where possible:
+1. Redact secrets from logs
+2. Move hardcoded secrets to environment variables if found
+3. Add secret redaction utility
+4. Add permission checks before sensitive actions
+5. Add safe logging helpers
+6. Prevent agents from exposing secrets in generated outputs
+Create utilities:
+- redactSensitiveData()
+- safeLog()
+- detectSecretLikeValues()
+- validateNoSecretsInPrompt()
+- validateNoSecretsInAgentOutput()
+Add tests.
+Important:
+- Never reveal secret values.
+- Do not remove needed environment variable references.
+- Do not break deployment.
+- If a fix is risky, create an improvement proposal instead of applying it directly.
+Prompt 18 — Build Agent Versioning and Rollback
+text
+
+
+You are now responsible for implementing versioning and rollback for agents, prompts, workflows, and self-evolution changes.
+Create a versioning system that tracks:
+- agent versions
+- prompt versions
+- workflow versions
+- tool configuration versions
+- proposal versions
+- deployment timestamps
+- rollback targets
+Each version record should include:
+- version_id
+- entity_type
+- entity_id
+- version_number
+- change_summary
+- changed_by
+- proposal_id optional
+- previous_version_id
+- created_at
+- status
+- rollback_available
+- file_snapshot or config_snapshot if feasible
+Create utilities:
+- createVersionSnapshot()
+- getCurrentVersion()
+- listVersions()
+- compareVersions()
+- rollbackToVersion()
+- markVersionAsStable()
+- markVersionAsDeprecated()
+Rules:
+- Before modifying an agent prompt, workflow, or config, create a version snapshot.
+- High-risk changes require approval before becoming active.
+- Rollback should restore previous known-good versions where possible.
+- Rollbacks should be logged in observability.
+- Rollbacks should create a lesson learned.
+Create docs:
+/docs/VERSIONING_AND_ROLLBACK.md
+Add tests.
+Prompt 19 — Create Executive Ecosystem Orchestrator
+text
+
+
+You are now responsible for creating or improving the Executive Ecosystem Orchestrator.
+The Executive Ecosystem Orchestrator should not do every task itself. It should coordinate the 12 Division Lead Agents, meta-agents, and core routing layer.
+Responsibilities:
+1. Receive complex system-level tasks
+2. Determine which divisions are involved
+3. Break tasks into division-level work packages
+4. Route work to Division Lead Agents
+5. Resolve cross-division conflicts
+6. Monitor progress
+7. Escalate blocked work
+8. Ensure all outputs are integrated into a final answer or action
+9. Create improvement proposals when workflows fail
+10. Maintain alignment with the Ecosystem Constitution
+Implement or update the orchestrator to use:
+- Agent Registry
+- Division Lead Agents
+- Cross-Division Protocol
+- Permission System
+- Observability Layer
+- Lessons Learned Memory
+- Improvement Proposal System
+The orchestrator should produce structured execution plans:
+- task_id
+- objective
+- involved_divisions
+- involved_agents
+- subtasks
+- dependencies
+- routing_decisions
+- risk_level
+- expected_outputs
+- escalation_path
+- completion_status
+Create utilities:
+- createExecutionPlan()
+- identifyInvolvedDivisions()
+- decomposeTaskByDivision()
+- assignSubtasksToDivisionLeads()
+- monitorExecutionPlan()
+- integrateDivisionOutputs()
+- resolveCrossDivisionConflict()
+- finalizeExecutionPlan()
+Create docs:
+/docs/EXECUTIVE_ORCHESTRATOR.md
+Add tests for:
+1. Single-division task
+2. Multi-division task
+3. Conflict between divisions
+4. Blocked subtask escalation
+5. Final output integration
+Prompt 20 — Ultimate Integration Prompt
+Use this after you have several of the above systems implemented.
+
+text
+
+
+You are now responsible for integrating all ecosystem improvement modules into one coherent self-evolving architecture.
+Review the project and integrate the following components if they exist:
+1. Agent Registry
+2. Cross-Division Collaboration Protocol
+3. Self-Evolution Proposal System
+4. Observability Layer
+5. Agent Scorecards
+6. Meta-Agent Layer
+7. Ecosystem Constitution
+8. Permission System
+9. Sandbox Testing
+10. Improved Agent Routing
+11. Lessons Learned Memory
+12. Continuous Improvement Cycle
+13. Regression Test Harness
+14. System Health Reporting
+15. Division Lead Agent Model
+16. Executive Ecosystem Orchestrator
+17. Security/Secrets Hardening
+18. Versioning and Rollback
+Your goal is to make the ecosystem function as a safe self-improving system.
+Create an integration layer that ensures:
+- Agents are discoverable through the Agent Registry
+- Routing uses registry, permissions, performance, and capabilities
+- Cross-division work uses the standardized protocol
+- All major actions are logged
+- Risky actions are permission-checked
+- Improvements are submitted as proposals
+- Proposals are tested in sandbox before deployment
+- Approved changes are versioned
+- Rollback is possible
+- Lessons learned are created from failures and successful improvements
+- Scorecards and health reports are generated
+- Meta-agents can propose improvements but not dangerously self-deploy
+- Division leads coordinate their divisions
+- Executive orchestrator coordinates the full system
+Create a final architecture document:
+/docs/SELF_EVOLVING_ECOSYSTEM_ARCHITECTURE.md
+Create a setup/usage document:
+/docs/HOW_TO_OPERATE_THE_ECOSYSTEM.md
+Create a validation report:
+/reports/ecosystem-integration-validation.md
+Also run or create tests to verify:
+1. Agent registry loads
+2. Agent permissions work
+3. Cross-division handoff validates
+4. Proposal can be created
+5. Sandbox test can be created
+6. Routing can choose an agent
+7. Observability logs an event
+8. Scorecard generation works
+9. Lessons learned retrieval works
+10. Version snapshot works
+11. Rollback path exists
+12. Health report generates
+Do not remove working features.
+If any integration is risky, document it and create an improvement proposal instead of forcing the change.
+Best Order to Feed These Prompts
+Use this order:
+
+text
+
+
+1. Ecosystem Audit
+2. Agent Registry
+3. Cross-Division Protocol
+4. Observability
+5. Permission System / Constitution
+6. Self-Evolution Proposal System
+7. Agent Scorecards
+8. Division Lead Agents
+9. Executive Orchestrator
+10. Meta-Agent Layer
+11. Sandbox Testing
+12. Regression Testing
+13. Lessons Learned Memory
+14. Continuous Improvement Cycle
+15. Versioning and Rollback
+16. System Health Reporting
+17. Security Hardening
+18. Duplication Analysis
+19. Routing Intelligence
+20. Ultimate Integration
+One Master Prompt If You Want to Start Aggressively
+If you want one big prompt to start with, use this:
+
+text
+
+
+You are now the Principal Architect and Safety Engineer for this live 46-agent, 12-division self-evolving ecosystem.
+Your mission is to improve the system’s ability to safely self-evolve, coordinate cross-division work, evaluate agent performance, and make controlled improvements without breaking production.
+First inspect the entire codebase.
+Then create a detailed implementation plan before making major changes.
+The upgraded system should include:
+1. Central Agent Registry
+2. Cross-Division Collaboration Protocol
+3. Agent Observability and Tracing
+4. Agent and Division Scorecards
+5. Ecosystem Constitution
+6. Permission and Risk Classification System
+7. Self-Evolution Proposal System
+8. Sandbox/Digital Twin Testing
+9. Regression Test Harness
+10. Lessons Learned Memory
+11. Division Lead Agent Model
+12. Executive Ecosystem Orchestrator
+13. Meta-Agent Improvement Layer
+14. Continuous Improvement Cycle
+15. Versioning and Rollback
+16. System Health Reports
+17. Security and Secrets Protection
+18. Agent Duplication/Overlap Analysis
+19. Intelligent Agent Routing
+Important safety rules:
+- Do not delete existing working functionality.
+- Do not expose secrets.
+- Do not modify production data.
+- Do not give agents unrestricted self-modification powers.
+- High-risk and critical changes must go through proposal, test, approval, versioning, and rollback.
+- Preserve backward compatibility where possible.
+- Add tests or validation scripts for all new infrastructure.
+- Document every new module.
+Start by creating:
+/docs/ECOSYSTEM_AUDIT.md
+/docs/SELF_EVOLVING_ECOSYSTEM_ARCHITECTURE.md
+/docs/IMPLEMENTATION_PLAN.md
+Then implement the system in phases, beginning with the Agent Registry, Observability Layer, Cross-Division Protocol, and Permission System.
+After each phase, provide:
+1. Files changed
+2. Features added
+3. Tests added
+4. Risks remaining
+5. Next recommended phase
+My Recommendation
+Do not feed the master prompt first if your Replit agent tends to over-edit. Use the smaller prompts in sequence.
+
+Start with:
+
+Prompt 1 — Full Ecosystem Audit
+Prompt 2 — Agent Registry
+Prompt 5 — Observability
+Prompt 8 — Constitution and Permissions
+Prompt 4 — Self-Evolution Proposal System
+That gives your ecosystem the foundation to improve itself safely.

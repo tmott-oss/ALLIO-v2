@@ -1,0 +1,227 @@
+[5/28/2026 3:13 AM] AllioAlert: 🚨 [URGENT] SENTINEL
+Deployment FAILED for support_for_MUSE_CANVA_Link_1778139262805 from PIXEL: Only files with binary content can be downloaded. Use Export with Docs Editors files.
+[5/28/2026 3:13 AM] AllioAlert: 🚨 [URGENT] SENTINEL
+Deployment FAILED for support_for_FORGE_CANVA_Link_1778139634942 from PIXEL: Only files with binary content can be downloaded. Use Export with Docs Editors files.
+[5/28/2026 3:13 AM] AllioAlert: 🚨 [URGENT] SENTINEL
+Deployment FAILED for support_for_FORGE_CANVA_Link_1778139639004 from PIXEL: Only files with binary content can be downloaded. Use Export with Docs Editors files.
+[5/28/2026 3:13 AM] AllioAlert: 🚨 [URGENT] SENTINEL
+Code deployed and verified from FORGE: Technical_Review__Cross_Division_Support__Video_production_support_needed_1774420437247. Run: npm run build && pm2 restart allio-v1 --update-env
+[5/28/2026 3:13 AM] AllioAlert: 🚨 [URGENT] SENTINEL
+Auto-implementing code from FORGE: Technical_Review__Cross_Division_Support__Video_production_support_needed_1774420437247.
+Targeting direct deployment.
+[5/28/2026 3:13 AM] AllioAlert: 🚨 [URGENT] SENTINEL
+Code deployed and verified from ARCHITECT: Daily_Infrastructure___Architecture_Audit__2026_03_25__1774419743658. Run: npm run build && pm2 restart allio-v1 --update-env
+[5/28/2026 3:13 AM] AllioAlert: 🚨 [URGENT] SENTINEL
+Auto-implementing code from ARCHITECT: Daily_Infrastructure___Architecture_Audit__2026_03_25__1774419743658.
+Targeting direct deployment.
+[5/28/2026 3:13 AM] AllioAlert: [normal] SENTINEL
+Routing new knowledge base document from PROMETHEUS: Daily_Medical_Protocol___Graph_Scan__2026_03_25__1774419435257
+[5/28/2026 3:13 AM] AllioAlert: [normal] SENTINEL
+Auto-Implementer health check warnings:
+- Registered agent OPENCLAW has no folder in 02_DIVISIONS
+- Registered agent PEXEL has no folder in 02_DIVISIONS
+- Registered agent GAVEL has no folder in 02_DIVISIONS
+- Registered agent CYPHER has no folder in 02_DIVISIONS
+- Registered agent NEXUS has no folder in 02_DIVISIONS
+- Registered agent ARACHNE has no folder in 02_DIVISIONS
+- Registered agent SERPENS has no folder in 02_DIVISIONS
+- Registered agent VITALIS has no folder in 02_DIVISIONS
+- Registered agent ORACLE has no folder in 02_DIVISIONS
+- Registered agent TERRA has no folder in 02_DIVISIONS
+- Registered agent MICROBIA has no folder in 02_DIVISIONS
+- Registered agent ENTHEOS has no folder in 02_DIVISIONS
+- Registered agent BLOCKFORGE has no folder in 02_DIVISIONS
+- Registered agent MERCURY has no folder in 02_DIVISIONS
+- Registered agent QUANTUM has no folder in 02_DIVISIONS
+- Registered agent DIANE has no folder in 02_DIVISIONS
+- Registered agent PETE has no folder in 02_DIVISIONS
+- Registered agent SAM has no folder in 02_DIVISIONS
+- Registered agent PAT has no folder in 02_DIVISIONS
+- Registered agent MAX-MINERAL has no folder in 02_DIVISIONS
+- Registered agent ALLIO-SUPPORT has no folder in 02_DIVISIONS
+[5/28/2026 3:13 AM] AllioAlert: [normal] SENTINEL
+Auto-Implementer health check warnings:
+- Registered agent OPENCLAW has no folder in 02_DIVISIONS
+- Registered agent PEXEL has no folder in 02_DIVISIONS
+- Registered agent GAVEL has no folder in 02_DIVISIONS
+- Registered agent CYPHER has no folder in 02_DIVISIONS
+- Registered agent NEXUS has no folder in 02_DIVISIONS
+- Registered agent ARACHNE has no folder in 02_DIVISIONS
+- Registered agent SERPENS has no folder in 02_DIVISIONS
+- Registered agent VITALIS has no folder in 02_DIVISIONS
+- Registered agent ORACLE has no folder in 02_DIVISIONS
+- Registered agent TERRA has no folder in 02_DIVISIONS
+- Registered agent MICROBIA has no folder in 02_DIVISIONS
+- Registered agent ENTHEOS has no folder in 02_DIVISIONS
+- Registered agent BLOCKFORGE has no folder in 02_DIVISIONS
+- Registered agent MERCURY has no folder in 02_DIVISIONS
+- Registered agent QUANTUM has no folder in 02_DIVISIONS
+- Registered agent DIANE has no folder in 02_DIVISIONS
+- Registered agent PETE has no folder in 02_DIVISIONS
+- Registered agent SAM has no folder in 02_DIVISIONS
+- Registered agent PAT has no folder in 02_DIVISIONS
+- Registered agent MAX-MINERAL has no folder in 02_DIVISIONS
+- Registered agent ALLIO-SUPPORT has no folder in 02_DIVISIONS
+[5/28/2026 3:13 AM] AllioAlert: 🚨 [HIGH] SENTINEL
+Auto-Implementer Pipeline Run Summary
+Duration: 1058s
+Health Check: PASSED
+Health Issues: 21
+Files Scanned: 141
+Duplicates Trashed: 0
+Files Deployed: 3
+Files Pending Review: 2
+Files Failed: 11
+Files Ignored: 38
+Cross-Agent Routed: 0
+Tasks Auto-Completed: 0
+Tasks Marked Failed: 0
+[5/28/2026 3:13 AM] AllioAlert: 🚨 [HIGH] SENTINEL
+Safety Rule Applied: ATLAS generated a financial output (Daily_Treasury___Sustainability_Check__2026_03_25__1774419408958) requiring manual review.
+[5/28/2026 3:14 AM] AllioAlert: 🚨 [URGENT] SENTINEL
+Deployment FAILED for support_for_MUSE_CANVA_Link_1778048919809 from PIXEL: Only files with binary content can be downloaded. Use Export with Docs Editors files.
+[5/28/2026 3:14 AM] AllioAlert: 🚨 [URGENT] SENTINEL
+Deployment FAILED for support_for_FORGE_CANVA_Link_1778049178762 from PIXEL: Only files with binary content can be downloaded. Use Export with Docs Editors files.
+[5/28/2026 3:14 AM] AllioAlert: 🚨 [URGENT] SENTINEL
+Deployment FAILED for support_for_ANTIGRAVITY_CANVA_Link_1778070854511 from PIXEL: Only files with binary content can be downloaded. Use Export with Docs Editors files.
+[5/28/2026 3:14 AM] AllioAlert: 🚨 [URGENT] SENTINEL
+Deployment FAILED for support_for_MUSE_CANVA_Link_1778070931052 from PIXEL: Only files with binary content can be downloaded. Use Export with Docs Editors files.
+[5/28/2026 3:14 AM] AllioAlert: 🚨 [URGENT] SENTINEL
+Deployment FAILED for support_for_MUSE_CANVA_Link_1778138281148 from PIXEL: Only files with binary content can be downloaded. Use Export with Docs Editors files.
+[5/28/2026 3:14 AM] AllioAlert: 🚨 [URGENT] SENTINEL
+Deployment FAILED for support_for_MUSE_CANVA_Link_1778138603891 from PIXEL: Only files with binary content can be downloaded. Use Export with Docs Editors files.
+[5/28/2026 3:14 AM] AllioAlert: 🚨 [URGENT] SENTINEL
+Deployment FAILED for support_for_FORGE_CANVA_Link_1778138969504 from PIXEL: Only files with binary content can be downloaded. Use Export with Docs Editors files.
+[5/28/2026 3:14 AM] AllioAlert: 🚨 [URGENT] SENTINEL
+Deployment FAILED for support_for_MUSE_CANVA_Link_1778139262805 from PIXEL: Only files with binary content can be downloaded. Use Export with Docs Editors files.
+[5/28/2026 3:14 AM] AllioAlert: 🚨 [URGENT] SENTINEL
+Deployment FAILED for support_for_FORGE_CANVA_Link_1778139634942 from PIXEL: Only files with binary content can be downloaded. Use Export with Docs Editors files.
+[5/28/2026 3:14 AM] AllioAlert: 🚨 [URGENT] SENTINEL
+Deployment FAILED for support_for_FORGE_CANVA_Link_1778139639004 from PIXEL: Only files with binary content can be downloaded. Use Export with Docs Editors files.
+[5/28/2026 3:14 AM] AllioAlert: 🚨 [URGENT] SENTINEL
+Code deployed and verified from FORGE: Technical_Review__Cross_Division_Support__Video_production_support_needed_1774420437247. Run: npm run build && pm2 restart allio-v1 --update-env
+[5/28/2026 3:24 AM] AllioAlert: 🚨 [HIGH] SENTINEL
+Auto-Implementer Pipeline Run Summary
+Duration: 745s
+Health Check: PASSED
+Health Issues: 21
+Files Scanned: 141
+Duplicates Trashed: 0
+Files Deployed: 3
+Files Pending Review: 2
+Files Failed: 11
+Files Ignored: 38
+Cross-Agent Routed: 0
+Tasks Auto-Completed: 0
+Tasks Marked Failed: 0
+[5/28/2026 3:24 AM] AllioAlert: 🚨 [HIGH] SENTINEL
+Safety Rule Applied: ATLAS generated a financial output (Daily_Treasury___Sustainability_Check__2026_03_25__1774419408958) requiring manual review.
+[5/28/2026 3:24 AM] AllioAlert: 🚨 [URGENT] SENTINEL
+Deployment FAILED for support_for_MUSE_CANVA_Link_1776865023699 from PIXEL: Only files with binary content can be downloaded. Use Export with Docs Editors files.
+[5/28/2026 3:24 AM] AllioAlert: 🚨 [URGENT] SENTINEL
+Deployment FAILED for support_for_MUSE_CANVA_Link_1778048919809 from PIXEL: Only files with binary content can be downloaded. Use Export with Docs Editors files.
+[5/28/2026 3:24 AM] AllioAlert: 🚨 [URGENT] SENTINEL
+Deployment FAILED for support_for_FORGE_CANVA_Link_1778049178762 from PIXEL: Only files with binary content can be downloaded. Use Export with Docs Editors files.
+[5/28/2026 3:24 AM] AllioAlert: 🚨 [URGENT] SENTINEL
+Deployment FAILED for support_for_ANTIGRAVITY_CANVA_Link_1778070854511 from PIXEL: Only files with binary content can be downloaded. Use Export with Docs Editors files.
+[5/28/2026 3:24 AM] AllioAlert: 🚨 [URGENT] SENTINEL
+Deployment FAILED for support_for_MUSE_CANVA_Link_1778070931052 from PIXEL: Only files with binary content can be downloaded. Use Export with Docs Editors files.
+[5/28/2026 3:24 AM] AllioAlert: 🚨 [URGENT] SENTINEL
+Deployment FAILED for support_for_MUSE_CANVA_Link_1778138281148 from PIXEL: Only files with binary content can be downloaded. Use Export with Docs Editors files.
+[5/28/2026 3:24 AM] AllioAlert: 🚨 [URGENT] SENTINEL
+Deployment FAILED for support_for_MUSE_CANVA_Link_1778138603891 from PIXEL: Only files with binary content can be downloaded. Use Export with Docs Editors files.
+[5/28/2026 3:24 AM] AllioAlert: 🚨 [URGENT] SENTINEL
+Deployment FAILED for support_for_FORGE_CANVA_Link_1778138969504 from PIXEL: Only files with binary content can be downloaded. Use Export with Docs Editors files.
+[5/28/2026 3:24 AM] AllioAlert: 🚨 [URGENT] SENTINEL
+Deployment FAILED for support_for_MUSE_CANVA_Link_1778139262805 from PIXEL: Only files with binary content can be downloaded. Use Export with Docs Editors files.
+[5/28/2026 3:24 AM] AllioAlert: 🚨 [URGENT] SENTINEL
+Deployment FAILED for support_for_FORGE_CANVA_Link_1778139634942 from PIXEL: Only files with binary content can be downloaded. Use Export with Docs Editors files.
+[5/28/2026 3:24 AM] AllioAlert: 🚨 [URGENT] SENTINEL
+Deployment FAILED for support_for_FORGE_CANVA_Link_1778139639004 from PIXEL: Only files with binary content can be downloaded. Use Export with Docs Editors files.
+[5/28/2026 3:24 AM] AllioAlert: 🚨 [URGENT] SENTINEL
+Code deployed and verified from FORGE: Technical_Review__Cross_Division_Support__Video_production_support_needed_1774420437247. Run: npm run build && pm2 restart allio-v1 --update-env
+[5/28/2026 3:24 AM] AllioAlert: 🚨 [URGENT] SENTINEL
+Auto-implementing code from FORGE: Technical_Review__Cross_Division_Support__Video_production_support_needed_1774420437247.
+Targeting direct deployment.
+[5/28/2026 3:24 AM] AllioAlert: 🚨 [URGENT] SENTINEL
+Code deployed and verified from ARCHITECT: Daily_Infrastructure___Architecture_Audit__2026_03_25__1774419743658. Run: npm run build && pm2 restart allio-v1 --update-env
+[5/28/2026 3:24 AM] AllioAlert: 🚨 [URGENT] SENTINEL
+Auto-implementing code from ARCHITECT: Daily_Infrastructure___Architecture_Audit__2026_03_25__1774419743658.
+Targeting direct deployment.
+[5/28/2026 3:24 AM] AllioAlert: [normal] SENTINEL
+Routing new knowledge base document from PROMETHEUS: Daily_Medical_Protocol___Graph_Scan__2026_03_25__1774419435257
+[5/28/2026 3:24 AM] AllioAlert: [normal] SENTINEL
+Auto-Implementer health check warnings:
+- Registered agent OPENCLAW has no folder in 02_DIVISIONS
+- Registered agent PEXEL has no folder in 02_DIVISIONS
+- Registered agent GAVEL has no folder in 02_DIVISIONS
+- Registered agent CYPHER has no folder in 02_DIVISIONS
+- Registered agent NEXUS has no folder in 02_DIVISIONS
+- Registered agent ARACHNE has no folder in 02_DIVISIONS
+- Registered agent SERPENS has no folder in 02_DIVISIONS
+- Registered agent VITALIS has no folder in 02_DIVISIONS
+- Registered agent ORACLE has no folder in 02_DIVISIONS
+- Registered agent TERRA has no folder in 02_DIVISIONS
+- Registered agent MICROBIA has no folder in 02_DIVISIONS
+- Registered agent ENTHEOS has no folder in 02_DIVISIONS
+- Registered agent BLOCKFORGE has no folder in 02_DIVISIONS
+- Registered agent MERCURY has no folder in 02_DIVISIONS
+- Registered agent QUANTUM has no folder in 02_DIVISIONS
+- Registered agent DIANE has no folder in 02_DIVISIONS
+- Registered agent PETE has no folder in 02_DIVISIONS
+- Registered agent SAM has no folder in 02_DIVISIONS
+- Registered agent PAT has no folder in 02_DIVISIONS
+- Registered agent MAX-MINERAL has no folder in 02_DIVISIONS
+- Registered agent ALLIO-SUPPORT has no folder in 02_DIVISIONS
+[5/28/2026 3:24 AM] AllioAlert: 🚨 [HIGH] SENTINEL
+Auto-Implementer Pipeline Run Summary
+Duration: 945s
+Health Check: PASSED
+Health Issues: 21
+Files Scanned: 141
+Duplicates Trashed: 0
+Files Deployed: 3
+Files Pending Review: 2
+Files Failed: 11
+Files Ignored: 38
+Cross-Agent Routed: 0
+Tasks Auto-Completed: 0
+Tasks Marked Failed: 0
+[5/28/2026 3:24 AM] AllioAlert: 🚨 [HIGH] SENTINEL
+Safety Rule Applied: ATLAS generated a financial output (Daily_Treasury___Sustainability_Check__2026_03_25__1774419408958) requiring manual review.
+[5/28/2026 3:24 AM] AllioAlert: 🚨 [URGENT] SENTINEL
+Deployment FAILED for support_for_MUSE_CANVA_Link_1776865023699 from PIXEL: Only files with binary content can be downloaded. Use Export with Docs Editors files.
+[5/28/2026 3:24 AM] AllioAlert: 🚨 [URGENT] SENTINEL
+Deployment FAILED for support_for_MUSE_CANVA_Link_1778048919809 from PIXEL: Only files with binary content can be downloaded. Use Export with Docs Editors files.
+[5/28/2026 3:24 AM] AllioAlert: 🚨 [URGENT] SENTINEL
+Deployment FAILED for support_for_FORGE_CANVA_Link_1778049178762 from PIXEL: Only files with binary content can be downloaded. Use Export with Docs Editors files.
+[5/28/2026 3:24 AM] AllioAlert: 🚨 [URGENT] SENTINEL
+Deployment FAILED for support_for_ANTIGRAVITY_CANVA_Link_1778070854511 from PIXEL: Only files with binary content can be downloaded. Use Export with Docs Editors files.
+[5/28/2026 3:24 AM] AllioAlert: 🚨 [URGENT] SENTINEL
+Deployment FAILED for support_for_MUSE_CANVA_Link_1778070931052 from PIXEL: Only files with binary content can be downloaded. Use Export with Docs Editors files.
+[5/28/2026 3:24 AM] AllioAlert: 🚨 [URGENT] SENTINEL
+Deployment FAILED for support_for_MUSE_CANVA_Link_1778138281148 from PIXEL: Only files with binary content can be downloaded. Use Export with Docs Editors files.
+[5/28/2026 3:24 AM] AllioAlert: 🚨 [URGENT] SENTINEL
+Deployment FAILED for support_for_MUSE_CANVA_Link_1778138603891 from PIXEL: Only files with binary content can be downloaded. Use Export with Docs Editors files.
+[5/28/2026 3:24 AM] AllioAlert: 🚨 [URGENT] SENTINEL
+Deployment FAILED for support_for_FORGE_CANVA_Link_1778138969504 from PIXEL: Only files with binary content can be downloaded. Use Export with Docs Editors files.
+[5/28/2026 3:24 AM] AllioAlert: 🚨 [URGENT] SENTINEL
+Deployment FAILED for support_for_MUSE_CANVA_Link_1778139262805 from PIXEL: Only files with binary content can be downloaded. Use Export with Docs Editors files.
+[5/28/2026 3:24 AM] AllioAlert: 🚨 [URGENT] SENTINEL
+Deployment FAILED for support_for_FORGE_CANVA_Link_1778139634942 from PIXEL: Only files with binary content can be downloaded. Use Export with Docs Editors files.
+[5/28/2026 3:30 AM] AllioAlert: 🚨 [URGENT] SENTINEL
+Code deployed and verified from FORGE: Technical_Review__Cross_Division_Support__Video_production_support_needed_1774420437247. Run: npm run build && pm2 restart allio-v1 --update-env
+[5/28/2026 3:30 AM] AllioAlert: 🚨 [URGENT] SENTINEL
+Auto-implementing code from FORGE: Technical_Review__Cross_Division_Support__Video_production_support_needed_1774420437247.
+Targeting direct deployment.
+[5/28/2026 3:31 AM] AllioAlert: 🚨 [URGENT] SENTINEL
+Code deployed and verified from ARCHITECT: Daily_Infrastructure___Architecture_Audit__2026_03_25__1774419743658. Run: npm run build && pm2 restart allio-v1 --update-env
+[5/28/2026 3:31 AM] AllioAlert: 🚨 [HIGH] SENTINEL
+Safety Rule Applied: ATLAS generated a financial output (Daily_Treasury___Sustainability_Check__2026_03_25__1774419408958) requiring manual review.
+[5/28/2026 3:32 AM] AllioAlert: 🚨 [URGENT] SENTINEL
+Code deployed and verified from FORGE: Technical_Review__Cross_Division_Support__Video_production_support_needed_1774420437247. Run: npm run build && pm2 restart allio-v1 --update-env
+[5/28/2026 3:32 AM] AllioAlert: 🚨 [URGENT] SENTINEL
+Auto-implementing code from FORGE: Technical_Review__Cross_Division_Support__Video_production_support_needed_1774420437247.
+Targeting direct deployment.
+[5/28/2026 3:32 AM] AllioAlert: 🚨 [URGENT] SENTINEL
+Code deployed and verified from ARCHITECT: Daily_Infrastructure___Architecture_Audit__2026_03_25__1774419743658. Run: npm run build && pm2 restart allio-v1 --update-env

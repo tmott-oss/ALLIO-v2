@@ -1,0 +1,34 @@
+{pkgs}: {
+  deps = [
+    pkgs.libgbm
+    pkgs.enchant
+    pkgs.woff2
+    pkgs.libmanette
+    pkgs.hyphen
+    pkgs.flite
+    pkgs.libevent
+    pkgs.libsecret
+    pkgs.libavif
+    pkgs.libwebp
+    pkgs.libvpx
+    pkgs.libopus
+    pkgs.gtk4
+    pkgs.libepoxy
+    pkgs.gdk-pixbuf
+    pkgs.x264
+    pkgs.libxslt
+    pkgs.libxml2
+    pkgs.harfbuzz
+    pkgs.icu
+    pkgs.gst_all_1.gstreamer
+    pkgs.gst_all_1.gst-plugins-base
+    pkgs.gst_all_1.gst-plugins-good
+    pkgs.gst_all_1.gst-plugins-bad
+    pkgs.gst_all_1.gst-libav
+    pkgs.icu74
+    pkgs.sqlite
+    pkgs.harfbuzzFull
+    pkgs.libgcc
+    pkgs.mesa
+  ];
+}

@@ -1,0 +1,13 @@
+User-agent: *
+Allow: /
+Disallow: /admin
+Disallow: /admin/
+Disallow: /trustee
+Disallow: /trustee-dashboard
+Disallow: /api/
+Disallow: /checkout
+Disallow: /cart
+Disallow: /dashboard
+Disallow: /member-home
+
+Sitemap: https://www.ffpma.com/sitemap.xml

@@ -1,0 +1,121 @@
+modules = ["nodejs-24", "python-3.11", "system", "postgresql-16"]
+
+  [[artifacts]]
+  id = "artifacts/api-server"
+
+  [[artifacts]]
+  id = "artifacts/ffpma"
+
+  [deployment]
+  router = "application"
+  deploymentTarget = "autoscale"
+  build = ["pnpm", "run", "build"]
+  run = ["node", "artifacts/api-server/dist/index.cjs"]
+
+  [deployment.postBuild]
+  args = ["pnpm", "store", "prune"]
+  env = { "CI" = "true" }
+
+  [workflows]
+runButton = "Project"
+
+[[workflows.workflow]]
+name = "Project"
+mode = "parallel"
+author = "agent"
+
+[[workflows.workflow.tasks]]
+task = "workflow.run"
+args = "Start application"
+
+[[workflows.workflow.tasks]]
+task = "workflow.run"
+args = "api-server:smoke-boot"
+
+[[workflows.workflow]]
+name = "Start application"
+author = "agent"
+
+[[workflows.workflow.tasks]]
+task = "shell.exec"
+args = "PORT=5000 pnpm --filter @workspace/api-server run dev & PORT=5173 pnpm --filter @workspace/ffpma run dev & wait"
+waitForPort = 5000
+
+[workflows.workflow.metadata]
+outputType = "webview"
+
+[[workflows.workflow]]
+name = "api-server:smoke-boot"
+author = "agent"
+
+[[workflows.workflow.tasks]]
+task = "shell.exec"
+args = "pnpm --filter @workspace/api-server test && pnpm --filter @workspace/api-server build && pnpm --filter @workspace/api-server smoke:boot"
+
+[workflows.workflow.metadata]
+outputType = "console"
+
+  [agent]
+  stack = "PNPM_WORKSPACE"
+expertMode = true
+integrations = ["github:1.0.0", "google-drive:1.0.0", "onedrive:1.0.0"]
+
+  [postMerge]
+path = "scripts/post-merge.sh"
+timeoutMs = 240000
+
+  [userenv]
+
+  [userenv.shared]
+WP_SITE_URL = "https://www.forgottenformula.com"
+  WP_USERNAME = "blake"
+ENABLE_SCHEDULERS = "true"
+  SIGNNOW_EMAIL = "blake@forgottenformula.com"
+  RUPA_USERNAME = "blake@forgottenformula.com"
+OPENCLAW_WEBHOOK_URL = "http://vm93616.vpsone.xyz:8889/openclaw/receive"
+SENTINEL_ALERTS_DISABLED = "false"
+
+  [nix]
+  channel = "stable-25_05"
+packages = ["alsa-lib", "at-spi2-atk", "cairo", "cups", "dbus", "expat", "gitFull", "glib", "gtk3", "libdrm", "libxkbcommon", "mesa", "mesa_glu", "nspr", "nss", "pango", "playwright-driver", "xorg.libX11", "xorg.libXcomposite", "xorg.libXdamage", "xorg.libXext", "xorg.libXfixes", "xorg.libXrandr", "xorg.libxcb", "imagemagick"]
+
+[[ports]]
+localPort = 5000
+externalPort = 80
+
+[[ports]]
+localPort = 5173
+externalPort = 5173
+
+[[ports]]
+localPort = 8080
+externalPort = 8080
+
+[[ports]]
+localPort = 18352
+externalPort = 9000
+
+[[ports]]
+localPort = 19237
+externalPort = 3002
+
+[[ports]]
+localPort = 22375
+externalPort = 3003
+
+[[ports]]
+localPort = 22608
+externalPort = 3000
+
+[[ports]]
+localPort = 22609
+externalPort = 8099
+
+[[ports]]
+localPort = 22610
+externalPort = 8000
+
+[[ports]]
+localPort = 22611
+externalPort = 6800
+  

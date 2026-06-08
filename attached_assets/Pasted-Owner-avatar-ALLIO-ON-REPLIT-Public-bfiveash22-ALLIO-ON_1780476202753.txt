@@ -1,0 +1,110 @@
+Owner avatar
+ALLIO-ON-REPLIT
+Public
+bfiveash22/ALLIO-ON-REPLIT
+Go to file
+t
+T
+Name		
+replit-agent
+replit-agent
+Published your App
+b39d777
+ · 
+10 hours ago
+.agents
+Add loud warnings for fallback launches and fix module resolution
+19 hours ago
+artifacts
+Optimize Python MCP server prewarming by skipping redundant installat…
+18 hours ago
+attached_assets
+Fix error displaying dates in the calendar widget
+5 days ago
+data
+Enhance AI agent capabilities for resonance protocols and system stab…
+2 months ago
+docs
+Update agent count across documentation and code to reflect current t…
+yesterday
+knowledge-base
+Task #48: Quantum Healing & Psychedelic Research Content Integration
+3 months ago
+lib
+Alert operators when Marketing visuals fall back to an old model at r…
+yesterday
+migrations
+Fix failing audit-digest notification test (Task #515)
+yesterday
+public/protocols
+Saved progress at the end of the loop
+3 months ago
+reports/load
+Merged changes from 8ng4t5yi/main
+3 months ago
+scripts
+Add guard test so the agent guide PDF can't drift from the roster
+5 days ago
+tests
+Guard data-category self-heal stays off unless explicitly enabled
+19 hours ago
+.alliorules.md
+Task #119: Full Ecosystem Audit, Fix & Completion Verification Rule
+3 months ago
+.deployignore
+Update how knowledge base directory is accessed in production
+3 months ago
+.eslintignore
+Merged changes from 7t9dxkre/main
+3 months ago
+.gitattributes
+Save useful documentation and clean up chaotic artifacts
+2 weeks ago
+.gitignore
+Add a new script to probe Gemini model performance
+5 days ago
+.npmrc
+Initial commit
+3 months ago
+.replit
+Saved progress at the end of the loop
+2 weeks ago
+.replitignore
+Remove Canva integration and address Gemini model issues
+2 weeks ago
+ANNETTE-GOMER-PROTOCOL-FF-PMA-MODEL.md
+Task #60: Fix Hippocrates quote to gender-neutral language
+3 months ago
+CLAUDE-HANDOFF.md
+Update references to a specific protocol and remove personal name
+3 months ago
+eslint.config.js
+Merged changes from 7t9dxkre/main
+3 months ago
+package.json
+Keep Allio agent guide PDF in sync with the roster (Task #470)
+5 days ago
+pnpm-lock.yaml
+Improve startup speed by pre-installing server dependencies
+19 hours ago
+pnpm-workspace.yaml
+Fix 38 security CVEs via dependency updates and pnpm overrides
+2 weeks ago
+replit.md
+Update agent count across documentation and code to reflect current t…
+yesterday
+replit.nix
+Task #316: Enable Playwright WebKit on Replit
+2 weeks ago
+skills-lock.json
+feat: Protocol Assembly System - AI-powered healing protocol generation
+3 months ago
+tsconfig.base.json
+Initial commit
+3 months ago
+tsconfig.json
+Remove legacy ffpma-app/ directory (Task #38)
+3 months ago
+vitest.config.ts
+fix(tests): deterministic ai-fallback-chain tests — all 308 tests pass
+3 months ago

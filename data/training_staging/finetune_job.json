@@ -1,0 +1,26 @@
+{
+  "jobId": "ftjob-72S6qjRn77FLIwkiCU1qtLpv",
+  "fileId": "file-HhmuQpbNTcCQ18SDGpaE8s",
+  "status": "validating_files",
+  "model": "gpt-4o-mini-2024-07-18",
+  "createdAt": "2026-03-24T12:58:10.222Z",
+  "estimatedTokens": 743800,
+  "datasetSizeMB": 2.8373727798461914,
+  "humanReviewPassed": true,
+  "humanReviewSummary": {
+    "reviewedAt": "2026-03-24T11:34:49.759Z",
+    "totalRecords": 1342,
+    "piiLeaksFound": 0,
+    "pharmaKeywordHits": 1,
+    "pharmaFlagsNote": "One statin mention at record #71 in educational research context (Ivermectin vs conventional chemotherapy) — contextually appropriate, not a recommendation.",
+    "systemPromptValidation": "PASSED — all 1342 records contain proper ALLIO NETWORK system prompt with PMA legal context",
+    "budgetMetrics": {
+      "fileSizeMB": 2.84,
+      "estimatedTokens": 743800,
+      "tokenCeiling": 5000000,
+      "withinBudget": true
+    },
+    "approval": "APPROVED — dataset cleared for fine-tuning"
+  },
+  "nextStep": "Monitor job at https://platform.openai.com/finetune — once model ID is available, run eval-model.ts and set ENABLE_FINE_TUNED_MODELS=true + FINE_TUNED_MODEL_ID=<model_id>"
+}

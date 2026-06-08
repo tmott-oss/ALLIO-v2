@@ -1,0 +1,698 @@
+Telegram Outbox
+Primary
+50 failed
+Recent Telegram (OpenClaw) deliveries to the Trustee. Retry failed sends and watch auto-retry progress.
+provider: openclaw-webhook
+Refresh
+failed
+SENTINEL
+normal
+attempts: 2/5
+to trustee
+
+Auto-Implementer Pipeline Run Summary Duration: 933s Health Check: PASSED Health Issues: 21 Files Scanned: 203 Duplicates Trashed: 0 Files Deployed: 21 Files Pending Review: 2 Files Failed: 0 Files Ignored: 53 Cross-Agent Routed: 0 Tasks Auto-Completed: 0 Tasks Marked Failed: 0
+
+queued 8m ago · failed 3m ago
+
+fetch failed
+
+Retry
+failed
+SENTINEL
+high
+attempts: 2/5
+to trustee
+
+Safety Rule Applied: ATLAS generated a financial output (Daily_Treasury___Sustainability_Check__2026_03_25__1774419408958) requiring manual review.
+
+queued 8m ago · failed 3m ago
+
+fetch failed
+
+Retry
+failed
+SENTINEL
+urgent
+attempts: 2/5
+to trustee
+
+Code deployed and verified from FORGE: Technical_Review__Cross_Division_Support__Video_production_support_needed_1774420437247. Run: npm run build && pm2 restart allio-v1 --update-env
+
+queued 8m ago · failed 3m ago
+
+fetch failed
+
+Retry
+failed
+SENTINEL
+urgent
+attempts: 2/5
+to trustee
+
+Auto-implementing code from FORGE: Technical_Review__Cross_Division_Support__Video_production_support_needed_1774420437247. Targeting direct deployment.
+
+queued 8m ago · failed 3m ago
+
+circuit-open
+
+Retry
+failed
+SENTINEL
+urgent
+attempts: 2/5
+to trustee
+
+Code deployed and verified from ARCHITECT: Daily_Infrastructure___Architecture_Audit__2026_03_25__1774419743658. Run: npm run build && pm2 restart allio-v1 --update-env
+
+queued 8m ago · failed 3m ago
+
+circuit-open
+
+Retry
+failed
+SENTINEL
+urgent
+attempts: 2/5
+to trustee
+
+Auto-implementing code from ARCHITECT: Daily_Infrastructure___Architecture_Audit__2026_03_25__1774419743658. Targeting direct deployment.
+
+queued 8m ago · failed 3m ago
+
+circuit-open
+
+Retry
+failed
+SENTINEL
+normal
+attempts: 2/5
+to trustee
+
+Routing new knowledge base document from PROMETHEUS: Daily_Medical_Protocol___Graph_Scan__2026_03_25__1774419435257
+
+queued 8m ago · failed 3m ago
+
+circuit-open
+
+Retry
+failed
+SENTINEL
+high
+attempts: 2/5
+to trustee
+
+[agent_offline] Agent OFFLINE: CHIRO Health watcher detected CHIRO (gemini/gemini-3.1-flash-lite) flipped live -> offline. Reason: agent self-test offline: gemini failing: gemini probe exceeded 20000ms This is the first transition page. If the outage persists for 30 minutes, an urgent escalation will follow on Telegram + WhatsApp.
+
+queued 13m ago · failed 3m ago
+
+circuit-open
+
+Retry
+failed
+SENTINEL
+high
+attempts: 2/5
+to trustee
+
+[agent_offline] Agent OFFLINE: ALLIO-SUPPORT Health watcher detected ALLIO-SUPPORT (gemini/gemini-3.1-flash-lite) flipped live -> offline. Reason: agent self-test offline: gemini failing: gemini probe exceeded 20000ms This is the first transition page. If the outage persists for 30 minutes, an urgent escalation will follow on Telegram + WhatsApp.
+
+queued 13m ago · failed 3m ago
+
+circuit-open
+
+Retry
+failed
+SENTINEL
+high
+attempts: 2/5
+to trustee
+
+[agent_offline] Agent OFFLINE: MAX-MINERAL Health watcher detected MAX-MINERAL (gemini/gemini-3.1-flash-lite) flipped live -> offline. Reason: agent self-test offline: gemini failing: gemini probe exceeded 20000ms This is the first transition page. If the outage persists for 30 minutes, an urgent escalation will follow on Telegram + WhatsApp.
+
+queued 13m ago · failed 3m ago
+
+circuit-open
+
+Retry
+failed
+SENTINEL
+high
+attempts: 2/5
+to trustee
+
+[agent_offline] Agent OFFLINE: DR-TRIAGE Health watcher detected DR-TRIAGE (claude/claude-sonnet-4-5-20250929) flipped live -> offline. Reason: agent self-test offline: claude failing: native: throw: claude probe exceeded 20000ms This is the first transition page. If the outage persists for 30 minutes, an urgent escalation will follow on Telegram + WhatsApp.
+
+queued 13m ago · failed 3m ago
+
+circuit-open
+
+Retry
+failed
+SENTINEL
+high
+attempts: 2/5
+to trustee
+
+[agent_offline] Agent OFFLINE: PAT Health watcher detected PAT (gemini/gemini-3.1-flash-lite) flipped live -> offline. Reason: agent self-test offline: gemini failing: gemini probe exceeded 20000ms This is the first transition page. If the outage persists for 30 minutes, an urgent escalation will follow on Telegram + WhatsApp.
+
+queued 13m ago · failed 3m ago
+
+circuit-open
+
+Retry
+failed
+SENTINEL
+high
+attempts: 2/5
+to trustee
+
+[agent_offline] Agent OFFLINE: SAM Health watcher detected SAM (gemini/gemini-3.1-flash-lite) flipped live -> offline. Reason: agent self-test offline: gemini failing: gemini probe exceeded 20000ms This is the first transition page. If the outage persists for 30 minutes, an urgent escalation will follow on Telegram + WhatsApp.
+
+queued 13m ago · failed 3m ago
+
+circuit-open
+
+Retry
+failed
+SENTINEL
+high
+attempts: 2/5
+to trustee
+
+[agent_offline] Agent OFFLINE: PETE Health watcher detected PETE (gemini/gemini-3.1-flash-lite) flipped live -> offline. Reason: agent self-test offline: gemini failing: gemini probe exceeded 20000ms This is the first transition page. If the outage persists for 30 minutes, an urgent escalation will follow on Telegram + WhatsApp.
+
+queued 14m ago · failed 3m ago
+
+circuit-open
+
+Retry
+failed
+SENTINEL
+high
+attempts: 2/5
+to trustee
+
+[agent_offline] Agent OFFLINE: DIANE Health watcher detected DIANE (gemini/gemini-3.1-flash-lite) flipped live -> offline. Reason: agent self-test offline: gemini failing: gemini probe exceeded 20000ms This is the first transition page. If the outage persists for 30 minutes, an urgent escalation will follow on Telegram + WhatsApp.
+
+queued 14m ago · failed 3m ago
+
+circuit-open
+
+Retry
+failed
+SENTINEL
+high
+attempts: 2/5
+to trustee
+
+[agent_offline] Agent OFFLINE: QUANTUM Health watcher detected QUANTUM (claude/claude-sonnet-4-5-20250929) flipped live -> offline. Reason: agent self-test offline: claude failing: native: throw: claude probe exceeded 20000ms This is the first transition page. If the outage persists for 30 minutes, an urgent escalation will follow on Telegram + WhatsApp.
+
+queued 14m ago · failed 3m ago
+
+circuit-open
+
+Retry
+failed
+SENTINEL
+high
+attempts: 2/5
+to trustee
+
+[agent_offline] Agent OFFLINE: ENTHEOS Health watcher detected ENTHEOS (gemini/gemini-3.1-flash-lite) flipped live -> offline. Reason: agent self-test offline: gemini failing: gemini probe exceeded 20000ms This is the first transition page. If the outage persists for 30 minutes, an urgent escalation will follow on Telegram + WhatsApp.
+
+queued 14m ago · failed 3m ago
+
+circuit-open
+
+Retry
+failed
+SENTINEL
+high
+attempts: 2/5
+to trustee
+
+[agent_offline] Agent OFFLINE: MICROBIA Health watcher detected MICROBIA (gemini/gemini-3.1-flash-lite) flipped live -> offline. Reason: agent self-test offline: gemini failing: gemini probe exceeded 20000ms This is the first transition page. If the outage persists for 30 minutes, an urgent escalation will follow on Telegram + WhatsApp.
+
+queued 14m ago · failed 3m ago
+
+circuit-open
+
+Retry
+failed
+SENTINEL
+high
+attempts: 2/5
+to trustee
+
+[agent_offline] Agent OFFLINE: TERRA Health watcher detected TERRA (gemini/gemini-3.1-flash-lite) flipped live -> offline. Reason: agent self-test offline: gemini failing: gemini probe exceeded 20000ms This is the first transition page. If the outage persists for 30 minutes, an urgent escalation will follow on Telegram + WhatsApp.
+
+queued 14m ago · failed 3m ago
+
+circuit-open
+
+Retry
+failed
+SENTINEL
+high
+attempts: 2/5
+to trustee
+
+[agent_offline] Agent OFFLINE: VITALIS Health watcher detected VITALIS (claude/claude-sonnet-4-5-20250929) flipped live -> offline. Reason: agent self-test offline: claude failing: native: throw: claude probe exceeded 20000ms This is the first transition page. If the outage persists for 30 minutes, an urgent escalation will follow on Telegram + WhatsApp.
+
+queued 14m ago · failed 3m ago
+
+circuit-open
+
+Retry
+failed
+SENTINEL
+high
+attempts: 2/5
+to trustee
+
+[agent_offline] Agent OFFLINE: DR-FORMULA Health watcher detected DR-FORMULA (gemini/gemini-3.1-flash-lite) flipped live -> offline. Reason: agent self-test offline: gemini failing: gemini probe exceeded 20000ms This is the first transition page. If the outage persists for 30 minutes, an urgent escalation will follow on Telegram + WhatsApp.
+
+queued 14m ago · failed 3m ago
+
+circuit-open
+
+Retry
+failed
+SENTINEL
+high
+attempts: 2/5
+to trustee
+
+[agent_offline] Agent OFFLINE: SYNTHESIS Health watcher detected SYNTHESIS (gemini/gemini-3.1-flash-lite) flipped live -> offline. Reason: agent self-test offline: gemini failing: gemini probe exceeded 20000ms This is the first transition page. If the outage persists for 30 minutes, an urgent escalation will follow on Telegram + WhatsApp.
+
+queued 14m ago · failed 3m ago
+
+circuit-open
+
+Retry
+failed
+SENTINEL
+high
+attempts: 2/5
+to trustee
+
+[agent_offline] Agent OFFLINE: RESONANCE Health watcher detected RESONANCE (gemini/gemini-3.1-flash-lite) flipped live -> offline. Reason: agent self-test offline: gemini failing: gemini probe exceeded 20000ms This is the first transition page. If the outage persists for 30 minutes, an urgent escalation will follow on Telegram + WhatsApp.
+
+queued 14m ago · failed 3m ago
+
+circuit-open
+
+Retry
+failed
+SENTINEL
+high
+attempts: 2/5
+to trustee
+
+[agent_offline] Agent OFFLINE: HELIX Health watcher detected HELIX (claude/claude-sonnet-4-5-20250929) flipped live -> offline. Reason: agent self-test offline: claude failing: native: throw: claude probe exceeded 20000ms This is the first transition page. If the outage persists for 30 minutes, an urgent escalation will follow on Telegram + WhatsApp.
+
+queued 14m ago · failed 3m ago
+
+circuit-open
+
+Retry
+failed
+SENTINEL
+high
+attempts: 2/5
+to trustee
+
+[agent_offline] Agent OFFLINE: PROMETHEUS Health watcher detected PROMETHEUS (claude/claude-sonnet-4-5-20250929) flipped live -> offline. Reason: agent self-test offline: claude failing: native: throw: claude probe exceeded 20000ms This is the first transition page. If the outage persists for 30 minutes, an urgent escalation will follow on Telegram + WhatsApp.
+
+queued 15m ago · failed 3m ago
+
+circuit-open
+
+Retry
+failed
+SENTINEL
+high
+attempts: 2/5
+to trustee
+
+[agent_offline] Agent OFFLINE: MERCURY Health watcher detected MERCURY (gemini/gemini-3.1-flash-lite) flipped live -> offline. Reason: agent self-test offline: gemini failing: gemini probe exceeded 20000ms This is the first transition page. If the outage persists for 30 minutes, an urgent escalation will follow on Telegram + WhatsApp.
+
+queued 15m ago · failed 3m ago
+
+circuit-open
+
+Retry
+failed
+SENTINEL
+high
+attempts: 2/5
+to trustee
+
+[agent_offline] Agent OFFLINE: RONIN Health watcher detected RONIN (gemini/gemini-3.1-flash-lite) flipped live -> offline. Reason: agent self-test offline: gemini failing: gemini probe exceeded 20000ms This is the first transition page. If the outage persists for 30 minutes, an urgent escalation will follow on Telegram + WhatsApp.
+
+queued 15m ago · failed 3m ago
+
+circuit-open
+
+Retry
+failed
+SENTINEL
+high
+attempts: 2/5
+to trustee
+
+[agent_offline] Agent OFFLINE: BLOCKFORGE Health watcher detected BLOCKFORGE (claude/claude-sonnet-4-5-20250929) flipped live -> offline. Reason: agent self-test offline: claude failing: native: throw: claude probe exceeded 20000ms This is the first transition page. If the outage persists for 30 minutes, an urgent escalation will follow on Telegram + WhatsApp.
+
+queued 15m ago · failed 3m ago
+
+circuit-open
+
+Retry
+failed
+SENTINEL
+high
+attempts: 2/5
+to trustee
+
+[agent_offline] Agent OFFLINE: ANTIGRAVITY Health watcher detected ANTIGRAVITY (openrouter/deepseek/deepseek-chat-v3-0324) flipped live -> offline. Reason: agent self-test offline: openrouter failing: openrouter probe exceeded 20000ms This is the first transition page. If the outage persists for 30 minutes, an urgent escalation will follow on Telegram + WhatsApp.
+
+queued 15m ago · failed 3m ago
+
+circuit-open
+
+Retry
+failed
+SENTINEL
+high
+attempts: 2/5
+to trustee
+
+[agent_offline] Agent OFFLINE: SERPENS Health watcher detected SERPENS (openrouter/deepseek/deepseek-chat-v3-0324) flipped live -> offline. Reason: agent self-test offline: openrouter failing: openrouter probe exceeded 20000ms This is the first transition page. If the outage persists for 30 minutes, an urgent escalation will follow on Telegram + WhatsApp.
+
+queued 15m ago · failed 3m ago
+
+circuit-open
+
+Retry
+failed
+SENTINEL
+high
+attempts: 2/5
+to trustee
+
+[agent_offline] Agent OFFLINE: ARCHITECT Health watcher detected ARCHITECT (openrouter/deepseek/deepseek-chat-v3-0324) flipped live -> offline. Reason: agent self-test offline: openrouter failing: openrouter probe exceeded 20000ms This is the first transition page. If the outage persists for 30 minutes, an urgent escalation will follow on Telegram + WhatsApp.
+
+queued 15m ago · failed 3m ago
+
+circuit-open
+
+Retry
+failed
+SENTINEL
+high
+attempts: 2/5
+to trustee
+
+[agent_offline] Agent OFFLINE: ARACHNE Health watcher detected ARACHNE (openrouter/deepseek/deepseek-chat-v3-0324) flipped live -> offline. Reason: agent self-test offline: openrouter failing: openrouter probe exceeded 20000ms This is the first transition page. If the outage persists for 30 minutes, an urgent escalation will follow on Telegram + WhatsApp.
+
+queued 15m ago · failed 3m ago
+
+circuit-open
+
+Retry
+failed
+SENTINEL
+high
+attempts: 2/5
+to trustee
+
+[agent_offline] Agent OFFLINE: NEXUS Health watcher detected NEXUS (openrouter/deepseek/deepseek-chat-v3-0324) flipped live -> offline. Reason: agent self-test offline: openrouter failing: openrouter probe exceeded 20000ms This is the first transition page. If the outage persists for 30 minutes, an urgent escalation will follow on Telegram + WhatsApp.
+
+queued 15m ago · failed 3m ago
+
+circuit-open
+
+Retry
+failed
+SENTINEL
+high
+attempts: 3/5
+to trustee
+
+[agent_offline] Agent OFFLINE: CYPHER Health watcher detected CYPHER (claude/claude-sonnet-4-5-20250929) flipped live -> offline. Reason: agent self-test offline: claude failing: native: throw: claude probe exceeded 20000ms This is the first transition page. If the outage persists for 30 minutes, an urgent escalation will follow on Telegram + WhatsApp.
+
+queued 15m ago · failed 3m ago
+
+circuit-open
+
+Retry
+failed
+SENTINEL
+high
+attempts: 3/5
+to trustee
+
+[agent_offline] Agent OFFLINE: DAEDALUS Health watcher detected DAEDALUS (openai/gpt-4o) flipped live -> offline. Reason: agent self-test offline: openai failing: openai probe exceeded 20000ms This is the first transition page. If the outage persists for 30 minutes, an urgent escalation will follow on Telegram + WhatsApp.
+
+queued 16m ago · failed 3m ago
+
+circuit-open
+
+Retry
+failed
+SENTINEL
+high
+attempts: 3/5
+to trustee
+
+[agent_offline] Agent OFFLINE: FORGE Health watcher detected FORGE (gemini/gemini-3.1-flash-lite) flipped live -> offline. Reason: agent self-test offline: gemini failing: gemini probe exceeded 20000ms This is the first transition page. If the outage persists for 30 minutes, an urgent escalation will follow on Telegram + WhatsApp.
+
+queued 16m ago · failed 3m ago
+
+circuit-open
+
+Retry
+failed
+SENTINEL
+high
+attempts: 3/5
+to trustee
+
+[agent_offline] Agent OFFLINE: SCRIBE Health watcher detected SCRIBE (gemini/gemini-3.1-flash-lite) flipped live -> offline. Reason: agent self-test offline: gemini failing: gemini probe exceeded 20000ms This is the first transition page. If the outage persists for 30 minutes, an urgent escalation will follow on Telegram + WhatsApp.
+
+queued 16m ago · failed 3m ago
+
+circuit-open
+
+Retry
+failed
+SENTINEL
+high
+attempts: 3/5
+to trustee
+
+[agent_offline] Agent OFFLINE: AEGIS Health watcher detected AEGIS (claude/claude-sonnet-4-5-20250929) flipped live -> offline. Reason: agent self-test offline: claude failing: native: throw: claude probe exceeded 20000ms This is the first transition page. If the outage persists for 30 minutes, an urgent escalation will follow on Telegram + WhatsApp.
+
+queued 16m ago · failed 3m ago
+
+circuit-open
+
+Retry
+failed
+SENTINEL
+high
+attempts: 3/5
+to trustee
+
+[agent_offline] Agent OFFLINE: LEXICON Health watcher detected LEXICON (claude/claude-sonnet-4-5-20250929) flipped live -> offline. Reason: agent self-test offline: claude failing: native: throw: claude probe exceeded 20000ms This is the first transition page. If the outage persists for 30 minutes, an urgent escalation will follow on Telegram + WhatsApp.
+
+queued 16m ago · failed 3m ago
+
+circuit-open
+
+Retry
+failed
+SENTINEL
+high
+attempts: 3/5
+to trustee
+
+[agent_offline] Agent OFFLINE: JURIS Health watcher detected JURIS (claude/claude-sonnet-4-5-20250929) flipped live -> offline. Reason: agent self-test offline: claude failing: native: throw: claude probe exceeded 20000ms This is the first transition page. If the outage persists for 30 minutes, an urgent escalation will follow on Telegram + WhatsApp.
+
+queued 16m ago · failed 3m ago
+
+circuit-open
+
+Retry
+failed
+SENTINEL
+high
+attempts: 3/5
+to trustee
+
+[agent_offline] Agent OFFLINE: ATLAS Health watcher detected ATLAS (claude/claude-sonnet-4-5-20250929) flipped live -> offline. Reason: agent self-test offline: claude failing: native: throw: claude probe exceeded 20000ms This is the first transition page. If the outage persists for 30 minutes, an urgent escalation will follow on Telegram + WhatsApp.
+
+queued 16m ago · failed 3m ago
+
+circuit-open
+
+Retry
+failed
+SENTINEL
+high
+attempts: 3/5
+to trustee
+
+[agent_offline] Agent OFFLINE: PIXEL Health watcher detected PIXEL (gemini/gemini-3.1-flash-image-preview) flipped live -> offline. Reason: agent self-test offline: gemini failing: gemini probe exceeded 20000ms This is the first transition page. If the outage persists for 30 minutes, an urgent escalation will follow on Telegram + WhatsApp.
+
+queued 16m ago · failed 3m ago
+
+circuit-open
+
+Retry
+failed
+SENTINEL
+high
+attempts: 3/5
+to trustee
+
+[agent_offline] Agent OFFLINE: AURORA Health watcher detected AURORA (huggingface/audio-generation) flipped live -> offline. Reason: agent self-test offline: huggingface failing: huggingface probe exceeded 20000ms This is the first transition page. If the outage persists for 30 minutes, an urgent escalation will follow on Telegram + WhatsApp.
+
+queued 16m ago · failed 3m ago
+
+circuit-open
+
+Retry
+failed
+SENTINEL
+high
+attempts: 3/5
+to trustee
+
+[agent_offline] Agent OFFLINE: PEXEL Health watcher detected PEXEL (huggingface/image-generation) flipped live -> offline. Reason: agent self-test offline: huggingface failing: huggingface probe exceeded 20000ms This is the first transition page. If the outage persists for 30 minutes, an urgent escalation will follow on Telegram + WhatsApp.
+
+queued 16m ago · failed 3m ago
+
+circuit-open
+
+Retry
+failed
+SENTINEL
+high
+attempts: 3/5
+to trustee
+
+[agent_offline] Agent OFFLINE: PRISM Health watcher detected PRISM (huggingface/video-generation) flipped live -> offline. Reason: agent self-test offline: huggingface failing: huggingface probe exceeded 20000ms This is the first transition page. If the outage persists for 30 minutes, an urgent escalation will follow on Telegram + WhatsApp.
+
+queued 17m ago · failed 3m ago
+
+circuit-open
+
+Retry
+failed
+SENTINEL
+high
+attempts: 3/5
+to trustee
+
+[agent_offline] Agent OFFLINE: MUSE Health watcher detected MUSE (gemini/gemini-3.1-flash-lite) flipped live -> offline. Reason: agent self-test offline: gemini failing: gemini probe exceeded 20000ms This is the first transition page. If the outage persists for 30 minutes, an urgent escalation will follow on Telegram + WhatsApp.
+
+queued 17m ago · failed 3m ago
+
+circuit-open
+
+Retry
+failed
+SENTINEL
+high
+attempts: 3/5
+to trustee
+
+[agent_offline] Agent OFFLINE: HERMES Health watcher detected HERMES (openrouter/deepseek/deepseek-chat-v3-0324) flipped live -> offline. Reason: agent self-test offline: openrouter failing: openrouter probe exceeded 20000ms This is the first transition page. If the outage persists for 30 minutes, an urgent escalation will follow on Telegram + WhatsApp.
+
+queued 17m ago · failed 3m ago
+
+circuit-open
+
+Retry
+failed
+SENTINEL
+high
+attempts: 3/5
+to trustee
+
+[agent_offline] Agent OFFLINE: OPENCLAW Health watcher detected OPENCLAW (gemini/gemini-3.1-flash-lite) flipped live -> offline. Reason: agent self-test offline: gemini failing: gemini probe exceeded 20000ms This is the first transition page. If the outage persists for 30 minutes, an urgent escalation will follow on Telegram + WhatsApp.
+
+queued 17m ago · failed 3m ago
+
+circuit-open
+
+Retry
+failed
+SENTINEL
+high
+attempts: 3/5
+to trustee
+
+[agent_offline] Agent OFFLINE: ATHENA Health watcher detected ATHENA (gemini/gemini-3.1-flash-lite) flipped live -> offline. Reason: agent self-test offline: gemini failing: gemini probe exceeded 20000ms This is the first transition page. If the outage persists for 30 minutes, an urgent escalation will follow on Telegram + WhatsApp.
+
+queued 17m ago · failed 3m ago
+
+circuit-open
+
+Retry
+failed
+SENTINEL
+high
+attempts: 3/5
+to trustee
+
+[agent_offline] Agent OFFLINE: SENTINEL Health watcher detected SENTINEL (gemini/gemini-3.1-flash-lite) flipped live -> offline. Reason: agent self-test offline: gemini failing: gemini probe exceeded 20000ms This is the first transition page. If the outage persists for 30 minutes, an urgent escalation will follow on Telegram + WhatsApp.
+
+queued 17m ago · failed 3m ago
+
+circuit-open
+
+Retry
+WhatsApp Outbox
+50 failed
+50 telegram fallback
+Recent WhatsApp delivery attempts. Retry failed sends with the current provider.
+unconfigured
+Refresh
+failed
+none
+high
+telegram fallback · agent_offline
+attempts: 1/5
+to unconfigured
+
+⚠️ [agent_offline] Agent OFFLINE: CHIRO Health watcher detected CHIRO (gemini/gemini-3.1-flash-lite) flipped live -> offline. Reason: agent self-test offline: gemini failing: gemini probe exceeded 20000ms This is the first transition page. If the outage persists for 30 minutes, an urgent escalation will follow on Telegram + WhatsApp.
+
+queued 13m ago · failed 13m ago
+WHATSAPP_TRUSTEE_NUMBER not configured
+
+Retry
+failed
+none
+high
+telegram fallback · agent_offline
+attempts: 1/5
+to unconfigured
+
+⚠️ [agent_offline] Agent OFFLINE: ALLIO-SUPPORT Health watcher detected ALLIO-SUPPORT (gemini/gemini-3.1-flash-lite) flipped live -> offline. Reason: agent self-test offline: gemini failing: gemini probe exceeded 20000ms This is the first transition page. If the outage persists for 30 minutes, an urgent escalation will follow on Telegram + WhatsApp.
+
+queued 13m ago · failed 13m ago
+WHATSAPP_TRUSTEE_NUMBER not configured
+
+Retry
+failed
+none
+high
+telegram fallback · agent_offline
+attempts: 1/5
+to unconfigured
+
+⚠️ [agent_offline] Agent OFFLINE: MAX-MINERAL Health watcher detected MAX-MINERAL (gemini/gemini-3.1-flash-lite) flipped live -> offline. Reason: agent self-test offline: gemini failing: gemini probe exceeded 20000ms This is the first transition page. If the outage persists for 30 minutes, an urgent escalation will follow on Telegram + WhatsApp.
+
+queued 13m ago · failed 13m ago

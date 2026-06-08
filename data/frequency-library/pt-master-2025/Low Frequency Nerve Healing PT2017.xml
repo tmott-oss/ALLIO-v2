@@ -1,0 +1,52 @@
+<SESSION>
+  <NAME>Low Frequency Nerve Healing PT2017</NAME>
+  <CREATION_DATE>2017-02-03 14:22:33</CREATION_DATE>
+  <MODIFY_DATE>2017-02-03 14:45:13</MODIFY_DATE>
+  <DESCRIPTION>7.83 - pituitary stimulation to release growth hormone (helps develop muscle, recover from injuries, rejuvenation effects
+10 - Associated with Nervous System
+10.5 - Frequency for healing of body
+13 - Associated with Nervous System
+14.1 "Earth Resonance" [SS]; Earth Harmonics - accelerated healing [DIV] (probably tied to Schumann Resonance above.)
+
+</DESCRIPTION>
+  <ITEM>
+    <PLAY_INDEX>1</PLAY_INDEX>
+    <FUNCTION>Sinusoidal</FUNCTION>
+    <FREQUENCY>7.83</FREQUENCY>
+    <OFFSET>0</OFFSET>
+    <AMPLITUDE>5</AMPLITUDE>
+    <PLAY_DURATION>240</PLAY_DURATION>
+  </ITEM>
+  <ITEM>
+    <PLAY_INDEX>2</PLAY_INDEX>
+    <FUNCTION>Sinusoidal</FUNCTION>
+    <FREQUENCY>10</FREQUENCY>
+    <OFFSET>0</OFFSET>
+    <AMPLITUDE>5</AMPLITUDE>
+    <PLAY_DURATION>240</PLAY_DURATION>
+  </ITEM>
+  <ITEM>
+    <PLAY_INDEX>3</PLAY_INDEX>
+    <FUNCTION>Sinusoidal</FUNCTION>
+    <FREQUENCY>10.5</FREQUENCY>
+    <OFFSET>0</OFFSET>
+    <AMPLITUDE>5</AMPLITUDE>
+    <PLAY_DURATION>240</PLAY_DURATION>
+  </ITEM>
+  <ITEM>
+    <PLAY_INDEX>4</PLAY_INDEX>
+    <FUNCTION>Sinusoidal</FUNCTION>
+    <FREQUENCY>13</FREQUENCY>
+    <OFFSET>0</OFFSET>
+    <AMPLITUDE>5</AMPLITUDE>
+    <PLAY_DURATION>240</PLAY_DURATION>
+  </ITEM>
+  <ITEM>
+    <PLAY_INDEX>5</PLAY_INDEX>
+    <FUNCTION>Sinusoidal</FUNCTION>
+    <FREQUENCY>14.1</FREQUENCY>
+    <OFFSET>0</OFFSET>
+    <AMPLITUDE>5</AMPLITUDE>
+    <PLAY_DURATION>240</PLAY_DURATION>
+  </ITEM>
+</SESSION>
